@@ -1,0 +1,281 @@
+/* @font-face{
+    font-family:Lato-Light;
+    src:url(/assets/250MicroSite/fonts/Lato-Light.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Light.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Light.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Light.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Light.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Light.svg#Lato-Light) format("svg");
+    font-weight:300;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-LightItalic;
+    src:url(/assets/250MicroSite/fonts/Lato-LightItalic.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-LightItalic.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-LightItalic.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-LightItalic.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-LightItalic.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-LightItalic.svg#Lato-LightItalic) format("svg");
+    font-weight:300;
+    font-style:italic;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-Regular;
+    src:url(/assets/250MicroSite/fonts/Lato-Regular.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Regular.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Regular.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Regular.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Regular.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Regular.svg#Lato-Regular) format("svg");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-Italic;
+    src:url(/assets/250MicroSite/fonts/Lato-Italic.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Italic.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Italic.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Italic.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Italic.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Italic.svg#Lato-Italic) format("svg");
+    font-weight:400;
+    font-style:italic;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-Medium;
+    src:url(/assets/250MicroSite/fonts/Lato-Medium.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Medium.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Medium.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Medium.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Medium.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Medium.svg#Lato-Medium) format("svg");
+    font-weight:500;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-Semibold;
+    src:url(/assets/250MicroSite/fonts/Lato-Semibold.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Semibold.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Semibold.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Semibold.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Semibold.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Semibold.svg#Lato-Semibold) format("svg");
+    font-weight:600;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-Bold;
+    src:url(/assets/250MicroSite/fonts/Lato-Bold.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Bold.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Bold.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Bold.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Bold.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Bold.svg#Lato-Bold) format("svg");
+    font-weight:700;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-BoldItalic;
+    src:url(Lato-BoldItalic.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-BoldItalic.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-BoldItalic.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-BoldItalic.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-BoldItalic.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-BoldItalic.svg#Lato-BoldItalic) format("svg");
+    font-weight:700;
+    font-style:italic;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-Black;
+    src:url(/assets/250MicroSite/fonts/Lato-Black.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-Black.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-Black.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-Black.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-Black.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-Black.svg#Lato-Black) format("svg");
+    font-weight:900;
+    font-style:normal;
+    font-display:swap
+}
+@font-face{
+    font-family:Lato-BlackItalic;
+    src:url(/assets/250MicroSite/fonts/Lato-BlackItalic.eot);
+    src:url(/assets/250MicroSite/fonts/Lato-BlackItalic.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/Lato-BlackItalic.woff2) format("woff2"),url(/assets/250MicroSite/fonts/Lato-BlackItalic.woff) format("woff"),url(/assets/250MicroSite/fonts/Lato-BlackItalic.ttf) format("truetype"),url(/assets/250MicroSite/fonts/Lato-BlackItalic.svg#Lato-BlackItalic) format("svg");
+    font-weight:900;
+    font-style:italic;
+    font-display:swap
+}
+@font-face{
+    font-family:Rupee-Foradian;
+    src:url(/assets/250MicroSite/fonts/RupeeForadian.eot);
+    src:url(/assets/250MicroSite/fonts/RupeeForadian.eot?#iefix) format("embedded-opentype"),url(/assets/250MicroSite/fonts/RupeeForadian.woff2) format("woff2"),url(/assets/250MicroSite/fonts/RupeeForadian.woff) format("woff"),url(/assets/250MicroSite/fonts/RupeeForadian.ttf) format("truetype"),url(/assets/250MicroSite/fonts/RupeeForadian.svg#RupeeForadian) format("svg");
+    font-weight:400;
+    font-style:normal;
+    font-display:swap
+} */
+footer{
+    background:#444;
+    padding:2.0625rem 0 1rem 0
+}
+footer .bottom,footer .top{
+    display:-ms-flexbox;
+    display:flex;
+    -ms-flex-wrap:wrap;
+    flex-wrap:wrap;
+    -ms-flex-pack:justify;
+    justify-content:space-between;
+    -ms-flex-align:center;
+    align-items:center
+}
+.footer-menu-list,.policy-list,.social-link-list{
+    padding-left:0;
+    list-style-type:none;
+    display:-ms-flexbox;
+    display:flex
+}
+.top{
+    border-bottom:1px solid #a9a9a9;
+    padding-bottom:0.625rem;
+}
+.top .menu-link{
+    margin-right:2.9375rem
+}
+.top .menu-link:last-child{
+    margin-right:0
+}
+.top .menu-link a{
+    color:#fff;
+    font-family:Lato-Semibold;
+    font-size:1rem;
+    line-height:1.1875rem;
+}
+.top .menu-link a:hover{
+    color:#d9d9d9
+}
+.top .connect-wrap{
+    display:-ms-flexbox;
+    display:flex;
+    -ms-flex-align:center;
+    align-items:center
+}
+.top .connect-wrap p{
+    color:#fff;
+    font-size:1rem;
+    line-height:2.5rem;
+}
+.top .connect-wrap .social-link-list{
+    padding-left:0.875rem
+}
+.top .connect-wrap .social-link-list .social-item{
+    margin-right:1rem
+}
+.top .connect-wrap .social-link-list .social-item:last-child{
+    margin-right:0
+}
+.top .connect-wrap .social-link-list .social-link{
+    background:#a9a9a9;
+    border-radius:4px;
+    width:1.5rem;
+    height:1.5rem;
+    display:-ms-flexbox;
+    display:flex;
+    -ms-flex-pack:center;
+    justify-content:center;
+    -ms-flex-align:center;
+    align-items:center
+}
+.top .connect-wrap .social-link-list .social-link:hover{
+    background-color:#cfcfcf
+}
+.bottom{
+    padding-top:0.625rem;
+}
+.bottom p{
+    color:#a9a9a9;
+    font-family:Lato-Bold;
+    font-size:0.875rem;
+    line-height:1rem
+}
+.bottom .policy-list{
+    display:-ms-flexbox;
+    display:flex
+}
+.bottom .policy-list .policy-item{
+    padding-left:0.625rem;
+    padding-right:0.625rem;
+    border-left:1px solid #a9a9a9
+}
+.bottom .policy-list .policy-item:first-child{
+    border-left:0
+}
+.bottom .policy-list .policy-item:last-child{
+    padding-right:0
+}
+.bottom .policy-list .policy-item a{
+    color:#a9a9a9;
+    font-family:Lato-Medium;
+    font-size:0.875rem;
+    line-height:1rem
+}
+.bottom .policy-list .policy-item a:hover{
+    color:#c3c3c3
+}
+@media only screen and (min-width:768.99px) and (max-width:992.99px){
+    .bottom p{
+        margin-bottom:0.625rem
+    }
+}
+@media only screen and (max-width:992.99px){
+    .bottom .policy-list .policy-item:first-child{
+        padding-left:0
+    }
+}
+@media only screen and (max-width:767.99px){
+    footer{
+        padding:2rem 0 2rem 0
+    }
+    footer .bottom,footer .top{
+        -ms-flex-direction:column;
+        flex-direction:column;
+        -ms-flex-align:start;
+        align-items:flex-start
+    }
+    .footer-menu-list{
+        -ms-flex-direction:column;
+        flex-direction:column
+    }
+    .top{
+        padding-bottom:1rem
+    }
+    .top .menu-link{
+        margin-right:0;
+        margin-bottom:1.375rem
+    }
+    .top .menu-link:last-child{
+        margin-bottom:0
+    }
+    .top .connect-wrap{
+        margin-top:.6rem
+    }
+    .bottom{
+        padding-top:1rem
+    }
+    .bottom p{
+        margin-bottom:1rem
+    }
+    .bottom .policy-list .policy-item{
+        padding-left:0.5rem;
+        padding-right:0.5rem;
+        border-left:0;
+        border-right:1px solid #a9a9a9
+    }
+    .bottom .policy-list .policy-item:last-child{
+        border-right:0;
+        padding-left:0
+    }
+    .bottom .policy-list .policy-item a{
+        font-size:12px;
+        line-height:1.25rem;
+    }
+}
+@media only screen and (max-width:575.99px){
+    .bottom .policy-list{
+        -ms-flex-wrap:wrap;
+        flex-wrap:wrap
+    }
+}
+@media only screen and (max-width:376px){
+    .top .connect-wrap{
+        -ms-flex-direction:column;
+        flex-direction:column;
+        -ms-flex-align:start;
+        align-items:flex-start
+    }
+    .top .connect-wrap .social-link-list{
+        padding-left:0
+    }
+    .top .connect-wrap .social-link-list .social-item{
+        margin-right:0.625rem;
+    }
+}
+@keyframes fadein{
+    from{
+        opacity:0
+    }
+    to{
+        opacity:1
+    }
+}

@@ -1,0 +1,21 @@
+regulatory disclosure	3	GetShareHolderCategoryregulatory disclosure	1	GetShareHolderCategoryregulatory disclosure	2	GetShareHolderCategoryBase III Disclosures	0	GetShareHolderDetailsBase III Disclosures	0	GetShareHolderDetailsBase III Disclosures	0	GetShareHolderDetailsBase III Disclosures	0	GetShareHolderDetailsSystem.AggregateException: One or more errors occurred. ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at AxisBank_Revamp.Mvc.Controllers.ShareHoldersController.GetAnchorHref(String pageUrl) in D:\Axis_bank\Axis_revamp\Dev\Mvc\Controllers\ShareHoldersController.cs:line 62
+---> (Inner Exception #0) System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).<---
+	GetAnchorHrefSystem.AggregateException: One or more errors occurred. ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at AxisBank_Revamp.Mvc.Controllers.ShareHoldersController.GetAnchorHref(String pageUrl) in D:\Axis_bank\Axis_revamp\Dev\Mvc\Controllers\ShareHoldersController.cs:line 62
+---> (Inner Exception #0) System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).<---
+	GetAnchorHrefBase III Disclosures	0	GetShareHolderDetailsSystem.AggregateException: One or more errors occurred. ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at AxisBank_Revamp.Mvc.Controllers.ShareHoldersController.GetAnchorHref(String pageUrl) in D:\Axis_bank\Axis_revamp\Dev\Mvc\Controllers\ShareHoldersController.cs:line 62
+---> (Inner Exception #0) System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).<---
+	GetAnchorHrefSystem.AggregateException: One or more errors occurred. ---> System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at AxisBank_Revamp.Mvc.Controllers.ShareHoldersController.GetAnchorHref(String pageUrl) in D:\Axis_bank\Axis_revamp\Dev\Mvc\Controllers\ShareHoldersController.cs:line 62
+---> (Inner Exception #0) System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).<---
+	GetAnchorHrefBase III Disclosures	0	GetShareHolderDetails

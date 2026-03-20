@@ -1,0 +1,1 @@
+function teamSlider(){$(".team-slider").owlCarousel({nav:!0,dots:!1,items:1,autoplayHoverPause:!0,smartSpeed:800,responsive:{0:{items:1,margin:0},360:{items:1},768:{items:2,margin:16}}})}$(document).ready((function(){$(window).width()<=991&&teamSlider()}));

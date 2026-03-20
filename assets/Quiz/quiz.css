@@ -1,0 +1,773 @@
+@font-face {
+    font-family: Lato-Regular;
+    src: url(/assets/fonts/Lato-Regular.eot);
+    src: url(/assets/fonts/Lato-Regular.eot?#iefix) format("embedded-opentype"), url(/assets/fonts/Lato-Regular.woff2) format("woff2"), url(/assets/fonts/Lato-Regular.woff) format("woff"), url(/assets/fonts/Lato-Regular.ttf) format("truetype"), url(/assets/fonts/Lato-Regular.svg#Lato-Regular) format("svg");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: Lato-Medium;
+    src: url(/assets/fonts/Lato-Medium.eot);
+    src: url(/assets/fonts/Lato-Medium.eot?#iefix) format("embedded-opentype"), url(/assets/fonts/Lato-Medium.woff2) format("woff2"), url(/assets/fonts/Lato-Medium.woff) format("woff"), url(/assets/fonts/Lato-Medium.ttf) format("truetype"), url(/assets/fonts/Lato-Medium.svg#Lato-Medium) format("svg");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: Lato-Semibold;
+    src: url(/assets/fonts/Lato-Semibold.eot);
+    src: url(/assets/fonts/Lato-Semibold.eot?#iefix) format("embedded-opentype"), url(/assets/fonts/Lato-Semibold.woff2) format("woff2"), url(/assets/fonts/Lato-Semibold.woff) format("woff"), url(/assets/fonts/Lato-Semibold.ttf) format("truetype"), url(/assets/fonts/Lato-Semibold.svg#Lato-Semibold) format("svg");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: Lato-Bold;
+    src: url(/assets/fonts/Lato-Bold.eot);
+    src: url(/assets/fonts/Lato-Bold.eot?#iefix) format("embedded-opentype"), url(/assets/fonts/Lato-Bold.woff2) format("woff2"), url(/assets/fonts/Lato-Bold.woff) format("woff"), url(/assets/fonts/Lato-Bold.ttf) format("truetype"), url(/assets/fonts/Lato-Bold.svg#Lato-Bold) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+@font-face {
+    font-family: Lato-BoldItalic;
+    src: url(/assets/fonts/Lato-BoldItalic.eot);
+    src: url(/assets/fonts/Lato-BoldItalic.eot?#iefix) format("embedded-opentype"), url(/assets/fonts/Lato-BoldItalic.woff2) format("woff2"), url(/assets/fonts/Lato-BoldItalic.woff) format("woff"), url(/assets/fonts/Lato-BoldItalic.ttf) format("truetype"), url(/assets/fonts/Lato-BoldItalic.svg#Lato-BoldItalic) format("svg");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap
+}
+
+html {
+    font-family: "Lato-Regular", sans-serif;
+    box-sizing: border-box;
+    -ms-overflow-style: scrollbar
+}
+
+*,
+::after,
+::before {
+    box-sizing: border-box
+}
+
+.container,
+.container-fluid,
+.container-lg,
+.container-md,
+.container-sm,
+.container-small,
+.container-xl {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto
+}
+
+.row {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin: 0 -15px
+}
+
+.congratulations_detail {
+    margin-bottom: 8rem;
+    padding-top: 4rem
+}
+
+.congratulations_detail .congratulations_sec {
+    padding: 4.6rem;
+    background: #f1f4f7;
+    border-radius: 24px
+}
+
+.congratulations_detail .congratulations_wrap {
+    display: flex;
+    justify-content: space-around;
+    align-items: center
+}
+
+.congratulations_detail .congratulations_wrap .mob_img {
+    display: none
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap .congratulations_text.desk_img {
+    display: block
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap .totalScore {
+    color: #12877f;
+    font-size: 4rem;
+    line-height: 4.4rem;
+    font-family: Lato-Bold;
+    margin-top: 1.6rem;
+    margin-bottom: 1.6rem
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap .quiz_comp_text {
+    color: #282828;
+    font-size: 2.4rem;
+    line-height: 3.2rem;
+    font-family: Lato-Bold;
+    margin-bottom: 2rem
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap p {
+    font-size: 1.6rem;
+    line-height: 2rem;
+    font-family: Lato-Bold;
+    margin-bottom: 3.2rem;
+    color: #282828
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap p #totalQue {
+    color: #165964
+}
+.congratulations_detail .congratulations_wrap .content_wrap p #correctAns {
+    color: #12877f
+}
+.congratulations_detail .congratulations_wrap .content_wrap .btn-wrap {
+    justify-content: start;
+    display: flex;
+    /* gap: 1.6rem */
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap .btn-wrap .btn-outline-light {
+    margin-right: 1.6rem;
+}
+
+.congratulations_detail .congratulations_wrap .content_wrap .btn-wrap .btn {
+    padding: .8rem 1.7rem;
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    min-width: 14rem
+}
+
+.congratulations_detail .quiz_summary_detail {
+    margin-top: 4.5rem
+}
+
+.congratulations_detail .quiz_summary_detail h3 {
+    font-size: 2.4rem;
+    line-height: 3.2rem;
+    font-family: Lato-Bold;
+    margin-bottom: 2rem;
+    color: #282828
+}
+
+.congratulations_detail .quiz_summary_detail .quiz_summary_list li {
+    margin-bottom: 2rem
+}
+
+.congratulations_detail .quiz_summary_detail .quiz_summary_list li .question {
+    font-size: 1.6rem;
+    line-height: 2rem;
+    font-family: Lato-Bold;
+    margin-bottom: .4rem;
+    color: #282828
+}
+
+.congratulations_detail .quiz_summary_detail .quiz_summary_list li .answer {
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-family: Lato-Regular;
+    color: #282828;
+    padding-left: 2rem
+}
+
+.congratulations_detail .quiz_summary_detail .quiz_summary_list li .answer span {
+    color: #d84008
+}
+
+.congratulations_detail .quiz_summary_detail .quiz_summary_list li .answer span.correct {
+    color: #12877f
+}
+
+.quizquestion {
+    padding: 4rem 0 8rem 0
+}
+
+.quizwrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.4rem
+}
+
+.quizwrap h1 {
+    font-size: 3.2rem;
+    line-height: 4.2rem;
+    font-family: Lato-Bold;
+    padding: 0
+}
+
+.quizwrap .question {
+    font-family: Lato-Bold;
+    font-size: 1.6rem;
+    line-height: 2rem;
+    min-width: 50px;
+    text-align: end;
+    letter-spacing: .16px
+}
+
+.quizwrap .question .intialcount {
+    color: #282828
+}
+
+.quizwrap .question .finalcount {
+    color: #6e6e6e
+}
+
+.questionwrap {
+    background: #f1f4f7;
+    padding: 2.4rem 2.4rem 5.6rem 2.4rem;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    border-radius: 12px
+}
+
+h2.questioncont {
+    font-size: 2.4rem;
+    line-height: 3.2rem;
+    margin-bottom: 3.2rem;
+    font-family: Lato-Bold;
+    color: #282828
+}
+
+.btnwrap {
+    text-align: center
+}
+
+.answerwrap {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    margin-bottom: 4rem
+}
+
+.answerwrap .radiobtnwrap {
+    display: block;
+    position: relative;
+    width: 100%;
+    background: #fff;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    border-radius: 8px;
+    margin-bottom: 2.4rem;
+    border: 1px solid #fff
+}
+
+.answerwrap .radiobtnwrap:last-child {
+    margin-bottom: 0
+}
+
+.answerwrap .radiobtnwrap input[type=radio] {
+    position: absolute;
+    visibility: hidden
+}
+
+.answerwrap .radiobtnwrap label {
+    padding: 1.35rem 2.4rem;
+    display: block;
+    position: relative;
+    font-family: Lato-Bold;
+    font-size: 1.8rem;
+    line-height: 2.4rem;
+    margin-bottom: 0;
+    cursor: pointer;
+    transition: all .25s linear
+}
+
+.answerwrap .radiobtnwrap:hover {
+    background: #f9f9f9
+}
+
+.answerwrap .radiobtnwrap.ansFalse {
+    border-color: #eb0000;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, .1)
+}
+
+.answerwrap .radiobtnwrap.ansFalse label {
+    color: #eb0000
+}
+.answerwrap .radiobtnwrap.ansTrue label {
+    color: #278829;
+  }
+
+.answerwrap .radiobtnwrap.ansFalse::after {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    content: "";
+    background-image: url(/images/default-source/revamp_new/unlearn/wrong.png);
+    width: 24px;
+    height: 24px;
+    transform: translateY(-12px);
+    
+}
+
+.answerwrap .radiobtnwrap.ansTrue {
+    border-color: #278829;
+    background: linear-gradient(0deg, #ebf9f8, #ebf9f8), linear-gradient(0deg, #278829, #278829);
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, .1)
+}
+.answerwrap .radiobtnwrap.ansFalse {
+    border-color: #ff3333;
+    background:linear-gradient(0deg, #fff4f4, #fff4f4), linear-gradient(0deg, #b43434, #b43434);
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, .1)
+}
+
+.answerwrap .radiobtnwrap.ansTrue::after {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    content: "";
+    background-image: url(/images/default-source/revamp_new/unlearn/currect.png);
+    width: 24px;
+    height: 24px;
+    transform: translateY(-12px)
+}
+
+.answerwrap .radiobtnwrap.hide-click label {
+    cursor: not-allowed
+}
+
+.correct_ans {
+    color: #278829;
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    font-family: Lato-Regular;
+    margin-bottom: 3.2rem
+}
+
+.correct_ans strong {
+    font-family: Lato-Bold
+}
+
+.btnwrap .btn {
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    min-width: 14rem;
+    padding: .8rem 1.6rem;
+    letter-spacing: .24px
+}
+
+.popularartical {
+    padding-bottom: 4rem
+}
+
+.popularartical .sec-heading {
+    font-size: 3.2rem;
+    line-height: 4.2rem;
+    margin-bottom: 2.4rem;
+    font-family: Lato-Bold;
+    color: #282828
+}
+
+.popularartical .card-slider .blog_link {
+    border: 1px solid #b4b4b4;
+    padding: 1.6rem;
+    background-color: #fff;
+    border-radius: 1.2rem;
+    display: block
+}
+
+.popularartical .card-slider .blog_link .img-wrap {
+    margin-bottom: 1.6rem;
+    border-radius: .8rem;
+    position: relative;
+    overflow: hidden
+}
+
+.popularartical .card-slider .blog_link .img-wrap img {
+    height: auto;
+    width: auto;
+    -webkit-transition: transform .5s ease-in-out;
+    -moz-transition: transform .5s ease-in-out;
+    -ms-transition: transform .5s ease-in-out;
+    -o-transition: transform .5s ease-in-out;
+    transition: transform .5s ease-in-out
+}
+
+.popularartical .card-slider .blog_link .img-wrap .card-label {
+    background: #f1f4f7;
+    padding: .2rem .8rem;
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+    font-family: Lato-Regular;
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    border-radius: .4rem;
+    color: #282828
+}
+
+.popularartical .card-slider .blog_link .card-detail {
+    font-size: 1.6rem;
+    line-height: 2rem;
+    font-family: Lato-Bold;
+    color: #282828;
+    margin-bottom: 1.6rem
+}
+
+.popularartical .card-slider .blog_link .date-time-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.popularartical .card-slider .blog_link .date-time-wrap .date {
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-family: Lato-Regular;
+    color: #282828
+}
+
+.popularartical .card-slider .blog_link .date-time-wrap .time {
+    background: #f1f4f7;
+    padding: .2rem .8rem;
+    display: flex;
+    justify-content: start;
+    align-items: center
+}
+
+.popularartical .card-slider .blog_link .date-time-wrap .time .time-icon {
+    margin-right: .4rem;
+    width: auto
+}
+
+.popularartical .card-slider .blog_link .date-time-wrap .time .time-detail {
+    font-size: 1.1rem;
+    line-height: inherit;
+    font-family: Lato-Regular;
+    color: #282828
+}
+
+.popularartical .card-slider .blog_link:hover .img-wrap img {
+    transform: scale(1.1)
+}
+
+.popularartical .owl-carousel .owl-nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 4rem
+}
+
+.popularartical .owl-carousel .owl-nav .owl-next,
+.popularartical .owl-carousel .owl-nav .owl-prev {
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+    font-family: Lato-Bold;
+    color: #ed1164;
+    background: 0 0;
+    margin: 0 2rem;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+}
+
+.popularartical .owl-carousel .owl-nav .owl-next.disabled,
+.popularartical .owl-carousel .owl-nav .owl-prev.disabled {
+    color: #b4b4b4
+}
+
+.popularartical .owl-carousel .owl-nav .owl-next.disabled img,
+.popularartical .owl-carousel .owl-nav .owl-prev.disabled img {
+    filter: grayscale(1);
+    opacity: .5
+}
+
+.popularartical .owl-carousel .owl-nav .owl-prev img {
+    margin-right: .8rem
+}
+
+.popularartical .owl-carousel .owl-nav .owl-next img {
+    margin-left: .8rem
+}
+
+.btn.btn-primary {
+    background-color: #97144d;
+    color: #fff;
+    border-color: transparent;
+    border-radius: 8px;
+    font-family: Lato-Bold;
+}
+
+.btn-primary:not(:disabled):not(.disabled):active {
+    background-color: #97144d;
+    border-color: #97144d;
+    box-shadow: none;
+}
+
+.btn.btn-outline-light {
+    border: 1px solid #e2e2e2;
+    background-color: #fff;
+    color: #97144d;
+    font-family: Lato-Bold;
+    border-radius: 8px;
+}
+
+.btn.btn-outline-light:hover {
+    background-color: #97144d;
+    color: #fff;
+}
+
+.btn-primary:not(:disabled):not(.disabled):active:focus {
+    box-shadow: none;
+}
+.congratulations_detail{
+    display: none;
+}
+.popularartical .card-slider .arrow-previous{
+    -webkit-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+.quiz-disclaimer
+{
+    padding-top: 2rem;
+}
+.card-slider.gallery .itemgallary {
+    width: 100%;
+}
+
+@media (min-width:576px) {
+
+    .container,
+    .container-sm,
+    .container-small {
+        max-width: 540px
+    }
+}
+
+@media (min-width:768px) {
+
+    .container,
+    .container-md,
+    .container-sm,
+    .container-small {
+        max-width: 720px
+    }
+}
+
+@media only screen and (min-width:768px) and (max-width:991px) {
+    .quizwrap h1 {
+        font-size: 2.4rem;
+        line-height: 3.2rem
+    }
+
+    h2.questioncont {
+        font-size: 1.8rem;
+        line-height: 2.4rem
+    }
+
+    .answerwrap .radiobtnwrap label {
+        font-size: 1.6rem;
+        line-height: 2rem
+    }
+}
+
+@media only screen and (min-width:991px) and (max-width:1024px) {
+    .popularartical .card-slider .blog_link .card-detail {
+        min-height: 7rem
+    }
+}
+
+@media (min-width:992px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-small {
+        max-width: 960px
+    }
+}
+
+@media only screen and (min-width:1025px) and (max-width:1199px) {
+    .popularartical .card-slider .blog_link .card-detail {
+        min-height: 6rem
+    }
+}
+
+@media (min-width:1200px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        max-width: 1170px
+    }
+
+    .container-small {
+        max-width: 1062px
+    }
+}
+@media (max-width:992px) {
+    .popularartical .card-slider .blog_link .img-wrap img
+    {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .card-slider.gallery .itemgallary {
+        width: 100% !important;
+    }
+    .congratulations_detail {
+        margin-bottom: 4rem;
+        padding-top: 2.4rem
+    }
+
+    .congratulations_detail .congratulations_sec {
+        padding: 4rem 1.6rem
+    }
+
+    .congratulations_detail .congratulations_wrap {
+        flex-direction: column
+    }
+
+    .congratulations_detail .congratulations_wrap .mob_img {
+        display: block
+    }
+
+    .congratulations_detail .congratulations_wrap .img_wrap {
+        text-align: center
+    }
+
+    .congratulations_detail .congratulations_wrap .img_wrap img {
+        width: 50%;
+        height: auto;
+        text-align: center;
+        margin-top: 1.6rem
+    }
+
+    .congratulations_detail .congratulations_wrap .content_wrap {
+        text-align: center
+    }
+
+    .congratulations_detail .congratulations_wrap .content_wrap .congratulations_text.desk_img {
+        display: none
+    }
+
+    .congratulations_detail .congratulations_wrap .content_wrap .totalScore {
+        margin-bottom: .8rem
+    }
+
+    .congratulations_detail .congratulations_wrap .content_wrap .quiz_comp_text {
+        margin-bottom: 1.6rem
+    }
+
+    .congratulations_detail .congratulations_wrap .content_wrap p {
+        padding: 0 3rem;
+        margin-bottom: 2.4rem
+    }
+
+    .congratulations_detail .congratulations_wrap .content_wrap .btn-wrap {
+        justify-content: center
+    }
+
+    .congratulations_detail .quiz_summary_detail {
+        margin-top: 0
+    }
+
+    .congratulations_detail .quiz_summary_detail h3 {
+        font-size: 2rem;
+        line-height: 2.6rem;
+        margin-top: 4rem
+    }
+
+    .congratulations_detail .quiz_summary_detail .quiz_summary_list li .answer {
+        padding: 0
+    }
+
+    .quizquestion {
+        padding: 2.4rem 0 4rem 0
+    }
+
+    .quizwrap {
+        align-items: end
+    }
+
+    .quizwrap h1 {
+        font-size: 2.4rem;
+        line-height: 3.2rem;
+
+    }
+
+    .questionwrap {
+        padding: 1.6rem 1.6rem 2.4rem 1.6rem;
+    }
+
+    h2.questioncont {
+        font-size: 1.8rem;
+        line-height: 2.4rem;
+        margin-bottom: 1.6rem
+    }
+
+    .answerwrap {
+        margin-bottom: 3.2rem
+    }
+
+    .answerwrap .radiobtnwrap {
+        margin-bottom: 1.6rem
+    }
+
+    .answerwrap .radiobtnwrap label {
+        font-size: 1.6rem;
+        line-height: 2rem
+    }
+
+    .correct_ans {
+        margin-bottom: 1.6rem
+    }
+
+    .popularartical {
+        padding-bottom: 2rem
+    }
+
+    .popularartical .sec-heading {
+        font-size: 2.4rem;
+        line-height: 3.2rem;
+        margin-bottom: 1.2rem
+    }
+
+    .popularartical .card-slider .blog_link .card-detail {
+        min-height: 4rem
+    }
+
+    .popularartical .owl-carousel .owl-item img {
+        height: 21rem
+    }
+
+    .popularartical .owl-carousel .owl-nav {
+        justify-content: space-between;
+        margin-top: 1.7rem
+    }
+
+    .popularartical .owl-carousel .owl-nav .owl-next,
+    .popularartical .owl-carousel .owl-nav .owl-prev {
+        margin: 0;
+        padding: .8rem .4rem !important
+    }
+}
+
+/* code for quiz cards  */
+.gallery .item {
+    min-height: 260px;
+}
+
+@media only screen and (max-width: 575px) {
+    .gallery .item {
+        min-height: 320px;
+    }
+}

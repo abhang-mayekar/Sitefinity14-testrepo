@@ -1,0 +1,673 @@
+body {
+    font-size: 15px
+}
+
+a {
+    color: #0d0d0d;
+    transition: .3s;
+    -webkit-transition: .3s;
+    -moz-transition: .3s
+}
+
+a:hover,
+a:focus {
+    text-decoration: none
+}
+
+.mgcrd-appynow {
+    position: fixed;
+    display: inline-block;
+    left: 0;
+    top: 50%;
+    margin-top: -36px;
+    z-index: 11
+}
+
+.mgcrd-nav {
+    position: relative;
+    padding: 0;
+    z-index: 2 !important;
+    background: #e7e7e7
+}
+
+ 
+.mgcrd-nav ul.navMobHide {
+    padding: 0 15px;
+    font-size: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    width: 100%;
+}
+.mgcrd-nav ul.navMobHide li {
+    padding: 0;
+    display: inline-block;
+    width: 25%;
+    text-align: center;
+    letter-spacing: 1px
+}
+
+.mgcrd-nav ul.navMobHide li a {
+    display: block;
+    padding: 12px 15px;
+    color: #000;
+    font-size: 18px
+}
+
+.mgcrd-nav ul.navMobHide li a:hover,
+.mgcrd-nav ul.navMobHide li a:focus,
+.mgcrd-nav ul.navMobHide li a.active {
+    color: #fff;
+    background: #232020;
+    /*background-image:url(../img/magnuscard/bg-tabs.jpg)*/
+}
+
+.mgcrd-nav .navselect {
+    padding: 5px 0;
+    font-size: 18px;
+    position: relative;
+    background: white;
+    margin: 0 15px;
+    height: auto;
+    color: #a31d48;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+    display: none;
+}
+
+.mgcrd-nav .navselect::after {
+    content: "";
+    position: absolute;
+    background-repeat: no-repeat;
+    width: 20px;
+    height: 20px;
+    top: 10px;
+    right: 5px
+}
+
+.mgcrd-section {
+    width: 100%;
+    background: #000;
+    font-size: 0;
+    overflow: hidden
+}
+
+.mgcrd-col-6 {
+    width: 50%;
+    display: inline-block
+}
+
+.mgcrd-section .mgcrd-left,
+.mgcrd-section .mgcrd-right {
+    font-size: 14px;
+    min-height: 640px
+}
+
+.mgcrd-section .mgcrd-left {
+    padding: 24px 45px 0;
+    vertical-align: top;
+    text-align: center;
+    background: #e3e3e3
+}
+
+.mgcrd-section .mgcrd-right {
+    padding: 24px 45px 0;
+    background: #000;
+    color: #fff;
+    vertical-align: middle;
+}
+
+.mgcrd-heading-left {
+    font-size: 20px;
+    color: #ae285d;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 4px
+}
+
+.mgcrd-heading-right {
+    font-size: 24px;
+    color: #fff;
+    line-height: 1;
+    margin-bottom: 20px;
+    /*font-weight: 600;*/
+}
+
+.mgcrd-list {
+    margin-bottom: 18px
+}
+
+.mgcrd-list .btn-know-more {
+    margin-top: 5px
+}
+
+.mgcrd-list .list-heading {
+    margin-bottom: 5px;
+    /*font-weight:600;*/
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.mgcrd-listing li {
+    position: relative;
+    padding: 2px 0 2px 15px
+}
+
+.mgcrd-listing li:before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #fff;
+    position: absolute;
+    left: 0;
+    top: 10px
+}
+
+.mgcrd-listing li.list-heading {
+    font-weight: 600;
+    padding-left: 0;
+    font-size: 16px
+}
+
+.mgcrd-listing li.list-heading::before,
+.features-listing li.list-heading::before {
+    content: none
+}
+
+.listing-secondary li:before {
+    background: #ae285d
+}
+
+.features-listing li:before {
+    background: #454545;
+    width: 7px;
+    height: 7px;
+    top: 15px
+}
+
+.features-listing li.list-heading {
+    font-weight: 600;
+    padding-left: 0;
+    font-size: 16px;
+    color: #ae285d
+}
+
+.features-listing li {
+    padding: 8px 0 8px 15px
+}
+
+.travel-stay,
+.lifestyle-ent,
+.health-wellness,
+.more-benefits {
+    padding: 30px 0 0
+}
+
+.lifestyle-ent .mgcrd-right,
+.more-benefits .mgcrd-right {
+    float: left
+}
+
+.mgcrd-accordion {
+    margin-bottom: 0
+}
+
+.mgcrd-accordion .panel-heading {
+    background: #000;
+    color: #fff;
+    border-radius: 0;
+    padding: 15px 25px
+}
+
+.mgcrd-accordion .panel-heading h4 {
+    font-size: 22px
+}
+
+.mgcrd-accordion .panel-heading h4 a {
+    color: #fff;
+    display: block;
+    position: relative;
+    padding-right: 24px
+}
+
+.mgcrd-accordion .panel-heading h4 a::after {
+    content: url(/images/default-source/magnus/png/icon-close.png);
+    display: inline-block;
+    position: absolute;
+    right: 0;
+    top: -1px;
+    z-index: 2;
+    color: #dc2126;
+    transform: rotate(135deg);
+    -webkit-transform: rotate(135deg);
+    -ms-transform: rotate(135deg);
+    transition: .3s;
+    -webkit-transition: .3s;
+    -moz-transition: .3s
+}
+
+.mgcrd-accordion .panel-heading h4 a.collapsed::after {
+    transform: rotate(0deg);
+    -webkit-transform: rotate(0deg);
+    -ms-transform: rotate(0deg)
+}
+
+.mgcrd-accordion .panel {
+    border: 0
+}
+
+.mgcrd-accordion .panel-body {
+    background: #f7f7f7;
+    border: 0
+}
+
+.mgcrd-accordion .card-img {
+    text-align: center;
+    margin: 20px 0
+}
+
+.offers-list {
+    background: #fff;
+    text-align: center;
+    width: 225px;
+    height: 225px;
+    border-radius: 50%;
+    padding: 18px;
+    overflow: hidden;
+    margin: 0 auto 25px
+}
+
+.offers-list img {
+    margin-bottom: 10px
+}
+
+.offers-list p {
+    font-size: 18px;
+    line-height: 1.2
+}
+
+.offers-list a {
+    display: block
+}
+
+.offers-list a img {
+    -webkit-filter: grayscale(100%);
+    -moz-filter: grayscale(100%);
+    filter: grayscale(100%);
+    transition: .3s;
+    -webkit-transition: .3s;
+    -moz-transition: .3s
+}
+
+.offers-list a:hover img,
+.offers-list a:focus img {
+    -webkit-filter: grayscale(0%);
+    -moz-filter: grayscale(0%);
+    filter: grayscale(0%)
+}
+
+.offers-list a p {
+    color: #0d0d0d
+}
+
+.offers-list a:hover p,
+.offers-list a:focus p {
+    color: #0d0d0d
+}
+
+.know-card,
+.eligibility-segment,
+.offers-experiences {
+    margin-top: 30px
+}
+
+.know-card .panel-body {
+    padding: 25px 15px
+}
+
+.offers-experiences .segments-holder {
+    padding: 35px 0 15px;
+    max-width: 850px;
+    margin: 0 auto
+}
+
+.eligibility-segment .panel-body {
+    padding: 50px 15px 20px
+}
+
+.elig-list {
+    padding: 0 40px;
+    margin-bottom: 40px
+}
+
+.elig-list h5 {
+    color: #000;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px
+}
+
+.elig-note {
+    color: #ae285d;
+    margin-top: 15px
+}
+
+.elig-list.border-right {
+    border-right: 1px solid #000
+}
+
+.cons-services {
+    padding: 50px 0;
+    background: #e6e6e6;
+    text-align: center;
+    margin-top: 50px
+}
+
+.cons-heading {
+    margin-bottom: 40px
+}
+
+.cons-heading h3 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 12px
+}
+
+.cons-heading p {
+    font-size: 18px;
+    letter-spacing: 4px
+}
+
+.cons-text {
+    margin-bottom: 30px
+}
+
+.cons-text h5 {
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 10px
+}
+
+.link-primary {
+    color: #e6105d;
+    text-decoration: underline
+}
+
+.link-primary:hover,
+.link-primary:focus {
+    color: #000;
+    text-decoration: underline
+}
+
+.btn-mgcrd-bordered {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ec1864 !important;
+    padding: 10px 20px;
+    border: 1px solid #ec1864
+}
+
+.btn-mgcrd-bordered:hover,
+.btn-mgcrd-bordered:focus {
+    color: #000 !important;
+    border-color: #000
+}
+
+.btn-mgcrd-borderedblk {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000 !important;
+    padding: 10px 20px;
+    border: 1px solid #000
+}
+
+.btn-mgcrd-borderedblk:hover,
+.btn-mgcrd-borderedblk:focus {
+    color: #981c50 !important;
+    border-color: #981c50
+}
+
+.btn-know-more {
+    display: inline-block;
+    padding: 2px 12px;
+    color: #fff !important;
+    font-size: 12px;
+    text-transform: uppercase;
+    background: #ae285d;
+    border-radius: 10px;
+    transition: .3s;
+    -webkit-transition: .3s;
+    -moz-transition: .3s
+}
+
+.btn-know-more span {
+    display: none;
+    opacity: 0;
+    margin-right: 5px
+}
+
+.btn-know-more:hover span,
+.btn-know-more:focus span {
+    display: inline-block;
+    opacity: 1
+}
+
+.reach-us {
+    padding: 40px 0 20px;
+    background: url(/images/default-source/magnus/jpg/bg-reach-us.jpg);
+    color: #000
+}
+
+.reach-us-list {
+    margin-bottom: 40px
+}
+
+.reach-us-list h2 {
+    font-size: 24px;
+    color: #981c50;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 20px
+}
+
+.reach-us-list p {
+    line-height: 1.8
+}
+
+.reach-us-list a {
+    color: #000;
+    line-height: 1.8
+}
+
+.reach-us-list a:hover,
+.reach-us-list a:focus {
+    color: #981c50
+}
+
+.features-list {
+    padding: 85px 0;
+    border-bottom: 1px dashed #000;
+    overflow: hidden
+}
+
+.features-list .features-img {
+    float: left;
+    display: block;
+    margin-right: 35px
+}
+
+.features-list .features-content {
+    overflow: hidden
+}
+
+.features-list .features-content h5 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px
+}
+
+.features-list .features-content .features-listing {
+    margin-top: 15px
+}
+
+.features-list .btn-mgcrd-borderedblk {
+    margin-top: 20px
+}
+
+.features-list.last-list {
+    border: 0;
+    padding-bottom: 0
+}
+
+@media screen and (max-width:1199px) {
+    .mgcrd-nav ul.navMobHide li a {
+        font-size: 16px
+    }
+}
+
+@media screen and (max-width:991.98px) {
+    .mgcrd-col-6 {
+        display: block;
+        width: 100%
+    }
+
+    .mgcrd-section .mgcrd-left,
+    .mgcrd-section .mgcrd-right {
+        min-height: 100%
+    }
+
+    .lifestyle-ent .mgcrd-right,
+    .more-benefits .mgcrd-right {
+        float: none
+    }
+
+    .mgcrd-section .mgcrd-right {
+        padding: 40px 70px 20px
+    }
+
+    .offers-list {
+        width: 205px;
+        height: 205px;
+        padding: 8px
+    }
+
+    .offers-list img {
+        margin-bottom: 5px
+    }
+
+    .elig-list.border-right {
+        border-right: 0;
+        border-bottom: 1px solid #000;
+        padding-bottom: 40px
+    }
+
+    .mgcrd-nav {
+        padding: 15px 0
+    }
+
+    .mgcrd-nav .navselect {
+        display: block;
+        width: 100%;
+    }
+   
+
+    .mgcrd-nav ul.navMobHide {
+        display: none
+    }
+
+    .mgcrd-nav ul.navMobHide li {
+        width: 100%;
+        background: #fff
+    }
+
+    .mgcrd-nav ul.navMobHide li a {
+        font-size: 13px;
+        color: #989a9a;
+        font-weight: 600;
+        padding: 8px 0;
+        display: block;
+        text-transform: uppercase
+    }
+}
+
+@media screen and (max-width:767.98px) {
+    .travel-stay {
+        padding: 30px 0 0
+    }
+
+    .lifestyle-ent,
+    .health-wellness,
+    .more-benefits {
+        padding: 30px 0 0
+    }
+
+    .features-list .features-img {
+        float: none;
+        margin-right: 0;
+        text-align: center;
+        margin-bottom: 30px
+    }
+}
+
+@media screen and (max-width:575.98px) {
+    .mgcrd-accordion .panel-heading {
+        padding: 15px
+    }
+
+    .mgcrd-accordion .panel-heading h4 {
+        font-size: 20px
+    }
+
+    .mgcrd-section .mgcrd-left {
+        padding: 20px 15px 0
+    }
+
+    .mgcrd-section .mgcrd-right {
+        padding: 20px 15px 0
+    }
+
+    .mgcrd-heading-right {
+        font-size: 30px
+    }
+
+    .mgcrd-heading-left {
+        font-size: 18px
+    }
+
+    .eligibility-segment .panel-body {
+        padding: 15px
+    }
+
+    .eligibility-segment .segments-holder {
+        padding: 15px 0 0
+    }
+
+    .elig-list {
+        padding: 0 20px
+    }
+
+    .reach-us {
+        padding: 50px 0 10px
+    }
+
+    .cons-services {
+        padding: 50px 0;
+        margin-top: 50px
+    }
+
+    .cons-heading h3 {
+        font-size: 25px
+    }
+
+    .cons-text h5 {
+        font-size: 16px
+    }
+}

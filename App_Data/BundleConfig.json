@@ -1,0 +1,1707 @@
+[
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/homepage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/global.css",
+      "~/assets/css/calculators.css",
+      "~/assets/css/emi-calculator.css",
+      "~/assets/css/fd-calculator.css",
+      "~/assets/css/home.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Homepage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/vendor/jquery.cardslider.min.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/global.js",
+      "~/assets/js/home-calculators.js",
+      "~/assets/js/home-calculators-fd.js",
+      "~/assets/js/home-calculators-sip.js",
+      "~/assets/js/home-calculators-ppf.js",
+      "~/assets/js/home.js",
+      "~/assets/js/vendor/lottie.js",
+      "~/assets/js/vendor/lottie-player.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js",
+      "~/assets/js/main_cug.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/homepage_Optimization.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/calculators.css",
+      "~/assets/css/emi-calculator.css",
+      "~/assets/css/fd-calculator.css",
+      "~/assets/css/sip-calculator.css",
+      "~/assets/css/home.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Homepage_Optimization.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/vendor/jquery.cardslider.min.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/home-calculators.js",
+      "~/assets/js/home-calculators-fd.js",
+      "~/assets/js/home-calculators-sip.js",
+      "~/assets/js/home-calculators-ppf.js",
+      "~/assets/js/home.js",
+      "~/assets/js/vendor/lottie.js",
+      "~/assets/js/vendor/lottie-player.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js",
+      "~/assets/js/main_cug.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/Categorypage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/global.css",
+      "~/assets/css/category.css",
+      "~/assets/css/seo.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Categorypage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/vendor/swiper-bundle.min.js",
+      "~/assets/js/vendor/jquery.cardslider.min.js",
+      "~/assets/js/vendor/jquery-ui.min.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/vendor/jquery.marquee.min.js",
+      "~/assets/js/category.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/Categorypage_Optimization.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/swiper-bundle.min.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/global.css",
+      "~/assets/css/product.css",
+      "~/assets/css/Developer.css",
+      "~/assets/css/category.css",
+      "~/assets/css/seo.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Categorypage_Optimization.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/vendor/swiper-bundle.min.js",
+      "~/assets/js/vendor/jquery.cardslider.min.js",
+      "~/assets/js/vendor/jquery-ui.min.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/vendor/jquery.marquee.min.js",
+      "~/assets/js/category.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/Productpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/product.css",
+      "~/assets/css/seo.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css",
+      "~/assets/css/calculators.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Productpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/product.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js",
+      "~/assets/js/personal-loan.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/CalculatorPageCommon.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/interest-schedule.css",
+      "~/assets/css/calculators.css",
+      "~/assets/css/fees-charges.css"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/CalculatorPageSIP.css",
+    "inputFiles": [
+      "~/assets/css/sip-calculator.css"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/CalculatorPage.css",
+    "inputFiles": [
+      "~/assets/css/product.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+      
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/CalculatorPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/listingpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/listing.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/listingpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/listing.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/header.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/interestpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/interest-rate-charges.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/interestpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/interest-rate.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/faqpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css",
+      "~/assets/css/faq.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/faqpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/contentpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/content.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/contentpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/content.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/burgundypage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/burgundy.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/burgundypage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/burgundy.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/detailpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/seo.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/detailpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/seo.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/CareerPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/career-master.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/CareerPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/owl.vendor.js",
+	"~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/career-master.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ArchivePage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/archive.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ArchivePage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/archive.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OpenToAxisPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/open-by-axis.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OpenToAxisPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/open-by-axis.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/CsrPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/swiper-bundle.min.css",
+      "~/assets/css/csr-sustainability.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/CsrPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/csr-sustainability.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/MakePaymentInnerPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/make-payment-inner.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/MakePaymentInnerPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/make-payment-inner.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/Team.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/teams.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Team.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/vendor.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/teams.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ProfilePage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/profile.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ProfilePage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/AboutUspage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/swiper-bundle.min.css",
+      "~/assets/css/about-us.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/AboutUspage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/swiper-bundle.min.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/about-us.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ContactUspage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/contact-us.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ContactUspage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/contact-us.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/DilSeOpenpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/dilse-open.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/DilSeOpenpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/dilse-open.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/MakePaymentpage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/make-payment.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/MakePaymentpage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/vendor/lottie.js",
+      "~/assets/js/vendor/lottie-player.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/AgriPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/fees-charges.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css",
+      "~/assets/css/agri.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/AgriPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/vendor/rangeslider.min.js",
+      "~/assets/js/agri.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/SmePage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/sme.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/SmePage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/sme.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/CorporatePage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/corporate.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/CorporatePage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/jquery.cardslider.min.js",
+      "~/assets/js/corporate.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/PriorityPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/priority.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/PriorityPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/priority.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/NriPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nri.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/NriPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/lottie.js",
+      "~/assets/js/nri.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/NriVasPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nri-vas.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/NriVasPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/nri-vas.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OfferHomeMaster.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/offer-home-master.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OfferHomeMaster.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/offer-home-master.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OfferInner.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/offer-inner-master.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OfferInner.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/offer-inner-master.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OfferRewards.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/offer-rewards.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OfferRewards.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/offer-rewards.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OfferLandingEdgeRewards.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/offer-landing-edge-rewards.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OfferLandingEdgeRewards.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/offer-landing-edge-rewards.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OfferLandingOnline.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/offer-landing-online-offers.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OfferLandingOnline.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/offer-landing-online-offers.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ShareHolderPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/shareholders.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ShareHolderPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/shareholders.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ShareHolderCornerPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/shareholders-financial.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ShareHolderCornerPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/shareholders.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ShareholderFinance.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/shareholders-financial.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ShareholderFinance.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/shareholders.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/GiftCityMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/gift-city.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/GiftCityMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/gift-city.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/GiftCityInners.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/gift-city-inner.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/GiftCityInners.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/gift-city-inner.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/BurgundyHome.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/calculators.css",
+      "~/assets/css/burgundy-home.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/BurgundyHome.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/vendor/jquery.cardslider.min.js",
+      "~/assets/js/vendor/chart.js",
+      "~/assets/js/home-loan-emi-calc.js",
+      "~/assets/js/burgundy-home.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/LogoutMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/logout.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/LogoutMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/logout.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/Error404.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/404-error.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/Error404.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/InterestRatesMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/interest-rates.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/InterestRatesMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/interest-rates.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/NeoForBiz.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/swiper.css",
+      "~/assets/css/bootstrap.min.css",
+      "~/assets/css/velocity.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/NeoForBiz.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/swiper.js",
+      "~/assets/js/velocity.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ComparePage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/compare-page.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ComparePage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/compare-page.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/ReserveCC.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/global.css",
+      "~/assets/css/main-min.css",
+      "~/assets/css/ie-style-min.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/ReserveCC.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/forexcard.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OffersCategory.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/offers-category.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OffersCategory.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OffersBrand.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/offers-by-brands.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OffersBrand.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/OffersByCategoriesPage.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/offers-by-categories.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/OffersByCategoriesPage.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/UnlearnMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/UnlearnMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/NewUnlearn.js",
+      "~/assets/js/forexcard.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/BlogMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/blog-details.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/BlogMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/blog-details.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/BlogListing.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/header.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/unlearn-tech-up.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/BlogListing.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/global.js",
+      "~/assets/js/unlearn-tech-upgrade.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/QuizList.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+        "~/assets/css/aos.css",
+        "~/assets/css/accessibility.css",
+        "~/assets/css/quiz.css",
+        "~/assets/css/learninghub-global.css",
+        "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/QuizList.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+        "~/assets/js/vendor/aos.js",
+        "~/assets/js/header.js",
+        "~/assets/js/quiz.js",
+        "~/assets/js/learninghub-global.js",
+        "~/assets/js/Developer.js",
+        "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/LearningPathwayMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/learning-pathway.css",
+      "~/assets/css/learninghub-global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/LearningPathwayMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/learninghub-global.js",
+      "~/assets/js/learning-pathway.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/LearningHubMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/learninghubhome.css",
+      "~/assets/css/learninghub-global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/LearningHubMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/learninghub-global.js",
+      "~/assets/js/learninghubhome.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/LearningFinancialConceptMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/saving.css",
+      "~/assets/css/learninghub-global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/LearningFinancialConceptMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/learninghub-global.js",
+      "~/assets/js/saving.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/BankSmartMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/nanoscroller.css",
+      "~/assets/css/swiper-bundle.min.css",
+      "~/assets/css/cardslider.css",
+      "~/assets/css/bank-smart.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/BankSmartMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/vendor/jquery.nanoscroller.min.js",
+      "~/assets/js/vendor/jquery.cardslider.min.js",
+      "~/assets/js/vendor/swiper-bundle.min.js",
+      "~/assets/js/vendor/lottie.js",
+      "~/assets/js/bank-smart.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "css",
+    "outputFileName": "~/assets/css/BankSmartHomeMain.css",
+    "inputFiles": [
+      "~/assets/css/sumoselect.min.css",
+      "~/assets/css/owl.carousel.min.css",
+      "~/assets/css/aos.css",
+      "~/assets/css/accessibility.css",
+      "~/assets/css/bank-smart-home.css",
+      "~/assets/css/global.css",
+      "~/assets/css/Developer.css"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/BankSmartHomeMain.js",
+    "inputFiles": [
+      "~/assets/js/vendor/jquery.sumoselect.min.js",
+      "~/assets/js/vendor/owl.carousel.min.js",
+      "~/assets/js/vendor/aos.js",
+      "~/assets/js/header.js",
+      "~/assets/js/bank-smart-home.js",
+      "~/assets/js/global.js",
+      "~/assets/js/Developer.js",
+      "~/assets/js/Custom.js"
+    ]
+  },
+  {
+    "Type": "js",
+    "outputFileName": "~/assets/js/FinderCreditCard.js",
+    "inputFiles": [
+      "~/assets/customjs/CreditCardFinder.js",
+      "~/assets/customjs/CompareCards.js"
+    ]
+  }
+
+]

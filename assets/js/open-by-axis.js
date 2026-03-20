@@ -1,0 +1,1 @@
+function BannerSlider(){$(".banner-slider").owlCarousel({loop:!0,margin:10,nav:!1,dots:!0,items:1,autoplay:!0,autoplaySpeed:4e3,autoplayHoverPause:!0})}$(document).ready((function(){BannerSlider()}));let stickyQr=document.querySelector(".sticky-qr");window.addEventListener("scroll",(()=>{window.scrollY>6850?stickyQr.style.display="none":stickyQr.style.display="block"}));

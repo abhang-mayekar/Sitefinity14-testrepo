@@ -1,0 +1,54 @@
+.cards-for-you .compare-card .btn-primary.SingleButton, .cards-for-you .basic-card .btn-primary.SingleButton, .send-money-tabs .basic-card .btn-primary.SingleButton, .listing .cards-wrapper .btn-primary.SingleButton{
+    width:100%
+}
+
+.offers-card-wrap .compare-card .bottom-content .span-wrap .span-icon .icon-link.active {
+    color: #ed1164;
+}
+/* Autocomplete Dropdown Wrapper */
+.autocomplete-dropdown {
+    position: absolute;
+    width: 100%;
+    max-width: 300px; /* Adjust as needed */
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    display: none; /* Hidden by default */
+    max-height: 200px;
+    overflow: auto;
+}
+
+/* Dropdown Items */
+.autocomplete-dropdown .autocomplete-item {
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Hover Effect */
+.autocomplete-dropdown .autocomplete-item:hover {
+    background: #f5d7de; /* Light pink highlight */
+}
+
+/* Active/Visible State */
+.autocomplete-dropdown.active {
+    display: block;
+}
+.autocomplete-dropdown::-webkit-scrollbar {
+    width: .1875rem;
+}
+.autocomplete-dropdown::-webkit-scrollbar-track {
+    background-color: #E2E2E2;
+    border-radius: 1rem;
+}
+ .autocomplete-dropdown::-webkit-scrollbar-corner {
+    border-radius: 1rem;
+}
+.autocomplete-dropdown::-webkit-scrollbar-thumb {
+    background-color:#97144d;
+    border-radius: 1rem;
+}
+

@@ -1,0 +1,260 @@
+﻿@using Telerik.Sitefinity.Frontend.Mvc.Helpers
+@using AxisBank_Revamp.Common
+
+<!DOCTYPE html>
+
+<html lang="en" class="accessibility">
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        {
+            const load = () => {
+                document.querySelectorAll("script[data-type='lazy']").forEach(el => el.src = el.getAttribute("data-src"));
+                document.querySelectorAll("iframe[data-type='lazy']").forEach(el => el.src = el.getAttribute("data-src"));
+            }
+            const timer = setTimeout(load, 5000);
+            const trigger = () => { load(); clearTimeout(timer); }
+            ["mouseover", "keydown", "touchmove", "touchstart"].forEach(e => window.addEventListener(e, trigger, { passive: true, once: true }));
+        }
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    </script>
+    <script data-type="lazy" data-src="https://www.googletagmanager.com/gtm.js?id=GTM-TFJQKFG"></script>
+    <!-- End Google Tag Manager -->
+    <title>Axis Bank</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="We are third largest private sector bank in India offering entire spectrum of financial services for personal &amp; corporate banking.">
+    <meta name="keywords" content="axis bank, online banking, internet banking, personal banking, corporate, nri, bank, banking services">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <link href="~/assets/images/favicon.ico" type="image/ico/gif" sizes="16x16" rel="shortcut icon">
+
+
+    @if (!Request.Url.AbsoluteUri.ToString().ToLower().Contains("action/edit") && !Request.Url.AbsoluteUri.ToString().ToLower().Contains("template"))
+    {
+        <link rel="preload" fetchpriority="high" as="font" href="~/assets/fonts/Lato-Regular.woff2" crossorigin="anonymous">
+        <link rel="preload" fetchpriority="high" as="font" href="~/assets/fonts/Lato-Medium.woff2" crossorigin="anonymous">
+        <link rel="preload" fetchpriority="high" as="font" href="~/assets/fonts/Lato-Semibold.woff2" crossorigin="anonymous">
+        <link rel="preload" fetchpriority="high" as="font" href="~/assets/fonts/Lato-Bold.woff2" crossorigin="anonymous">
+        <link rel="preload" fetchpriority="high" as="font" href="~/assets/fonts/Lato-BoldItalic.woff2" crossorigin="anonymous">
+        <link rel="preload" fetchpriority="high" as="font" href="~/assets/css/sumoselect.min.css">
+        <link rel="preload" fetchpriority="high" as="style" href="~/assets/css/aos.css">
+        <link rel="preload" fetchpriority="high" as="style" href="~/assets/css/accessibility.css">
+        <link rel="preload" fetchpriority="high" as="style" href="~/assets/css/global.css">
+        <link rel="preload" fetchpriority="high" as="style" href="~/assets/css/vendorgrid.css">
+
+        <link href="~/assets/css/vendorgrid.css" rel="stylesheet" defer>
+
+        @Html.RenderAllStyles("~/assets/css/Error404.css", AppSettings.MinifyStyles, false)
+
+        @*<link rel="stylesheet" href="~/assets/css/aos.css">
+            <link rel="stylesheet" href="~/assets/css/sumoselect.min.css">
+            <link rel="stylesheet" href="~/assets/css/accessibility.css">
+            <link rel="stylesheet" href="~/assets/css/404-error.css">
+            <link rel="stylesheet" href="~/assets/css/global.css">*@
+
+        <link href="~/assets/css/Custom.css" rel="stylesheet" defer>
+        <link rel="stylesheet" href="~/assets/css/main_cug.css">
+
+
+
+        //Adobe Scripts
+        <script src="https://assets.adobedtm.com/99ed9185474c/10779c8a7e8e/launch-777fe2e6eff0.min.js" async></script>
+        <script src="https://assets.adobedtm.com/99ed9185474c/48d3ca71b704/launch-ba5be6edbf5b.min.js" async></script>
+
+        <script src="~/assets/js/vendor/jquery-3.7.1.min.js"></script>
+    }
+
+    <script type="text/javascript" defer>
+        var clevertap = { event: [], profile: [], account: [], onUserLogin: [], region: 'in1', notifications: [], privacy: [] };
+        // replace with the CLEVERTAP_ACCOUNT_ID with the actual ACCOUNT ID value from your Dashboard -> Settings page
+        clevertap.account.push({ "id": "TEST-Z48-76W-WW6Z" });
+        clevertap.privacy.push({ optOut: false });
+        clevertap.privacy.push({ useIP: true });
+        //set the flag to true, if the user agrees to share their IP data
+        (function () {
+            var wzrk = document.createElement('script');
+            wzrk.type = 'text/javascript';
+            wzrk.async = true;
+            wzrk.src = ('https:' == document.location.protocol ? 'https://d2r1yp2w7bby2u.cloudfront.net' : 'http://static.clevertap.com') + '/js/clevertap.min.js';
+            var s = document.getElementsByTagName('script')[0];
+            s.parentNode.insertBefore(wzrk, s);
+        })();
+    </script>
+    <noscript>
+            <style>
+            [data-aos] {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .owl-carousel {
+                display: block !important;
+                overflow: visible !important;
+                }
+                .owl-carousel .item {
+                display: inline-block !important;
+                width: 100% !important; /* Or a fixed width */
+                }
+            </style>
+        </noscript>
+        <meta name="google-site-verification" content="N8aSIPz8W1jApC0xZJEDNz1mW1sKn-QwZOFOhS1eUrk" />
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFJQKFG"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Start loader  -->
+    <!-- Start End  -->
+    <!-- Start Header-->
+    <header class="header">
+        <div class="header-container-main">
+            @Html.SfPlaceHolder("Logo")
+        </div>
+
+        <div class="nav-level1">
+            <a href="#" class="offcanvas-logo lg-hide">
+                <img src="/assets/images/axis-bank-mob.svg" data-src="/assets/images/axis-bank-mob.svg" data-normal="/assets/images/axis-bank-mob.svg" data-dark="/assets/images/axis-bank-mob-dark.svg" alt="Axis Bank" title="Axis Bank" class="darkImg">
+            </a>
+            @Html.SfPlaceHolder("NavPrimaryMain")
+            @Html.SfPlaceHolder("SearchContainerMob")
+            <div class="navigationmenu">
+                @Html.SfPlaceHolder("NavigationMenu")
+            </div>
+    </header>
+
+    <!-- End Header-->
+    <!-- Start main content-->
+    <div class="pageWrapper 404error">
+        <section class="breadcrumb-wrap">
+            <div class="container">
+                @Html.SfPlaceHolder("Breadcrumb")
+            </div>
+        </section>
+
+        @Html.SfPlaceHolder("Body")
+        <div id="scrollToTopBtn" class="scrollToTopBtn"><a href="javascript:void(0);" title="Scroll To Top" class="top-icon"><span class="icon icon-top-scroll-1"></span><span class="title">Scroll To Top</span></a></div>
+
+    </div>
+    <!-- End main content-->
+    <!-- Start footer-->
+    <footer>
+        @Html.SfPlaceHolder("ErrorFooter")
+        <script>
+            function targetPageParams() {
+                return {
+                    "at_property": "ace7261c-7e01-482a-47b6-bb1a5ec30863"
+                };
+            }
+        </script>
+    </footer>
+    <div class="copyright-wrap">
+        @Html.SfPlaceHolder("CopyrightWrap")
+    </div>
+    <!-- End footer-->
+    <!-- Start footer scripts-->
+    <script defer>
+        function setupTouchEvents() {
+            jQuery.event.special.touchstart = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("touchstart", handle, {
+                        passive: !ns.includes("noPreventDefault")
+                    });
+                }
+            };
+            jQuery.event.special.touchmove = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("touchmove", handle, {
+                        passive: !ns.includes("noPreventDefault")
+                    });
+                }
+            };
+            jQuery.event.special.wheel = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("wheel", handle, {
+                        passive: true
+                    });
+                }
+            };
+            jQuery.event.special.mousewheel = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("mousewheel", handle, {
+                        passive: true
+                    });
+                }
+            };
+        }
+
+        // Ensure setupTouchEvents is called after vendor.js is loaded
+        document.addEventListener("DOMContentLoaded", function () {
+            setupTouchEvents();
+        });
+    </script>
+    <script src="//www.google-analytics.com/analytics.js" async></script>
+
+    <!--Notify Visitors -->
+    <script defer async="true">
+
+        var nv = nv || function () { (window.nv.q = window.nv.q || []).push(arguments) }; nv.l = new Date; var notify_visitors = notify_visitors || function () {
+            var e = { initialize: !1, ab_overlay: !1, auth: { bid_e: "C0136064D7F90BB3829433170504D1B4", bid: "2137", t: "420" } };
+            return e.data = { bid_e: e.auth.bid_e, bid: e.auth.bid, t: e.auth.t, iFrame: window !== window.parent, trafficSource: document.referrer, link_referrer: document.referrer, pageUrl: document.location, path: location.pathname, domain: location.origin, gmOffset: 60 * (new Date).getTimezoneOffset() * -1, screenWidth: screen.width, screenHeight: screen.height, cookieData: document.cookie }, e.options = function (t) { t && "object" == typeof t ? e.ab_overlay = t.ab_overlay : console.log("Not a valid option") }, e.tokens = function (t) { e.data.tokens = t && "object" == typeof t ? JSON.stringify(t) : "" }, e.ruleData = function (t) { e.data.ruleData = t && "object" == typeof t ? JSON.stringify(t) : "" }, e.getParams = function (e) { url = window.location.href.toLowerCase(), e = e.replace(/[\[\]]/g, "\\$&").toLowerCase(); var t = new RegExp("[?&]" + e + "(=([^&#]*)|&|#|$)").exec(url); return t && t[2] ? decodeURIComponent(t[2].replace(/\+/g, " ")) : "" }, e.init = function () { if (e.auth && !e.initialize && (e.data.storage = e.browserStorage(), e.js_callback = "nv_json1", !e.data.iFrame && "noapi" !== e.getParams("nvcheck"))) { var t = "?"; if (e.ab_overlay) { var o = document.createElement("style"), n = "body{opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;}", a = document.getElementsByTagName("head")[0]; o.setAttribute("id", "_nv_hm_hidden_element"), o.setAttribute("type", "text/css"), o.styleSheet ? o.styleSheet.cssText = n : o.appendChild(document.createTextNode(n)), a.appendChild(o), setTimeout(function () { var e = this.document.getElementById("_nv_hm_hidden_element"); if (e) try { e.parentNode.removeChild(e) } catch (t) { e.remove() } }, 2e3) } for (var i in e.data) e.data.hasOwnProperty(i) && (t += encodeURIComponent(i) + "=" + encodeURIComponent(e.data[i]) + "&"); e.load("https://www.notifyvisitors.com/ext/v1/settings" + t), e.initialize = !0 } }, e.browserStorage = function () { var t = { session: e.storage("sessionStorage"), local: e.storage("localStorage") }; return JSON.stringify(t) }, e.storage = function (e) { var t = {}; return window[e].length > 0 && Object.keys(window[e]).forEach(function (o) { -1 !== o.indexOf("_nv_") && (t[o] = window[e][o]) }), t }, e.load = function (e) { var t = document, o = t.createElement("script"); o.src = e, o.type = "text/javascript", t.body ? t.body.appendChild(o) : t.head.appendChild(o) }, e
+        }();
+
+        notify_visitors.init();
+
+    </script>
+
+    <!-- Linked Scripts -->
+    <script defer type="text/javascript">
+        _linkedin_partner_id = "2739201";
+        window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+        window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    </script>
+    <script type="text/javascript">
+        (function (l) {
+            if (!l) {
+                window.lintrk = function (a, b) { window.lintrk.q.push([a, b]) };
+                window.lintrk.q = []
+            }
+            var s = document.getElementsByTagName("script")[0];
+            var b = document.createElement("script");
+            b.type = "text/javascript"; b.async = true;
+            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+            s.parentNode.insertBefore(b, s);
+        })(window.lintrk);
+    </script>
+    <noscript>
+        <img loading="lazy" height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2739201&fmt=gif" />
+    </noscript>
+
+    <script src="https://platform.twitter.com/widgets.js" async></script>
+    <script src="https://connect.facebook.net/en_US/sdk.js" async></script>
+
+    @if (!Request.Url.AbsoluteUri.ToString().ToLower().Contains("action/edit") && !Request.Url.AbsoluteUri.ToString().ToLower().Contains("template"))
+    {
+
+
+        @Html.RenderAllScripts("~/assets/js/Error404.js", AppSettings.MinifyScripts, false)
+
+        @*<script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
+            <script src="~/assets/js/vendor/jquery.sumoselect.min.js"></script>
+            <script src="~/assets/js/vendor/aos.js"></script>
+            <script src="~/assets/js/vendor/owl.carousel.min.js"></script>
+            <script src="~/assets/js/header.js"></script>
+            <script src="~/assets/js/global.js"></script>
+            <script src="~/assets/js/Custom.js"></script>*@
+
+        <script src="~/assets/js/main_cug.js"></script>
+        <script type="text/javascript" src="https://smart-search.senseforth.com/AxisBankMLSmartSearch/Axis_Bank_UAT/dist/loader.js"></script>
+    }
+
+    @Html.SfPlaceHolder("Additional_Scripts")
+    <!-- End footer scripts-->
+</body>
+</html>
+

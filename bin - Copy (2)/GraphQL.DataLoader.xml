@@ -1,0 +1,605 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GraphQL.DataLoader</name>
+    </assembly>
+    <members>
+        <member name="T:GraphQL.DataLoader.BatchDataLoader`2">
+            <summary>
+            A data loader that returns a single value for each given unique key
+            </summary>
+            <typeparam name="TKey">The type of the key</typeparam>
+            <typeparam name="T">The type of the return value</typeparam>
+        </member>
+        <member name="M:GraphQL.DataLoader.BatchDataLoader`2.#ctor(System.Func{System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Collections.Generic.IDictionary{`0,`1}}},System.Collections.Generic.IEqualityComparer{`0},`1,System.Int32)">
+            <summary>
+            Initializes a new instance of BatchDataLoader with the specified fetch delegate
+            </summary>
+            <param name="fetchDelegate">An asynchronous delegate that is passed a list of keys and cancellation token, which returns a dictionary of keys and values</param>
+            <param name="keyComparer">An optional equality comparer for the keys</param>
+            <param name="defaultValue">The value returned when no match is found in the dictionary, or default(T) if unspecified</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.BatchDataLoader`2.#ctor(System.Func{System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{`1}}},System.Func{`1,`0},System.Collections.Generic.IEqualityComparer{`0},`1,System.Int32)">
+            <summary>
+            Initializes a new instance of BatchDataLoader with the specified fetch delegate and key selector
+            </summary>
+            <param name="fetchDelegate">An asynchronous delegate that is passed a list of keys and a cancellation token, which returns a list objects</param>
+            <param name="keySelector">A selector for the key from the returned object</param>
+            <param name="keyComparer">An optional equality comparer for the keys</param>
+            <param name="defaultValue">The value returned when no match is found in the list, or default(T) if unspecified</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.BatchDataLoader`2.FetchAsync(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.DataLoaderPair{`0,`1}},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:GraphQL.DataLoader.CollectionBatchDataLoader`2">
+            <summary>
+            A data loader that returns a list of values for each given unique key
+            </summary>
+            <typeparam name="TKey">The type of the key</typeparam>
+            <typeparam name="T">The type of the return value</typeparam>
+        </member>
+        <member name="M:GraphQL.DataLoader.CollectionBatchDataLoader`2.#ctor(System.Func{System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Linq.ILookup{`0,`1}}},System.Collections.Generic.IEqualityComparer{`0},System.Int32)">
+            <summary>
+            Initializes a new instance of CollectionBatchDataLoader with the specified fetch delegate
+            </summary>
+            <param name="fetchDelegate">An asynchronous delegate that is passed a list of keys and cancellation token, which returns an ILookup of keys and values</param>
+            <param name="keyComparer">An optional equality comparer for the keys</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.CollectionBatchDataLoader`2.#ctor(System.Func{System.Collections.Generic.IEnumerable{`0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{`1}}},System.Func{`1,`0},System.Collections.Generic.IEqualityComparer{`0},System.Int32)">
+            <summary>
+            Initializes a new instance of CollectionBatchDataLoader with the specified fetch delegate and key selector
+            </summary>
+            <param name="fetchDelegate">An asynchronous delegate that is passed a list of keys and a cancellation token, which returns a list objects</param>
+            <param name="keySelector">A selector for the key from the returned object</param>
+            <param name="keyComparer">An optional equality comparer for the keys</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.CollectionBatchDataLoader`2.FetchAsync(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.DataLoaderPair{`0,System.Collections.Generic.IEnumerable{`1}}},System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderBase`2">
+            <summary>
+            An abstract class for data loaders that accept a key and return a value, with optional caching of keys with values.
+            </summary>
+            <typeparam name="TKey">The type of the key</typeparam>
+            <typeparam name="T">The type of the value</typeparam>
+            <remarks>This class is thread safe.</remarks>
+        </member>
+        <member name="F:GraphQL.DataLoader.DataLoaderBase`2.MaxBatchSize">
+            <summary>
+            Returns the maximum number of keys passed to the fetch function at a time.
+            </summary>
+        </member>
+        <member name="F:GraphQL.DataLoader.DataLoaderBase`2.EqualityComparer">
+            <summary>
+            Returns the equality comparer to be used, or <see langword="null"/> for the default equality comparer.
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.#ctor">
+            <summary>
+            Initialize a DataLoaderBase with caching enabled and the default equality comparer.
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.#ctor(System.Boolean)">
+            <summary>
+            Initialize a DataLoaderBase with the specified options.
+            </summary>
+            <param name="caching">Indicates if responses should be cached</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.#ctor(System.Boolean,System.Int32)">
+            <summary>
+            Initialize a DataLoaderBase with the specified options.
+            </summary>
+            <param name="caching">Indicates if responses should be cached</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch function at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.#ctor(System.Collections.Generic.IEqualityComparer{`0})">
+            <summary>
+            Initialize a DataLoaderBase with caching enabled and the specified equality comparer.
+            </summary>
+            <param name="equalityComparer">Specifies the equality comparer to be used, or <see langword="null"/> for the default equality comparer</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.#ctor(System.Collections.Generic.IEqualityComparer{`0},System.Int32)">
+            <summary>
+            Initialize a DataLoaderBase with caching enabled and the specified options.
+            </summary>
+            <param name="equalityComparer">Specifies the equality comparer to be used, or <see langword="null"/> for the default equality comparer</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch function at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.#ctor(System.Boolean,System.Collections.Generic.IEqualityComparer{`0},System.Int32)">
+            <summary>
+            Initialize a DataLoaderBase with the specified options.
+            </summary>
+            <param name="caching">Indicates if responses should be cached</param>
+            <param name="equalityComparer">Specifies the equality comparer to be used, or <see langword="null"/> for the default equality comparer</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch function at a time</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.LoadAsync(`0)">
+            <summary>
+            Asynchronously load data for the provided given key.
+            If the key is <see langword="null"/> then a <see cref="T:GraphQL.DataLoader.DataLoaderResult`1"/> containing
+            <see langword="null"/> will be immediately returned.
+            </summary>
+            <param name="key">Key to use for loading data</param>
+            <returns>
+            An object representing a pending operation
+            </returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.FetchAsync(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.DataLoaderPair{`0,`1}},System.Threading.CancellationToken)">
+            <summary>
+            An abstract asynchronous function to load the values for a given list of keys.
+            None of the keys will be <see langword="null"/>.
+            </summary>
+            <remarks>
+            This may be called on multiple threads if IDataLoader.LoadAsync is called on multiple threads.
+            It will never be called for the same list of items.
+            </remarks>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.StartLoading(GraphQL.DataLoader.DataLoaderBase{`0,`1}.DataLoaderList,System.Threading.CancellationToken)">
+            <summary>
+            Internally used by DataLoaderList to start the fetch operation.
+            </summary>
+            <returns>A Task representing the asynchronous fetch operation</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderBase`2.DispatchAsync(System.Threading.CancellationToken)">
+            <summary>
+            Dispatch any pending operations.
+            </summary>
+            <param name="cancellationToken">Optional <seealso cref="T:System.Threading.CancellationToken"/> to pass to the fetch delegate</param>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderContext">
+            <summary>
+            Provides a way to register DataLoader instances
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContext.GetOrAdd``1(System.String,System.Func{``0})">
+            <summary>
+            Add a new data loader if one does not already exist with the provided key
+            </summary>
+            <typeparam name="TDataLoader">The type of <seealso cref="T:GraphQL.DataLoader.IDataLoader"/></typeparam>
+            <param name="loaderKey">Unique string to identify the <seealso cref="T:GraphQL.DataLoader.IDataLoader"/> instance</param>
+            <param name="dataLoaderFactory">Function to create the TDataLoader instance if it does not already exist</param>
+            <returns>Returns an existing TDataLoader instance or a newly created instance if it did not exist already</returns>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderContextAccessor">
+            <inheritdoc cref="T:GraphQL.DataLoader.IDataLoaderContextAccessor"/>
+        </member>
+        <member name="P:GraphQL.DataLoader.DataLoaderContextAccessor.Context">
+            <inheritdoc/>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderContextExtensions">
+            <summary>
+            Provides extension methods for retrieving <see cref="T:GraphQL.DataLoader.IDataLoader"/> implementations via a <see cref="T:GraphQL.DataLoader.DataLoaderContext"/>
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.WrapNonCancellableFunc``1(System.Func{``0})">
+            <summary>
+            Returns a delegate which calls the delegate passed to this method, stripping off the <see cref="T:System.Threading.CancellationToken"/> in the process.
+            </summary>
+            <typeparam name="TResult">The type of the return value of the delegate.</typeparam>
+            <param name="func">The delegate to call.</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.WrapNonCancellableFunc``2(System.Func{``0,``1})">
+            <summary>
+            Returns a delegate which calls the delegate passed to this method, stripping off the <see cref="T:System.Threading.CancellationToken"/> in the process.
+            </summary>
+            <typeparam name="T">The type of the argument of the delegate.</typeparam>
+            <typeparam name="TResult">The type of the return value of the delegate.</typeparam>
+            <param name="func">The delegate to call.</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddLoader``1(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Threading.CancellationToken,System.Threading.Tasks.Task{``0}})">
+            <summary>
+            Get or add a DataLoader instance for caching data fetching operations.
+            </summary>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A cancellable delegate to fetch data asynchronously</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddLoader``1(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Threading.Tasks.Task{``0}})">
+            <summary>
+            Get or add a DataLoader instance for caching data fetching operations.
+            </summary>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A delegate to fetch data asynchronously</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Collections.Generic.IDictionary{``0,``1}}},System.Collections.Generic.IEqualityComparer{``0},``1,System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A cancellable delegate to fetch data for some keys asynchronously</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="defaultValue">The value returned when no match is found in the dictionary, or default(T) if unspecified</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.Tasks.Task{System.Collections.Generic.IDictionary{``0,``1}}},System.Collections.Generic.IEqualityComparer{``0},``1,System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A delegate to fetch data for some keys asynchronously</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="defaultValue">The value returned when no match is found in the dictionary, or default(T) if unspecified</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{``1}}},System.Func{``1,``0},System.Collections.Generic.IEqualityComparer{``0},``1,System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc"></param>
+            <param name="keySelector">A function to extract a key from each element.</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="defaultValue">The value returned when no match is found in the list, or default(T) if unspecified</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{``1}}},System.Func{``1,``0},System.Collections.Generic.IEqualityComparer{``0},``1,System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A delegate to fetch data for some keys asynchronously</param>
+            <param name="keySelector">A function to extract a key from each element.</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="defaultValue">The value returned when no match is found in the list, or default(T) if unspecified</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddCollectionBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Linq.ILookup{``0,``1}}},System.Collections.Generic.IEqualityComparer{``0},System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A cancellable delegate to fetch data for some keys asynchronously</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddCollectionBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.Tasks.Task{System.Linq.ILookup{``0,``1}}},System.Collections.Generic.IEqualityComparer{``0},System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A delegate to fetch data for some keys asynchronously</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddCollectionBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{``1}}},System.Func{``1,``0},System.Collections.Generic.IEqualityComparer{``0},System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A cancellable delegate to fetch data for some keys asynchronously</param>
+            <param name="keySelector">A function to extract a key from each element.</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderContextExtensions.GetOrAddCollectionBatchLoader``2(GraphQL.DataLoader.DataLoaderContext,System.String,System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{``1}}},System.Func{``1,``0},System.Collections.Generic.IEqualityComparer{``0},System.Int32)">
+            <summary>
+            Get or add a DataLoader instance for batching data fetching operations.
+            </summary>
+            <typeparam name="TKey">The type of key used to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+            <param name="context">The <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/> to get or add a DataLoader to</param>
+            <param name="loaderKey">A unique key to identify the DataLoader instance</param>
+            <param name="fetchFunc">A delegate to fetch data for some keys asynchronously</param>
+            <param name="keySelector">A function to extract a key from each element.</param>
+            <param name="keyComparer">An <seealso cref="T:System.Collections.Generic.IEqualityComparer`1"/> to compare keys.</param>
+            <param name="maxBatchSize">The maximum number of keys passed to the fetch delegate at a time</param>
+            <returns>A new or existing DataLoader instance</returns>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderDocumentListener">
+            <summary>
+            Used to manage the <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/>
+            and automatically dispatch data loader operations at each execution step.
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderDocumentListener.#ctor(GraphQL.DataLoader.IDataLoaderContextAccessor)">
+            <summary>
+            Constructs a <see cref="T:GraphQL.DataLoader.DataLoaderDocumentListener"/> with the specified <see cref="T:GraphQL.DataLoader.IDataLoaderContextAccessor"/>
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderDocumentListener.AfterValidationAsync(GraphQL.Execution.IExecutionContext,GraphQL.Validation.IValidationResult)">
+            <inheritdoc/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderDocumentListener.BeforeExecutionAsync(GraphQL.Execution.IExecutionContext)">
+            <inheritdoc/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderDocumentListener.AfterExecutionAsync(GraphQL.Execution.IExecutionContext)">
+            <inheritdoc/>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderExtensions">
+            <summary>
+            Provides extension methods useful for data loaders
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.LoadAsync``2(GraphQL.DataLoader.IDataLoader{``0,``1},System.Collections.Generic.IEnumerable{``0})">
+            <summary>
+            Asynchronously load data for the provided given keys
+            </summary>
+            <param name="dataLoader">The dataloader to use</param>
+            <param name="keys">Keys to use for loading data</param>
+            <returns>
+            A task that will complete when the DataLoader has been dispatched,
+            or a completed task if the result is already cached.
+            </returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.LoadAsync``2(GraphQL.DataLoader.IDataLoader{``0,``1},``0[])">
+            <summary>
+            Asynchronously load data for the provided given keys
+            </summary>
+            <param name="dataLoader">The dataloader to use</param>
+            <param name="keys">Keys to use for loading data</param>
+            <returns>
+            A task that will complete when the DataLoader has been dispatched,
+            or a completed task if the results are already cached.
+            </returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(GraphQL.DataLoader.IDataLoaderResult{``0},System.Func{``0,System.Threading.CancellationToken,System.Threading.Tasks.Task{``1}})">
+            <summary>
+            Chains post-processing to a pending data loader operation
+            </summary>
+            <typeparam name="T">The type of the data loader return value</typeparam>
+            <typeparam name="TResult">The type of the result</typeparam>
+            <param name="parent">The pending data loader operation</param>
+            <param name="chainedDelegate">The delegate to execute once the data loader finishes loading</param>
+            <returns>A pending data loader operation that can return a value once the data loader and the chained delegate finish</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(GraphQL.DataLoader.IDataLoaderResult{``0},System.Func{``0,System.Threading.Tasks.Task{``1}})">
+            <summary>
+            Chains post-processing to a pending data loader operation
+            </summary>
+            <typeparam name="T">The type of the data loader return value</typeparam>
+            <typeparam name="TResult">The type of the result</typeparam>
+            <param name="parent">The pending data loader operation</param>
+            <param name="chainedDelegate">The delegate to execute once the data loader finishes loading</param>
+            <returns>A pending data loader operation that can return a value once the data loader and the chained delegate finish</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(GraphQL.DataLoader.IDataLoaderResult{``0},System.Func{``0,``1})">
+            <summary>
+            Chains post-processing to a pending data loader operation
+            </summary>
+            <typeparam name="T">The type of the data loader return value</typeparam>
+            <typeparam name="TResult">The type of the result</typeparam>
+            <param name="parent">The pending data loader operation</param>
+            <param name="chainedDelegate">The delegate to execute once the data loader finishes loading</param>
+            <returns>A pending data loader operation that can return a value once the data loader and the chained delegate finish</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.IDataLoaderResult{``0}},System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{``1}})">
+            <summary>
+            Chains post-processing to a list of pending data loader operations.
+            <br/><br/>
+            Be sure the source list has been enumerated, for instance by calling
+            <see cref="M:System.Linq.Enumerable.ToList``1(System.Collections.Generic.IEnumerable{``0})">ToList</see>,
+            before calling this function.
+            </summary>
+            <typeparam name="T">The type of the return value of the data loaders.</typeparam>
+            <typeparam name="TResult">The type of the result.</typeparam>
+            <param name="parents">The list of pending data loader operations.</param>
+            <param name="chainedDelegate">The delegate to execute once the data loaders finish loading.</param>
+            <returns>A pending data loader operation that can return a value once the data loaders and the chained delegate finish.</returns>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.IDataLoaderResult{``0}},System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.Tasks.Task{``1}})">
+            <inheritdoc cref="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.IDataLoaderResult{``0}},System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{``1}})"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.IDataLoaderResult{``0}},System.Func{System.Collections.Generic.IEnumerable{``0},``1})">
+            <inheritdoc cref="M:GraphQL.DataLoader.DataLoaderExtensions.Then``2(System.Collections.Generic.IEnumerable{GraphQL.DataLoader.IDataLoaderResult{``0}},System.Func{System.Collections.Generic.IEnumerable{``0},System.Threading.CancellationToken,System.Threading.Tasks.Task{``1}})"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.ResolveAsync``2(GraphQL.Builders.FieldBuilder{``0,``1},System.Func{GraphQL.IResolveFieldContext{``0},GraphQL.DataLoader.IDataLoaderResult{``1}})">
+            <inheritdoc cref="M:GraphQL.Builders.FieldBuilder`2.Resolve(GraphQL.Resolvers.IFieldResolver)"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.ResolveAsync``2(GraphQL.Builders.FieldBuilder{``0,``1},System.Func{GraphQL.IResolveFieldContext{``0},System.Threading.Tasks.Task{GraphQL.DataLoader.IDataLoaderResult{``1}}})">
+            <inheritdoc cref="M:GraphQL.Builders.FieldBuilder`2.Resolve(GraphQL.Resolvers.IFieldResolver)"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.ResolveAsync``2(GraphQL.Builders.FieldBuilder{``0,``1},System.Func{GraphQL.IResolveFieldContext{``0},GraphQL.DataLoader.IDataLoaderResult{GraphQL.DataLoader.IDataLoaderResult{``1}}})">
+            <inheritdoc cref="M:GraphQL.Builders.FieldBuilder`2.Resolve(GraphQL.Resolvers.IFieldResolver)"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.ResolveAsync``2(GraphQL.Builders.FieldBuilder{``0,``1},System.Func{GraphQL.IResolveFieldContext{``0},System.Threading.Tasks.Task{GraphQL.DataLoader.IDataLoaderResult{GraphQL.DataLoader.IDataLoaderResult{``1}}}})">
+            <inheritdoc cref="M:GraphQL.Builders.FieldBuilder`2.Resolve(GraphQL.Resolvers.IFieldResolver)"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.ResolveAsync``2(GraphQL.Builders.FieldBuilder{``0,``1},System.Func{GraphQL.IResolveFieldContext{``0},GraphQL.DataLoader.IDataLoaderResult{GraphQL.DataLoader.IDataLoaderResult{GraphQL.DataLoader.IDataLoaderResult{``1}}}})">
+            <inheritdoc cref="M:GraphQL.Builders.FieldBuilder`2.Resolve(GraphQL.Resolvers.IFieldResolver)"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderExtensions.ResolveAsync``2(GraphQL.Builders.FieldBuilder{``0,``1},System.Func{GraphQL.IResolveFieldContext{``0},System.Threading.Tasks.Task{GraphQL.DataLoader.IDataLoaderResult{GraphQL.DataLoader.IDataLoaderResult{GraphQL.DataLoader.IDataLoaderResult{``1}}}}})">
+            <inheritdoc cref="M:GraphQL.Builders.FieldBuilder`2.Resolve(GraphQL.Resolvers.IFieldResolver)"/>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderPair`2">
+            <summary>
+            An implementation of an IDataLoaderResult that calls IDataLoader.DispatchAsync when its result is requested
+            </summary>
+            <typeparam name="TKey">The type of the key</typeparam>
+            <typeparam name="T">The type of the return value</typeparam>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderPair`2.#ctor(GraphQL.DataLoader.IDataLoader,`0)">
+            <summary>
+            Initialize an instance of DataLoaderPair with the specified data loader and key
+            </summary>
+        </member>
+        <member name="P:GraphQL.DataLoader.DataLoaderPair`2.Key">
+            <summary>
+            Returns the key that is passed to the data loader's fetch delegate
+            </summary>
+        </member>
+        <member name="P:GraphQL.DataLoader.DataLoaderPair`2.Loader">
+            <summary>
+            Returns the data loader that is called when the result is requested
+            </summary>
+        </member>
+        <member name="P:GraphQL.DataLoader.DataLoaderPair`2.Result">
+            <summary>
+            Returns the result if it has been set, or throws an exception if not
+            </summary>
+        </member>
+        <member name="P:GraphQL.DataLoader.DataLoaderPair`2.IsResultSet">
+            <summary>
+            Returns a boolean that indicates if the result has been set
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderPair`2.SetResult(`1)">
+            <summary>
+            Sets the result if it has not yet been set
+            </summary>
+            <exception cref="T:System.InvalidOperationException">Throws when the result has already been set</exception>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderPair`2.GetResultAsync(System.Threading.CancellationToken)">
+            <summary>
+            Asynchronously executes the loader if it has not yet been executed; then returns the result
+            </summary>
+            <param name="cancellationToken">Optional <seealso cref="T:System.Threading.CancellationToken"/> to pass to fetch delegate</param>
+        </member>
+        <member name="T:GraphQL.DataLoader.DataLoaderResult`1">
+            <summary>
+            Represents a pending operation that can return a value
+            </summary>
+            <typeparam name="T">The type of value that is returned</typeparam>
+        </member>
+        <member name="F:GraphQL.DataLoader.DataLoaderResult`1.DefaultValue">
+            <summary>
+            Returns an instance which always returns the default value.
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderResult`1.#ctor(System.Threading.Tasks.Task{`0})">
+            <summary>
+            Initializes a DataLoaderResult with the given asynchronous task
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderResult`1.#ctor(`0)">
+            <summary>
+            Initializes a DataLoaderResult with the given value
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.DataLoaderResult`1.GetResultAsync(System.Threading.CancellationToken)">
+            <summary>
+            Asynchronously executes the loader if it has not yet been executed; then returns the result
+            </summary>
+            <param name="cancellationToken">Optional <seealso cref="T:System.Threading.CancellationToken"/> to pass to fetch delegate</param>
+        </member>
+        <member name="T:GraphQL.DataLoader.GraphQLBuilderExtensions">
+            <inheritdoc cref="T:GraphQL.GraphQLBuilderExtensions"/>
+        </member>
+        <member name="M:GraphQL.DataLoader.GraphQLBuilderExtensions.AddDataLoader(GraphQL.DI.IGraphQLBuilder)">
+            <summary>
+            Registers <see cref="T:GraphQL.DataLoader.DataLoaderDocumentListener"/> and <see cref="T:GraphQL.DataLoader.DataLoaderContextAccessor"/> within the
+            dependency injection framework and configures the document listener to be added to the list of document
+            listeners within <see cref="P:GraphQL.ExecutionOptions.Listeners"/> upon document execution.
+            </summary>
+        </member>
+        <member name="T:GraphQL.DataLoader.IDataLoader">
+            <summary>
+            Provides a method to dispatch a pending operation to load data.
+            </summary>
+        </member>
+        <member name="M:GraphQL.DataLoader.IDataLoader.DispatchAsync(System.Threading.CancellationToken)">
+            <summary>
+            Dispatch any pending operations
+            </summary>
+            <param name="cancellationToken">Optional <seealso cref="T:System.Threading.CancellationToken"/> to pass to the fetch delegate</param>
+        </member>
+        <member name="T:GraphQL.DataLoader.IDataLoader`1">
+            <summary>
+            Provides a method of queuing a data loading operation to be dispatched later.
+            </summary>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+        </member>
+        <member name="M:GraphQL.DataLoader.IDataLoader`1.LoadAsync">
+            <summary>
+            Asynchronously load data
+            </summary>
+            <returns>
+            An object representing a pending operation.
+            </returns>
+        </member>
+        <member name="T:GraphQL.DataLoader.IDataLoader`2">
+            <summary>
+            Provides a method of queueing a data loading operation to be dispatched later.
+            </summary>
+            <typeparam name="TKey">The type of key to use to load data</typeparam>
+            <typeparam name="T">The type of data to be loaded</typeparam>
+        </member>
+        <member name="M:GraphQL.DataLoader.IDataLoader`2.LoadAsync(`0)">
+            <summary>
+            Asynchronously load data for the provided given key
+            </summary>
+            <param name="key">Key to use for loading data</param>
+            <returns>
+            An object representing a pending operation
+            </returns>
+        </member>
+        <member name="T:GraphQL.DataLoader.IDataLoaderContextAccessor">
+            <summary>
+            Provides access to a <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/>
+            </summary>
+        </member>
+        <member name="P:GraphQL.DataLoader.IDataLoaderContextAccessor.Context">
+            <summary>
+            The current <seealso cref="T:GraphQL.DataLoader.DataLoaderContext"/>
+            </summary>
+        </member>
+        <member name="T:GraphQL.DataLoader.SimpleDataLoader`1">
+            <summary>
+            Provides an IDataLoader that always returns the same data
+            </summary>
+            <typeparam name="T">The type of data that is returned</typeparam>
+        </member>
+        <member name="M:GraphQL.DataLoader.SimpleDataLoader`1.#ctor(System.Func{System.Threading.CancellationToken,System.Threading.Tasks.Task{`0}})">
+            <summary>
+            Initializes a new SimpleDataLoader with the given fetch delegate
+            </summary>
+            <param name="fetchDelegate">An asynchronous delegate that accepts a cancellation token and returns data</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.SimpleDataLoader`1.DispatchAsync(System.Threading.CancellationToken)">
+            <summary>
+            Asynchronously executes the fetch delegate if it has not already been run
+            </summary>
+            <param name="cancellationToken">Optional <seealso cref="T:System.Threading.CancellationToken"/> to pass to fetch delegate</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.SimpleDataLoader`1.GetResultAsync(System.Threading.CancellationToken)">
+            <summary>
+            Asynchronously executes the fetch delegate if it has not already been run, then returns the data
+            </summary>
+            <param name="cancellationToken">Optional <seealso cref="T:System.Threading.CancellationToken"/> to pass to fetch delegate</param>
+        </member>
+        <member name="M:GraphQL.DataLoader.SimpleDataLoader`1.LoadAsync">
+            <summary>
+            Asynchronously load data
+            </summary>
+            <returns>
+            An object representing a pending operation.
+            </returns>
+        </member>
+    </members>
+</doc>

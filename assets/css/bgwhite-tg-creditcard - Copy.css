@@ -1,0 +1,26 @@
+.innerWrap.credit-nw{
+    padding-top: 6.25rem;
+}
+.innerWrap.credit-nw  h2.burgCommonTitle{
+    font-weight: 700;
+    padding-bottom: 0 !important;
+}
+.innerWrap.credit-nw .paraWrapper .termsConditions{
+    padding: 0 !important;
+    font-size: 0.875rem !important;
+}
+.blue-clr{
+    color: #0000ee;
+}
+
+.innerWrap.credit-nw .paraWrapper p{
+    font-size: inherit !important;
+}
+.innerWrap.credit-nw h2.burgCommonTitle.titleEntertainment{
+    margin-top: 6.25rem;
+}
+@media only screen and (max-width: 1199px) {
+   .innerWrap.credit-nw h2.burgCommonTitle.titleEntertainment {
+        margin-top: 0 !important;
+    }
+}

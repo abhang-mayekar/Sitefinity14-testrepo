@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AxisBank_Revamp</name>
+    </assembly>
+    <members>
+        <member name="M:AxisBank_Revamp.Common.CustomHtmlHelpers.Image(System.Web.Mvc.HtmlHelper,System.String)">
+            <summary>
+            Renders the &lt;img&gt; tag.
+            </summary>
+            <param name="htmlHelper"><c>HtmlHelper</c> instance.</param>
+            <param name="src">Image file location.</param>
+            <returns>Returns the &lt;img&gt; tag in HTML format.</returns>
+        </member>
+        <member name="M:AxisBank_Revamp.Common.CustomHtmlHelpers.Image(System.Web.Mvc.HtmlHelper,System.String,System.Object)">
+            <summary>
+            Renders the &lt;img&gt; tag.
+            </summary>
+            <param name="htmlHelper"><c>HtmlHelper</c> instance.</param>
+            <param name="src">Image file location.</param>
+            <param name="imageAttributes">List of attributes for the {img} tag.</param>
+            <returns>Returns the &lt;img&gt; tag in HTML format.</returns>
+        </member>
+        <member name="M:AxisBank_Revamp.Common.CustomHtmlHelpers.Image(System.Web.Mvc.HtmlHelper,System.String,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>
+            Renders the &lt;img&gt; tag.
+            </summary>
+            <param name="htmlHelper"><c>HtmlHelper</c> instance.</param>
+            <param name="src">Image file location.</param>
+            <param name="imageAttributes">List of attributes for the {img} tag.</param>
+            <returns>Returns the &lt;img&gt; tag in HTML format.</returns>
+        </member>
+        <member name="M:AxisBank_Revamp.Common.CustomHtmlHelpers.ToMvcHtmlString(System.Web.Mvc.TagBuilder,System.Web.Mvc.TagRenderMode)">
+            <summary>
+            Converts the <c>TagBuilder</c> instance to <c>MvcHtmlString</c> object.
+            </summary>
+            <param name="tagBuilder"><c>TagBuilder</c> instance.</param>
+            <param name="renderMode"><c>TagRenderMode</c> enum value.</param>
+            <returns>Returns <c>MvcHtmlString</c> object.</returns>
+        </member>
+        <member name="T:SitefinityWebApp.AzureWebRole">
+            <summary>
+            Sitefinity's Windows Azure role entry point.
+            </summary>
+            <remarks>
+            Windows Azure looks for RoleEntryPoint inheritors only in the web role assembly and that is why this class is defined here.
+            The functionality goes into the base class - <see cref="T:Telerik.Sitefinity.Cloud.WindowsAzure.AzureWebRoleBase"/>.
+            </remarks>
+        </member>
+    </members>
+</doc>

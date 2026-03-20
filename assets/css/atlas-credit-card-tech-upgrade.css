@@ -1,0 +1,885 @@
+    .accessibility * {
+        line-height: 1.5 !important;
+    }
+    
+    .banner-sec .banner-card {
+        width: 39.1131rem;
+    }
+    
+    .banner-wrapper .banner-sec {
+        padding: 6.25rem 1.25rem 0;
+    }
+    
+    .banner-wrapper .banner-sec .banner-cont .bs-title {
+        font-size: 3.125rem;
+        line-height: 5rem;
+    }
+    
+    .banner-wrapper .banner-sec .banner-cont p {
+        font-size: 1.125rem;
+        line-height: 1.875rem;
+        margin: 1.5625rem 0 2.8125rem 0;
+    }
+    
+    .banner-wrapper .banner-sec .banner-cont {
+        max-width: 30.625rem;
+        top: -2.8125rem;
+    }
+    
+    .btn-block .btn-default {
+        width: 10.5rem;
+        height: 2.5rem;
+        font-size: 0.75rem;
+        line-height: 17px;
+        border-radius: 0.25rem;
+    }
+    
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        left: 5rem;
+    }
+    
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        top: -1.1875rem;
+        left: -4.6875rem;
+    }
+    
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        top: -5.625rem;
+        left: 9.0625rem;
+    }
+    
+    .page-links-container {
+        padding-top: 3.125rem;
+    }
+    
+    .banner-wrapper .banner-sec .banner-cont .bs-title {
+        padding: 0px
+    }
+    
+    .rewardsList .rewardBlock {
+        display: inline-block;
+        margin-right: 50px;
+        width: 46.555% !important;
+    }
+    
+    .rewardsList {
+        margin: 0 auto;
+        padding-top: 5rem;
+        width: 46.875rem;
+    }
+    
+    .rewardsList .rewardBlock:last-child {
+        margin-right: 0;
+    }
+    
+    .special-features .card-border .table th {
+        color: #ccc;
+    }
+    
+    .special-features .card-border .table td {
+        color: #c4c4c4;
+    }
+    
+    p.subline {
+        color: white;
+        text-align: center;
+        padding-bottom: 0.625rem;
+        /* margin-left: 250px; */
+    }
+    
+    a.pdf-data {
+        color: #97144d;
+    }
+    
+    .special-features {
+        padding: 4.875rem 0;
+    }
+    
+    .special-features .title-block .title {
+        font-family: Lato-Regular;
+        font-size: 3rem;
+        color: white;
+    }
+    
+    .special-features .title-block .subtitle {
+        color: #e5e5e5;
+        font-size: 1rem;
+    }
+    
+    .special-features .features-tabs .nav-tabs {
+        margin: 2.3125rem 0 4.4375rem 0;
+    }
+    
+    .special-features .features-tabs .nav-tabs .nav-item .nav-link {
+        padding: 1rem 1.625rem;
+        margin: 0 1.25rem;
+        font-size: 1rem;
+    }
+    
+    .cp-tab .tab-content {
+        padding-top: 1.25rem;
+        display: block;
+        opacity: 1;
+        height: auto;
+    }
+    
+    .col-lg-6 {
+        position: relative;
+        width: 100%;
+        padding-right: 0.9375rem;
+        padding-left: 0.9375rem;
+    }
+    
+    .special-features .tab-title {
+        margin-bottom: 0.9375rem;
+        font-family: Lato-Regular;
+        color: #e5e5e5;
+        font-size: 2rem;
+    }
+    
+    .special-features p {
+        margin-bottom: 0.9375rem;
+        font-family: Lato-Regular;
+        font-size: 16px;
+        min-width: 100%;
+        color: #c4c4c4;
+    }
+    
+    .special-features .tab-subtitle {
+        font-size: 1.125rem;
+        color: #c4c4c4;
+    }
+    
+    .special-features .card-border {
+        padding: 0.625rem 0.3125rem;
+    }
+    
+    .comm-link {
+        font-size: 0.875rem;
+    }
+    
+    .btn-block {
+        margin: 0;
+    }
+    
+    .btn-block .btn-default {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .rewardsSec {
+        padding: 6.5rem 0;
+    }
+    
+    .rewardsList .title {
+        font-size: 1.5rem;
+        padding-bottom: 0.625rem;
+    }
+    
+    .rewardsList .desc {
+        font-size: 1.125rem;
+        margin-bottom: 2.375rem;
+    }
+    
+    .rewardsList .exploreCTA {
+        min-width: 10.25rem;
+        text-align: center;
+        font-size: 1.125rem;
+        background: #97144d;
+        border-radius: 12px;
+        color: #fff;
+        padding: 0.8125rem 0.625rem;
+        font-family: Lato-Regular;
+    }
+    
+    .rewardsList .rewardBlock:last-child .title {
+        bottom: 0;
+    }
+    
+    .privilege {
+        padding: 6.5rem 0;
+    }
+    
+    .privilege-wrap .info-block .title {
+        font-size: 2.25rem;
+        line-height: 4rem;
+        font-family: Lato-Regular;
+        margin-bottom: 1.375rem;
+    }
+    
+    .privilege-wrap .info-block .sub-title {
+        font-size: 2.25rem;
+        line-height: 3.4375rem;
+        font-family: Lato-Regular;
+    }
+    
+    .privilege-wrap .info-block .info {
+        font-size: 1rem;
+        line-height: 1.5rem;
+        font-family: Lato-Regular;
+        color: #a1aeb7;
+        max-width: 22.5rem;
+        width: 100%;
+        padding-top: 0.625rem;
+    }
+    
+    .privilegeSec {
+        padding: 6.5rem 0 0 0;
+    }
+    
+    .privilege-block>ul .listItem .num {
+        width: 4rem;
+        height: 4rem;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+        top: 5.625rem;
+        left: -1.875rem;
+    }
+    
+    .privilege-block>ul .listItem .info-block {
+        padding: 1.1875rem 2.25rem 1.6875rem 2.25rem;
+        min-height: 14.5rem;
+    }
+    
+    .privilege-block>ul .listItem .info-block .block-title {
+        font-size: 1.3125rem;
+        line-height: 1.9375rem;
+        margin-bottom: 0.625rem;
+    }
+    
+    .privilege-block>ul .listItem .info-block .block-list ul li {
+        font-size: 1rem;
+        line-height: 1.5rem;
+        margin-bottom: 0.5rem;
+        margin-left: 1.25rem;
+    }
+    
+    .privilege-block>ul .listItem .info-block .viewAllLink {
+        font-size: 1.125rem;
+        line-height: 1.3125rem;
+        bottom: 1.6875rem;
+    }
+    
+    .cp-see-more-earn-more {
+        padding: 5.875rem 0 7rem;
+    }
+    
+    .cp-tab .nav-item .nav-link {
+        font-size: 1.3125rem;
+        line-height: 1.9375rem;
+    }
+    
+    .cp-tab.typ-tier-tab .nav-item .nav-link {
+        padding-top: 4.0625rem;
+    }
+    
+    .cp-tab.typ-tier-tab .nav-item .nav-link:before {
+        width: 3.125rem;
+        height: 3.75rem;
+    }
+    
+    .cp-tab .tab-content {
+        padding-top: 1.25rem;
+    }
+    
+    .cp-tier .tier-list {
+        margin-right: 0.75rem;
+    }
+    
+    .cp-tier .tier-item {
+        padding: 0.5rem;
+        font-size: 0.75rem;
+        line-height: 1rem;
+        height: 3.125rem;
+    }
+    
+    .cp-tier .tier-item.list-title {
+        font-size: 1rem;
+        line-height: 1.25rem;
+        height: 3.75rem;
+        border-radius: 0.625rem 0.625rem 0 0;
+    }
+    
+    .cp-tier .tier-item:last-child {
+        border-radius: 0 0 0.625rem 0.625rem;
+    }
+    
+    .cp-see-more-earn-more .sec-title {
+        font-size: 2.75rem;
+        line-height: 4.5rem;
+        margin-bottom: 2.625rem;
+    }
+    
+    .cp-see-more-earn-more .desc {
+        font-size: 1rem;
+        line-height: 1.6875rem;
+    }
+    
+    .cp-faq {
+        margin: 6.25rem 0;
+    }
+    
+    .cp-faq .acc-item {
+        margin-bottom: 0.375rem;
+    }
+    
+    .cp-faq .acc-head {
+        padding: 1.25rem 1.875rem 0.9375rem 4.4375rem;
+        font-size: 1rem;
+        line-height: 1.1875rem;
+    }
+    
+    .cp-faq .acc-head.active {
+        font-size: 1.3125rem;
+        line-height: 1.5rem;
+    }
+    
+    .cp-faq .acc-head:before {
+        content: "\e935";
+        font-size: 0.625rem;
+        line-height: 0.625rem;
+        right: 1.75rem;
+        top: 56%;
+    }
+    
+    .cp-faq .acc-cont {
+        padding: 1.3125rem 1.875rem 1.3125rem 4.4375rem;
+    }
+    
+    .cp-faq .box-wrap .lhs {
+        padding-right: 3.625rem;
+    }
+    
+    .cp-faq .box-title {
+        font-size: 1rem;
+        line-height: 2.125rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .cp-faq .order-list {
+        padding-left: 1.25rem;
+        margin-bottom: 1.25rem;
+        list-style-type: decimal;
+    }
+    
+    .cp-faq .inner-item,
+    .cp-faq .order-item {
+        font-size: 0.875rem;
+        line-height: 2.125rem;
+    }
+    
+    .cp-faq .note {
+        font-size: 0.625rem;
+        line-height: 0.9375rem;
+    }
+    
+    .cp-faq .box-wrap .rhs {
+        padding-left: 6.375rem;
+    }
+    
+    .tableWrapper {
+        padding: 0 0 1.25rem 0;
+    }
+    
+    .tableWrapper .tblData,
+    .tableWrapper table {
+        width: 100%;
+        border-left: 0.0625rem solid #edecec;
+        border-top: 0.0625rem solid #edecec;
+        font-size: 0.9375rem;
+    }
+    
+    .tableWrapper .tblData,
+    .tableWrapper table {
+        font-size: 0.9375rem;
+    }
+    
+    .tableWrapper .tblData th,
+    .tableWrapper table th {
+        padding: 0.625rem;
+        font-size: 1.25rem;
+    }
+
+    .tableWrapper .tblData td, .tableWrapper table td {
+        padding: 0.625rem;
+        font-size: 0.875rem;
+    }
+    
+    .cp-faq .desc {
+        font-size: 0.875rem;
+        line-height: 1.5;
+    }
+    
+    .cp-faq .desc a {
+        color: #97144d;
+    }
+    
+    .cp-faq .faq-list .list-item {
+        margin-bottom: 0.9375rem;
+    }
+    
+    .cp-faq .faq-list .list-item::marker {
+        font-size: 1.125rem;
+    }
+    
+    .cp-faq .faq-list .list-item .title {
+        font-size: 1rem;
+        font-family: Lato-bold;
+    }
+    
+    .cp-faq .faq-list .list-item .desc {
+        font-size: 0.875rem;
+        line-height: 1.5;
+    }
+    
+    .cp-faq .faq-list .innerFaqList {
+        padding-left: 0.9375rem;
+        margin-bottom: 0.9375rem;
+    }
+    
+    .cp-faq .faq-list .innerFaqList .innerFaqList-item {
+        font-size: 0.875rem;
+    }
+    
+     ::marker {
+        unicode-bidi: isolate;
+        font-variant-numeric: tabular-nums;
+        text-transform: none;
+        text-indent: 0px !important;
+        text-align: start !important;
+        text-align-last: auto !important;
+    }
+    
+    .special-features .card-border .table th {
+        padding: 0.125rem 1.25rem;
+    }
+
+    .cp-tier .tier-item.list-title {
+        min-height: 3.75rem;
+    }
+
+    .cp-tier .tier-item {
+        min-height: 3.75rem;
+    }
+
+    .cp-faq .acc-head.active:before {
+        top: 46%;
+    }
+
+    header .nav-right-xs .hdr-nav-list {
+        padding-bottom: 0;
+    }
+
+    .page-links-container .container {
+        overflow-x: hidden;
+        overflow-y: hidden;
+    }
+
+    .privilegesCont .cp-tab.typ-privilege-tab .tab-content,
+    .privilegeInfoSec .infoSec {
+        padding-top: 0 !important;
+    }
+    
+    .cp-tab .tab-pane.active {
+        padding-top: 2rem !important;
+    }
+
+    @media (min-width: 992px) {
+        .col-lg-6 {
+            -ms-flex: 0 0 50%;
+            flex: 0 0 50%;
+            max-width: 50%;
+        }
+    }
+    
+    @media (max-width: 991px) {
+        .banner-wrapper .banner-sec .banner-card {
+            top: 0;
+            right: 0;
+        }
+        .banner-wrapper .banner-sec .banner-cont {
+            width: 50%;
+            left: 0;
+        }
+        .special-features {
+            padding: 2.5rem 0 2.5rem;
+        }
+        .special-features .title-block .title {
+            font-size: 1.625rem;
+        }
+        .special-features .title-block .subtitle {
+            font-size: 0.875rem;
+        }
+        .special-features .features-tabs {
+            display: block;
+        }
+        .special-features .features-tabs .nav-tabs {
+            margin: 2.125rem 0 1.5625rem 0;
+            overflow-x: scroll;
+        }
+        .special-features .features-tabs .nav-tabs .nav-item {
+            width: 100%;
+            margin-right: 0.9375rem;
+        }
+        .special-features .features-tabs .nav-tabs .nav-item .nav-link {
+            margin: 0;
+            min-width: 11.875rem;
+        }
+        .cp-faq {
+            margin: 3.75rem 0;
+        }
+        .cp-faq .acc-cont {
+            padding: 2.5rem 2.3rem 1rem 1.6rem;
+        }
+        .cp-faq .box-wrap .lhs {
+            padding-right: 1.375rem;
+        }
+        .cp-faq .box-wrap .rhs {
+            padding-left: 1.375rem;
+        }
+        .banner-wrapper .banner-sec .banner-cont .bs-title {
+            font-size: 1.5rem;
+        }
+        .banner-wrapper .banner-sec .banner-cont p {
+            font-size: 0.875rem;
+            line-height: 1.875rem;
+            margin: 0 0 1.5625rem 0;
+        }
+        .btn-block .btn-default {
+            width: 10.625rem;
+        }
+        .special-features .tab-title {
+            margin-top: 2.1875rem;
+            font-size: 1.625rem;
+        }
+        .privilege-block>ul .listItem .num {
+            width: 3.125rem;
+            height: 3.125rem;
+            left: -1.25rem;
+            font-size: 1.125rem;
+        }
+        .privilege-block>ul .listItem .info-block {
+            padding: 1.1875rem 1.75rem 1.6875rem 1.75rem;
+            min-height: 11.875rem;
+        }
+        .privilege-block>ul .listItem .info-block .block-title {
+            font-size: 1rem;
+        }
+        .privilege-block>ul .listItem .info-block .block-list ul li {
+            font-size: 0.75rem;
+        }
+        .privilege-block>ul .listItem .info-block .viewAllLink {
+            font-size: 0.875rem;
+        }
+        .privilegeSec {
+            padding: 3.125rem 0 0 0;
+        }
+        .privilege-wrap .info-block {
+            margin-top: 1.25rem;
+        }
+        .privilege-wrap .info-block .title {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .privilege-wrap .info-block .sub-title {
+            font-size: 1.625rem;
+            /* line-height: 2.1875rem; */
+            margin-bottom: 0.625rem;
+        }
+        .privilege-wrap .info-block .info {
+            font-size: 0.875rem;
+        }
+        .rewardsList .rewardBlock {
+            margin-bottom: 0;
+            height: 100%;
+        }
+        .rewardsSec {
+            padding: 3.5rem 0;
+        }
+        .page-links-container .container .container-inner {
+            overflow-x: scroll;
+        }
+        .special-features .tab-subtitle,
+        .special-features p,
+        .special-features .list li,
+        .special-features .card-border .table th,
+        .special-features .card-border .table td {
+            font-size: 0.875rem;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .banner-wrapper .banner-sec .banner-card {
+            position: relative;
+            top: -2.125rem;
+            right: 0;
+            width: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block {
+            right: -1.25rem;
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+            left: 9rem;
+            top: -3rem;
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+            max-width: 22.5rem;
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+            top: 0.625rem;
+            left: -2.8125rem;
+        }
+        .banner-wrapper .banner-sec {
+            padding: 4.375rem 0 1.5rem;
+        }
+        .banner-wrapper .banner-sec .banner-cont {
+            width: 100%;
+            top: -3.125rem;
+            left: 5rem;
+            margin: 0;
+            max-width: 100%;
+            text-align: center;
+            top: 0;
+            left: 0;
+        }
+        .banner-wrapper .banner-sec .banner-cont .btn-block .btn-default {
+            margin: 0 auto;
+        }
+        .special-features .features-tabs .nav-tabs .nav-item .nav-link {
+            font-size: 0.8125rem;
+            padding: 0.875rem 0;
+            margin: 0;
+            width: 100%;
+            min-width: 11.875rem;
+        }
+
+        .special-features .tab-title {
+            margin-top: 1.5rem;
+            font-size: 1.625rem;
+        }
+
+        .rewardsList {
+            padding-top: 0;
+            width: 100%;
+        }
+        .rewardsSec .container {
+            padding: 0.9375rem 0;
+            margin: 0;
+            max-width: 100%;
+        }
+        .rewardsList .rewardBlock {
+            width: auto !important;
+            margin-right: 0;
+        }
+        .rewardsList .rewardBlock:first-child {
+            margin-bottom: 60px;
+        }
+        .privilege-block>ul .listItem {
+            width: 90%;
+            border-radius: 20px;
+        }
+        .cp-see-more-earn-more {
+            padding: 1.5rem 0 2.25rem 0;
+        }
+        .cp-see-more-earn-more .sec-title {
+            font-size: 1.625rem;
+            margin-bottom: 0;
+        }
+        .cp-see-more-earn-more .desc {
+            font-size: 0.875rem;
+        }
+        .cp-see-more-earn-more .rhs {
+            width: 100%;
+        }
+        .cp-tab.typ-tier-tab .nav-item .nav-link {
+            padding-top: 3.4375rem;
+        }
+        .cp-tab .nav-item.active .nav-link, .cp-tab .nav-item:hover .nav-link {
+            color: #9a9a9a;
+        }
+        .cp-tab.typ-tier-tab .nav-item .nav-link:before {
+            height: 2.75rem;
+            width: 2.3125rem;
+        }
+        .cp-tab.typ-tier-tab .mobileSrcoll {
+            padding-left: 0;
+        }
+        .cp-tier {
+            padding-bottom: 2.5rem;
+        }
+        .cp-tier .tier-item {
+            padding: 0.75rem 0.9375rem;
+        }
+        .cp-tier .tier-item.list-title {
+            font-size: 1.125rem;
+        }
+        .cp-faq .acc-head {
+            padding: 1.25rem 2rem 1.1875rem 1rem;
+        }
+        .cp-faq .acc-head.active {
+            font-size: 1.125rem;
+        }
+        .cp-faq .acc-head.active:before {
+            top: 40%;
+            right: 1.125rem;
+        }
+        .cp-faq .acc-cont {
+            padding: 1.5625rem 1.4375rem 0.625rem 1rem;
+        }
+        .cp-faq .box-wrap .lhs {
+            padding-bottom: 1.625rem;
+        }
+        .cp-faq .box-title {
+            margin-bottom: 0.625rem;
+        }
+        .cp-faq .inner-item, .cp-faq .order-item {
+            margin-bottom: 0;
+            color: #282828;
+        }
+        .cp-faq .box-wrap .lhs, .cp-faq .box-wrap .rhs {
+            width: 100%;
+        }
+        .cp-faq .box-wrap .rhs {
+            padding-left: 0;
+            padding-top: 0.3125rem;
+        }
+        .cp-faq .box-title {
+            margin-bottom: 0.625rem;
+        }
+        .tableWrapper .tblData th, .tableWrapper table th {
+            font-size: 0.875rem;
+        }
+        .tableWrapper .tblData td, .tableWrapper table td {
+            font-size: 0.75rem;
+        }
+        .cp-faq .acc-head:before {
+            right: 1.125rem;
+        }
+        .cp-faq .faq-list {
+            padding-left: 0.75rem;
+        }
+        .cp-faq .faq-list .list-item .title {
+            font-size: 0.875rem;
+        }
+        .cp-faq .faq-list .list-item .desc {
+            font-size: 0.75rem;
+        }
+        .cp-tab .nav-item .nav-link {
+            font-size: 0.875rem;
+        }
+        .privilege {
+            padding: 2.375rem 0;
+        }
+        .banner-wrapper .banner-sec .banner-cont {
+            margin-right: 0 !important;
+            top: -1.4125rem !important;
+        }
+        .special-features .col-lg-6 {
+            padding-right: 0;
+            padding-left: 0;
+        }
+        .special-features .card-border .table td {
+            padding: .2rem 1rem;
+        }
+        .cp-faq .acc-cont .tableWrapper p {
+            font-size: 0.875rem;
+        }
+    }
+    @media (max-width: 576px) {
+        .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+            left: -2.6875rem;
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+            top: -3.125rem;
+            left: 7.7625rem;
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block {
+            left: 3.625rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+            left: -0.625rem !important;
+            top: 4rem !important;
+            width: 95%;
+        }
+        .banner-wrapper .banner-sec .banner-card .img-block {
+            left: 0.9375rem;
+        }
+    }
+
+    @media (max-width: 375px) {
+        .rewardsList .rewardBlock {
+            width: 90% !important;
+        }
+    }
+
+/* dark mode */
+.darkmode .btn-block .btn-default {
+    background-color: #68ebb2;
+    color: #282828;
+}
+
+.darkmode .page-links-container .page-links li.active a,
+.darkmode .page-links-container .page-links li:hover a,
+.darkmode a.pdf-data,
+.darkmode .privilege-block>ul .listItem .info-block .viewAllLink,
+.darkmode .cp-faq .acc-head:before,
+.darkmode .cp-faq .desc a,
+.darkmode header .nav-secondary .icon-nav-list .icon,
+.darkmode header .SumoSelect>.CaptionCont>span,
+.darkmode header .search-container .hdr-search::placeholder,
+.darkmode header .SumoSelect .singleselect::after {
+    color: #68ebb2 !important;
+}
+
+.darkmode .page-links-container .page-links li.active:after,
+.darkmode .page-links-container .page-links li:hover:after,
+.darkmode .special-features .features-tabs .nav-tabs .nav-item.active .nav-link,
+.darkmode .special-features .features-tabs .nav-tabs .nav-item:hover .nav-link,
+.darkmode .rewardsList .exploreCTA,
+.darkmode .privilege-block>ul .listItem .info-block .viewAllLink:after,
+.darkmode .privilege-block>ul .listItem.active .num,
+.darkmode .privilege-block>ul .listItem:hover .num {
+    background: #68ebb2;
+}
+
+.darkmode .page-links-container .page-links li:focus:after {
+    outline: 0;
+}
+
+.darkmode .special-features .features-tabs .nav-tabs .nav-item.active .nav-link,
+.darkmode .special-features .features-tabs .nav-tabs .nav-item:hover .nav-link,
+.darkmode .rewardsList .exploreCTA,
+.darkmode .privilege-block>ul .listItem.active .num,
+.darkmode .privilege-block>ul .listItem:hover .num,
+.darkmode header .hdr-nav-list .nav-item .mode-change.active .icon {
+    color: #282828;
+}
+
+.darkmode .cp-faq .acc-head {
+    background: #000;
+    border-color: #000;
+}
+
+.darkmode .cp-faq .acc-cont {
+    background: #000;
+}
+
+.darkmode .cp-faq .faq-list .list-item .title,
+.darkmode .cp-faq .faq-list .list-item::marker,
+.darkmode .tableWrapper .tblData td,
+.darkmode .tableWrapper table td,
+.darkmode .cp-faq .box-title,
+.darkmode .cp-faq .inner-item, .darkmode .cp-faq .order-item,
+.darkmode .cp-faq .note,
+.darkmode .cp-faq .faq-list .list-item .desc,
+.darkmode .SumoSelect>.optWrapper>.options li.opt.selected label {
+    color: #ffffff;
+}

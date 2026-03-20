@@ -1,0 +1,369 @@
+
+.menu_search_wrapper {
+    align-items: center;
+    display: flex;
+	gap: 42px;
+}
+
+.listing_navigation a,
+.menu_search_wrapper p {
+	font-family: AxisBurgundy;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal
+}
+
+.axis_bur_private {
+	width: 211px
+}
+
+.header {
+    padding: 24px 58px;
+    background: #fff;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+    box-shadow: 0px 2px 20px rgba(0, 0, 0, 0.10);
+    align-items: end;
+    display: flex;
+}
+
+
+.search_navigation_wrapper {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.search_navigation_wrapper img, .ham_wrap img {
+	max-width: 32px
+}
+
+.menu_search_wrapper p {
+	color: rgba(17, 17, 17, .8);
+	font-size: 14px;
+	line-height: 14px;
+	text-transform: uppercase
+}
+
+.hamburger_navigation_wrapper span {
+	height: 3px;
+	width: 24px;
+	background: #000;
+	display: block
+}
+
+.hamburger_navigation_wrapper span:nth-child(2) {
+	margin: 6px 0
+}
+
+.hamburger_navigation_wrapper {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer
+}
+
+.hamburger_navigation_main {
+	height: 0;
+	transition: .5s;
+	background: #ededed;
+	width: 100%;
+	position: absolute;
+	top: 165px;
+	left: 0;
+	z-index: 2;
+	overflow: hidden
+}
+
+.hamburger_navigation_main.hamburger_active {
+	height: calc(100vh - 170px);
+	display: grid;
+	grid-template-columns: 400px 428px 400px
+}
+
+body.hamburger_active {
+	overflow: hidden
+}
+
+.listing_navigation a {
+	display: flex;
+	color: rgb(17 17 17);
+	font-size: 20px;
+	align-items: center;
+	justify-content: space-between;
+	border-bottom: 1px solid transparent;
+	padding-bottom: 6px;
+	transition: .5s;
+	opacity: .5
+}
+
+a.accordion-header
+
+ {
+    padding: 0;
+    opacity: 1;
+}
+
+.first_level_wrapper ul,
+.listing_navigation li,
+.second_level_wrapper ul,
+.third_level_wrapper ul {
+	list-style: none;
+	padding: 0;
+	margin: 0
+}
+
+.listing_navigation a img {
+	max-width: 7px;
+	position: relative;
+	top: 0px;
+}
+
+.listing_navigation {
+	padding: 0 40px;
+	height: 100%;
+	padding-left: 58px;
+}
+
+.listing_navigation li {
+	position: relative
+}
+
+.first_level_wrapper ul {
+	display: flex;
+	flex-direction: column;
+	gap: 28px
+}
+
+.listing_navigation a:hover {
+	border-bottom-color: #000;
+	opacity: 1;
+	font-weight: 600
+}
+
+.second_level_wrapper a,
+.third_level_wrapper a {
+	font-size: 16px
+}
+
+.second_level_wrapper ul,
+.third_level_wrapper ul {
+	display: flex;
+	flex-direction: column;
+	gap: 20px
+}
+
+.second_level_wrapper {
+	padding-top: 44px
+}
+
+.third_level_wrapper {
+	padding-top: 42px
+}
+
+.second_level_wrapper,
+.third_level_wrapper {
+	display: none;
+	position: absolute;
+	left: 100%;
+	top: 0;
+	z-index: 10;
+	padding-left: 40px;
+	padding-right: 40px
+}
+
+.first_level_wrapper li:hover>.second_level_wrapper,
+.second_level_wrapper li:hover>.third_level_wrapper {
+	display: block
+}
+
+.has-submenu:hover>a {
+	font-weight: 500;
+	opacity: 1;
+	border-bottom-color: #111
+}
+
+.first_level_wrapper {
+	padding-top: 40px;
+	width: 450px;
+}
+
+.third_level_wrapper {
+	width: 320px
+}
+
+.second_level_wrapper {
+    width: 430px;
+}
+
+.close_ham_nav {
+	position: absolute;
+	right: 70px;
+	top: 40px;
+	max-width: 25px
+}
+
+.accordian_wrapper_mb {
+	display: none
+}
+
+@media screen and (min-width:1601px) {
+
+.scroll-content {
+	padding-top:170px;
+}
+}
+
+@media screen and (min-width:992px) and (max-width:1600px)  {
+.axis_bur_private{width: 160px;}
+.scroll-content {padding-top: 137px;}
+.hamburger_navigation_main {top: 137px;}
+.hamburger_navigation_main.hamburger_active {height: calc(100vh - 137px);}
+}
+
+
+@media screen and (max-width:991px) {
+	.accordian_wrapper_mb {
+		display: block
+	}
+
+	.axis_bur_private {
+		width: auto
+	}
+
+	header.header {
+		padding: 10px 24px;
+		position: fixed;
+		top: 0;
+		z-index: 9;
+		align-items: center;
+		width: 100%;
+		box-shadow: 1px -2px 20px 0 #6a6a6a75
+	}
+
+	.menu_search_wrapper {
+		gap: 20px
+	}
+
+    .search_navigation_wrapper img, .ham_wrap img {
+        max-width: 25px;
+    }
+
+	.menu_search_wrapper p {
+		font-size: 12px;
+		display: none;
+	}
+
+	.hamburger_navigation_wrapper {
+		gap: 6px
+	}
+
+	.axis_bur_private img {
+		max-width: 100px
+	}
+
+	.hamburger_navigation_main.hamburger_active {
+		grid-template-columns: auto;
+		height: calc(100vh - 75px);
+		overflow: scroll
+	}
+
+	.hamburger_navigation_main {
+		top: 75px
+	}
+
+	.listing_navigation {
+		padding: 60px 30px 20px;
+		width: 100%
+	}
+
+	.close_ham_nav {
+		top: 20px;
+		right: 20px;
+		max-width: 15px
+	}
+
+	ul.desktop_navigation_wrapper {
+		display: none
+	}
+
+	.nav_sub_main_tab_wrapper li.sub_tab_head a {
+		font: 500 15px/25px AxisBurgundy;
+		letter-spacing: .18px;
+		opacity: 1;
+		border: none;
+		padding: 0;
+		opacity: .9
+	}
+
+	.sub_tab_list a {
+		padding: 0;
+		font: 400 14px/20px AxisBurgundy;
+		letter-spacing: -.28px;
+		color: rgb(0 0 0 / 80%)
+	}
+
+	.first_level_wrapper ul {
+		gap: 10px;
+		margin-bottom: 15px
+	}
+
+	.accordian_wrapper_mb .accordion-item {
+		border: 1px solid #f0f0f0;
+		border-radius: 10px;
+		overflow: hidden;
+		margin-bottom: 10px;
+		padding: 20px
+	}
+
+	.accordian_wrapper_mb .accordion-button:focus-visible {
+		outline: 0
+	}
+
+	.accordian_wrapper_mb .accordion-button:focus {
+		box-shadow: none
+	}
+
+	.accordian_wrapper_mb .accordion-item .accordion-body {
+		padding: 15px 0 0;
+		border-top: 1px solid #0000001f;
+		margin-top: 15px
+	}
+
+	.accordian_wrapper_mb .accordion-item .nav_sub_main_tab_wrapper {
+		padding: 0;
+		border: 0
+	}
+
+	.accordian_wrapper_mb .accordion-button {
+		padding: 0 !important
+	}
+
+	.accordian_wrapper_mb button.accordion-button img {
+		max-width: 18px
+	}
+
+	.accordian_wrapper_mb .accordion-button:not(.collapsed) {
+		background: 0 0;
+		box-shadow: none;
+		color: #111
+	}
+
+	.listing_navigation a:hover {
+		border: none;
+		opacity: .5;
+		font-weight: 400
+	}
+
+	.accordian_wrapper_mb .accordion-button p {
+		font-weight: 500;
+		font-size: 18px
+	}
+
+	.first_level_wrapper ul:last-child {
+		margin: 0
+	}
+}

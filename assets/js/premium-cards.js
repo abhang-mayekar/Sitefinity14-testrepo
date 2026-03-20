@@ -1,0 +1,1 @@
+function burgundyBannerSlider(){$(".burgundy-banner-slider").owlCarousel({nav:!1,dots:!0,items:1,autoplaySpeed:3e3,smartSpeed:600})}$(document).ready((function(){burgundyBannerSlider()}));

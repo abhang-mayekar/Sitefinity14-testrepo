@@ -1,0 +1,224 @@
+<svg width="64" height="52" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="37" width="19" height="9">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.0122 41.4433C47.0122 41.4432 47.0122 41.4431 47.0122 41.443L47.045 37.294L38.0987 37.2232L29.1523 37.1523L29.1195 41.3013C29.1195 41.3014 29.1195 41.3015 29.1195 41.3016C29.1017 43.5928 33.0923 45.4819 38.033 45.521C42.9737 45.5602 46.9937 43.7345 47.0122 41.4433Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_22566_104645)">
+<rect x="30.6562" y="36.8398" width="17.8932" height="11.6848" transform="rotate(0.453737 30.6562 36.8398)" fill="#97144D"/>
+<rect x="27.7148" y="36.8242" width="3.28531" height="9.42894" transform="rotate(0.453737 27.7148 36.8242)" fill="#FFD380"/>
+<rect x="31.2189" y="36.8516" width="3.28531" height="9.42894" transform="rotate(0.453737 31.2189 36.8516)" fill="#FFC555"/>
+<rect x="34.7383" y="36.8828" width="3.28531" height="9.42894" transform="rotate(0.453737 34.7383 36.8828)" fill="#F27CB5"/>
+<rect x="38.2539" y="36.9062" width="3.28531" height="9.42894" transform="rotate(0.453737 38.2539 36.9062)" fill="#E5639C"/>
+<rect x="41.7695" y="36.9375" width="3.28531" height="9.42894" transform="rotate(0.453737 41.7695 36.9375)" fill="#E5639C"/>
+<rect x="45.2852" y="36.9648" width="3.28531" height="9.42894" transform="rotate(0.453737 45.2852 36.9648)" fill="#F27CB5"/>
+</g>
+<ellipse cx="38.0971" cy="37.2237" rx="8.94662" ry="4.14905" transform="rotate(0.453737 38.0971 37.2237)" fill="white"/>
+<ellipse cx="38.0979" cy="37.2262" rx="8.72008" ry="4.04399" transform="rotate(0.453737 38.0979 37.2262)" fill="#FFE2AA"/>
+<ellipse cx="38.2138" cy="37.0841" rx="2.92327" ry="6.8064" transform="rotate(90.4537 38.2138 37.0841)" fill="#B82B6E"/>
+<ellipse cx="38.2148" cy="37.2126" rx="2.79397" ry="6.8064" transform="rotate(90.4537 38.2148 37.2126)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M45.0202 37.1802C44.96 38.6884 41.9215 39.8814 38.1922 39.8518C34.4777 39.8224 31.4678 38.5913 31.4078 37.0905C31.468 35.5822 34.5066 34.3892 38.2359 34.4188C41.9503 34.4482 44.9603 35.6793 45.0202 37.1802Z" fill="#FFE2AA"/>
+<mask id="mask1_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="30" y="32" width="19" height="9">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M48.2153 36.5565C48.2153 36.5564 48.2153 36.5563 48.2153 36.5562L48.2482 32.4073L39.3018 32.3365L30.3555 32.2656L30.3226 36.4145C30.3226 36.4146 30.3226 36.4147 30.3226 36.4148C30.3048 38.7061 34.2954 40.5952 39.2361 40.6343C44.1768 40.6734 48.1968 38.8478 48.2153 36.5565Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask1_22566_104645)">
+<rect x="31.8555" y="31.9531" width="17.8932" height="11.6848" transform="rotate(0.453737 31.8555 31.9531)" fill="#97144D"/>
+<rect x="28.9139" y="31.9375" width="3.28531" height="9.42894" transform="rotate(0.453737 28.9139 31.9375)" fill="#FFD380"/>
+<rect x="32.4216" y="31.9648" width="3.28531" height="9.42894" transform="rotate(0.453737 32.4216 31.9648)" fill="#FFC555"/>
+<rect x="35.9375" y="31.9961" width="3.28531" height="9.42894" transform="rotate(0.453737 35.9375 31.9961)" fill="#F27CB5"/>
+<rect x="39.4531" y="32.0234" width="3.28531" height="9.42894" transform="rotate(0.453737 39.4531 32.0234)" fill="#E5639C"/>
+<rect x="42.9688" y="32.0508" width="3.28531" height="9.42894" transform="rotate(0.453737 42.9688 32.0508)" fill="#E5639C"/>
+<rect x="46.4805" y="32.0781" width="3.28531" height="9.42894" transform="rotate(0.453737 46.4805 32.0781)" fill="#F27CB5"/>
+</g>
+<ellipse cx="39.3002" cy="32.337" rx="8.94662" ry="4.14905" transform="rotate(0.453737 39.3002 32.337)" fill="white"/>
+<ellipse cx="39.3011" cy="32.3356" rx="8.72008" ry="4.04399" transform="rotate(0.453737 39.3011 32.3356)" fill="#FFE2AA"/>
+<ellipse cx="39.4168" cy="32.1935" rx="2.92327" ry="6.8064" transform="rotate(90.4537 39.4168 32.1935)" fill="#B82B6E"/>
+<ellipse cx="39.4178" cy="32.3259" rx="2.79397" ry="6.8064" transform="rotate(90.4537 39.4178 32.3259)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M32.6059 32.1579C32.6054 33.6795 35.6388 34.9356 39.3911 34.9653C43.0826 34.9946 46.0973 33.826 46.2165 32.3395C46.217 30.8178 43.1835 29.5617 39.4312 29.532C35.7397 29.5028 32.7251 30.6714 32.6059 32.1579Z" fill="#FFE2AA"/>
+<mask id="mask2_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="27" width="19" height="10">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.8012 32.0058C47.8012 32.0057 47.8012 32.0056 47.8012 32.0055L47.8341 27.8565L38.8878 27.7857L29.9414 27.7148L29.9085 31.8638C29.9085 31.8639 29.9085 31.864 29.9085 31.8641C29.8907 34.1553 33.8813 36.0444 38.822 36.0835C43.7628 36.1227 47.7827 34.297 47.8012 32.0058Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask2_22566_104645)">
+<rect x="31.4375" y="27.4023" width="17.8932" height="11.6848" transform="rotate(0.453737 31.4375 27.4023)" fill="#97144D"/>
+<rect x="28.4999" y="27.3867" width="3.28531" height="9.42894" transform="rotate(0.453737 28.4999 27.3867)" fill="#FFD380"/>
+<rect x="32.0041" y="27.4141" width="3.28531" height="9.42894" transform="rotate(0.453737 32.0041 27.4141)" fill="#FFC555"/>
+<rect x="35.5234" y="27.4453" width="3.28531" height="9.42894" transform="rotate(0.453737 35.5234 27.4453)" fill="#F27CB5"/>
+<rect x="39.0391" y="27.4727" width="3.28531" height="9.42894" transform="rotate(0.453737 39.0391 27.4727)" fill="#E5639C"/>
+<rect x="42.5547" y="27.5" width="3.28531" height="9.42894" transform="rotate(0.453737 42.5547 27.5)" fill="#E5639C"/>
+<rect x="46.0703" y="27.5273" width="3.28531" height="9.42894" transform="rotate(0.453737 46.0703 27.5273)" fill="#F27CB5"/>
+</g>
+<ellipse cx="38.8822" cy="27.7862" rx="8.94662" ry="4.14905" transform="rotate(0.453737 38.8822 27.7862)" fill="white"/>
+<ellipse cx="38.8831" cy="27.7848" rx="8.72008" ry="4.04399" transform="rotate(0.453737 38.8831 27.7848)" fill="#FFE2AA"/>
+<ellipse cx="38.9988" cy="27.6427" rx="2.92327" ry="6.8064" transform="rotate(90.4537 38.9988 27.6427)" fill="#B82B6E"/>
+<ellipse cx="38.9959" cy="27.7751" rx="2.79397" ry="6.8064" transform="rotate(90.4537 38.9959 27.7751)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M32.1918 27.6071C32.1907 29.129 35.2244 30.3853 38.9771 30.415C42.6686 30.4443 45.6832 29.2757 45.8024 27.7891C45.8035 26.2673 42.7699 25.011 39.0172 24.9812C35.3257 24.952 32.311 26.1206 32.1918 27.6071Z" fill="#FFE2AA"/>
+<mask id="mask3_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="23" width="19" height="9">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.1137 27.7323C47.1137 27.7322 47.1137 27.7321 47.1137 27.732L47.1466 23.5831L38.2003 23.5123L29.2539 23.4414L29.221 27.5903C29.221 27.5904 29.221 27.5905 29.221 27.5906C29.2032 29.8819 33.1938 31.771 38.1345 31.8101C43.0753 31.8492 47.0952 30.0236 47.1137 27.7323Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask3_22566_104645)">
+<rect x="30.7539" y="23.1289" width="17.8932" height="11.6848" transform="rotate(0.453737 30.7539 23.1289)" fill="#97144D"/>
+<rect x="27.8124" y="23.1133" width="3.28531" height="9.42894" transform="rotate(0.453737 27.8124 23.1133)" fill="#FFD380"/>
+<rect x="31.3203" y="23.1406" width="3.28531" height="9.42894" transform="rotate(0.453737 31.3203 23.1406)" fill="#FFC555"/>
+<rect x="34.8359" y="23.1719" width="3.28531" height="9.42894" transform="rotate(0.453737 34.8359 23.1719)" fill="#FF9E80"/>
+<rect x="38.3516" y="23.1953" width="3.28531" height="9.42894" transform="rotate(0.453737 38.3516 23.1953)" fill="#FF7E55"/>
+<rect x="41.8672" y="23.2266" width="3.28531" height="9.42894" transform="rotate(0.453737 41.8672 23.2266)" fill="#FF7E55"/>
+<rect x="45.3828" y="23.2539" width="3.28531" height="9.42894" transform="rotate(0.453737 45.3828 23.2539)" fill="#FF9E80"/>
+</g>
+<ellipse cx="38.1986" cy="23.5127" rx="8.94662" ry="4.14905" transform="rotate(0.453737 38.1986 23.5127)" fill="white"/>
+<ellipse cx="38.1995" cy="23.5114" rx="8.72008" ry="4.04399" transform="rotate(0.453737 38.1995 23.5114)" fill="#FFE2AA"/>
+<ellipse cx="38.3152" cy="23.3693" rx="2.92327" ry="6.8064" transform="rotate(90.4537 38.3152 23.3693)" fill="#D65A5A"/>
+<ellipse cx="38.3162" cy="23.5017" rx="2.79397" ry="6.8064" transform="rotate(90.4537 38.3162 23.5017)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M45.1218 23.4695C45.0619 24.9778 42.0233 26.1709 38.2937 26.1414C34.5791 26.112 31.569 24.8807 31.5094 23.3798C31.5693 21.8714 34.6079 20.6783 38.3375 20.7078C42.0521 20.7372 45.0622 21.9685 45.1218 23.4695Z" fill="#FFE2AA"/>
+<mask id="mask4_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="28" y="18" width="19" height="10">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M46.4926 23.0136C46.4926 23.0135 46.4926 23.0134 46.4926 23.0133L46.5255 18.8644L37.5792 18.7935L28.6328 18.7227L28.6 22.8716C28.6 22.8717 28.6 22.8718 28.6 22.8719C28.5822 25.1631 32.5727 27.0522 37.5134 27.0914C42.4542 27.1305 46.4742 25.3048 46.4926 23.0136Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask4_22566_104645)">
+<rect x="30.1367" y="18.4102" width="17.8932" height="11.6848" transform="rotate(0.453737 30.1367 18.4102)" fill="#97144D"/>
+<rect x="27.1953" y="18.3945" width="3.28531" height="9.42894" transform="rotate(0.453737 27.1953 18.3945)" fill="#FFD380"/>
+<rect x="30.7031" y="18.4219" width="3.28531" height="9.42894" transform="rotate(0.453737 30.7031 18.4219)" fill="#FF9E80"/>
+<rect x="34.2188" y="18.4531" width="3.28531" height="9.42894" transform="rotate(0.453737 34.2188 18.4531)" fill="#FF9E80"/>
+<rect x="37.7344" y="18.4766" width="3.28531" height="9.42894" transform="rotate(0.453737 37.7344 18.4766)" fill="#FF7E55"/>
+<rect x="41.25" y="18.5078" width="3.28531" height="9.42894" transform="rotate(0.453737 41.25 18.5078)" fill="#FF7E55"/>
+<rect x="44.7617" y="18.5352" width="3.28531" height="9.42894" transform="rotate(0.453737 44.7617 18.5352)" fill="#FF9E80"/>
+</g>
+<ellipse cx="37.5775" cy="18.794" rx="8.94662" ry="4.14905" transform="rotate(0.453737 37.5775 18.794)" fill="white"/>
+<ellipse cx="37.5784" cy="18.7926" rx="8.72008" ry="4.04399" transform="rotate(0.453737 37.5784 18.7926)" fill="#FFE2AA"/>
+<ellipse cx="37.6941" cy="18.6505" rx="2.92327" ry="6.8064" transform="rotate(90.4537 37.6941 18.6505)" fill="#D65A5A"/>
+<ellipse cx="37.6912" cy="18.7829" rx="2.79397" ry="6.8064" transform="rotate(90.4537 37.6912 18.7829)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M30.8873 18.6123C30.8829 20.1352 33.9178 21.3929 37.6726 21.4226C41.3619 21.4519 44.3751 20.2847 44.4977 18.7994C44.5022 17.2765 41.4672 16.0188 37.7125 15.9891C34.0232 15.9598 31.01 17.127 30.8873 18.6123Z" fill="#FFE2AA"/>
+<mask id="mask5_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="13" width="19" height="10">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.6919 18.1308C47.6919 18.1307 47.6919 18.1306 47.6919 18.1305L47.7248 13.9815L38.7784 13.9107L29.8321 13.8398L29.7992 17.9888C29.7992 17.9889 29.7992 17.989 29.7992 17.9891C29.7814 20.2803 33.772 22.1694 38.7127 22.2085C43.6534 22.2477 47.6734 20.422 47.6919 18.1308Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask5_22566_104645)">
+<rect x="31.3321" y="13.5273" width="17.8932" height="11.6848" transform="rotate(0.453737 31.3321 13.5273)" fill="#97144D"/>
+<rect x="28.3906" y="13.5117" width="3.28531" height="9.42894" transform="rotate(0.453737 28.3906 13.5117)" fill="#FFD380"/>
+<rect x="31.8984" y="13.5391" width="3.28531" height="9.42894" transform="rotate(0.453737 31.8984 13.5391)" fill="#FFC555"/>
+<rect x="35.4141" y="13.5664" width="3.28531" height="9.42894" transform="rotate(0.453737 35.4141 13.5664)" fill="#F27CB5"/>
+<rect x="38.9297" y="13.5938" width="3.28531" height="9.42894" transform="rotate(0.453737 38.9297 13.5938)" fill="#E5639C"/>
+<rect x="42.4454" y="13.625" width="3.28531" height="9.42894" transform="rotate(0.453737 42.4454 13.625)" fill="#E5639C"/>
+<rect x="45.961" y="13.6523" width="3.28531" height="9.42894" transform="rotate(0.453737 45.961 13.6523)" fill="#F27CB5"/>
+</g>
+<ellipse cx="38.7768" cy="13.9112" rx="8.94662" ry="4.14905" transform="rotate(0.453737 38.7768 13.9112)" fill="white"/>
+<ellipse cx="38.7776" cy="13.9098" rx="8.72008" ry="4.04399" transform="rotate(0.453737 38.7776 13.9098)" fill="#FFE2AA"/>
+<ellipse cx="38.8933" cy="13.7677" rx="2.92327" ry="6.8064" transform="rotate(90.4537 38.8933 13.7677)" fill="#B82B6E"/>
+<ellipse cx="38.8943" cy="13.9001" rx="2.79397" ry="6.8064" transform="rotate(90.4537 38.8943 13.9001)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M32.0903 13.7321C32.0897 15.2538 35.1232 16.5098 38.8755 16.5396C42.567 16.5688 45.5816 15.4002 45.7008 13.9137C45.7014 12.3921 42.6679 11.136 38.9156 11.1062C35.2241 11.077 32.2095 12.2456 32.0903 13.7321Z" fill="#FFE2AA"/>
+<mask id="mask6_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="29" y="9" width="19" height="9">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47.2778 13.58C47.2778 13.5799 47.2778 13.5798 47.2778 13.5797L47.3107 9.43076L38.3643 9.35991L29.418 9.28906L29.3851 13.438C29.3851 13.4381 29.3851 13.4382 29.3851 13.4383C29.3673 15.7295 33.3579 17.6186 38.2986 17.6578C43.2393 17.6969 47.2593 15.8712 47.2778 13.58Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask6_22566_104645)">
+<rect x="30.918" y="8.97656" width="17.8932" height="11.6848" transform="rotate(0.453737 30.918 8.97656)" fill="#97144D"/>
+<rect x="27.9765" y="8.96094" width="3.28531" height="9.42894" transform="rotate(0.453737 27.9765 8.96094)" fill="#FFD380"/>
+<rect x="31.4843" y="8.98828" width="3.28531" height="9.42894" transform="rotate(0.453737 31.4843 8.98828)" fill="#FFC555"/>
+<rect x="35" y="9.01953" width="3.28531" height="9.42894" transform="rotate(0.453737 35 9.01953)" fill="#FF9E80"/>
+<rect x="38.5156" y="9.04297" width="3.28531" height="9.42894" transform="rotate(0.453737 38.5156 9.04297)" fill="#FF7E55"/>
+<rect x="42.0312" y="9.07422" width="3.28531" height="9.42894" transform="rotate(0.453737 42.0312 9.07422)" fill="#FF7E55"/>
+<rect x="45.5469" y="9.10156" width="3.28531" height="9.42894" transform="rotate(0.453737 45.5469 9.10156)" fill="#FF9E80"/>
+</g>
+<ellipse cx="38.3627" cy="9.3604" rx="8.94662" ry="4.14905" transform="rotate(0.453737 38.3627 9.3604)" fill="white"/>
+<ellipse cx="38.3636" cy="9.35902" rx="8.72008" ry="4.04399" transform="rotate(0.453737 38.3636 9.35902)" fill="#FFE2AA"/>
+<ellipse cx="38.4793" cy="9.21693" rx="2.92327" ry="6.8064" transform="rotate(90.4537 38.4793 9.21693)" fill="#D65A5A"/>
+<ellipse cx="38.4803" cy="9.34935" rx="2.79397" ry="6.8064" transform="rotate(90.4537 38.4803 9.34935)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M45.282 9.31687C45.2217 10.8251 42.1832 12.0181 38.4539 11.9886C34.7395 11.9592 31.7295 10.728 31.6695 9.22717C31.7298 7.7189 34.7683 6.52594 38.4976 6.55548C42.212 6.58489 45.222 7.81603 45.282 9.31687Z" fill="#FFE2AA"/>
+<mask id="mask7_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="28" y="5" width="19" height="9">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M46.5903 9.30654C46.5903 9.30644 46.5903 9.30634 46.5903 9.30625L46.6232 5.15732L37.6768 5.08647L28.7305 5.01563L28.6976 9.16455C28.6976 9.16465 28.6976 9.16474 28.6976 9.16484C28.6798 11.4561 32.6704 13.3452 37.6111 13.3843C42.5518 13.4234 46.5718 11.5978 46.5903 9.30654Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask7_22566_104645)">
+<rect x="30.2305" y="4.70312" width="17.8932" height="11.6848" transform="rotate(0.453737 30.2305 4.70312)" fill="#97144D"/>
+<rect x="27.289" y="4.6875" width="3.28531" height="9.42894" transform="rotate(0.453737 27.289 4.6875)" fill="#FFD380"/>
+<rect x="30.7968" y="4.71484" width="3.28531" height="9.42894" transform="rotate(0.453737 30.7968 4.71484)" fill="#FFC555"/>
+<rect x="34.3125" y="4.74219" width="3.28531" height="9.42894" transform="rotate(0.453737 34.3125 4.74219)" fill="#F27CB5"/>
+<rect x="37.8281" y="4.76953" width="3.28531" height="9.42894" transform="rotate(0.453737 37.8281 4.76953)" fill="#E5639C"/>
+<rect x="41.3438" y="4.80078" width="3.28531" height="9.42894" transform="rotate(0.453737 41.3438 4.80078)" fill="#E5639C"/>
+<rect x="44.8594" y="4.82812" width="3.28531" height="9.42894" transform="rotate(0.453737 44.8594 4.82812)" fill="#F27CB5"/>
+</g>
+<ellipse cx="37.6752" cy="5.08696" rx="8.94662" ry="4.14905" transform="rotate(0.453737 37.6752 5.08696)" fill="white"/>
+<ellipse cx="37.6761" cy="5.08558" rx="8.72008" ry="4.04399" transform="rotate(0.453737 37.6761 5.08558)" fill="#FFE2AA"/>
+<ellipse cx="37.7918" cy="4.9435" rx="2.92327" ry="6.8064" transform="rotate(90.4537 37.7918 4.9435)" fill="#B82B6E"/>
+<ellipse cx="37.7889" cy="5.07592" rx="2.79397" ry="6.8064" transform="rotate(90.4537 37.7889 5.07592)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M30.9885 4.90792C30.988 6.42954 34.0214 7.68563 37.7738 7.71535C41.4653 7.74458 44.4799 6.576 44.5991 5.08946C44.5996 3.56784 41.5662 2.31175 37.8139 2.28203C34.1224 2.2528 31.1077 3.42137 30.9885 4.90792Z" fill="#FFE2AA"/>
+<mask id="mask8_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="15" y="37" width="19" height="10">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M33.4497 41.9472C33.4497 41.9471 33.4497 41.947 33.4497 41.9469L33.4825 37.7979L24.5362 37.7271L15.5898 37.6562L15.557 41.8052C15.557 41.8053 15.557 41.8054 15.557 41.8055C15.5392 44.0967 19.5298 45.9858 24.4705 46.0249C29.4112 46.0641 33.4312 44.2384 33.4497 41.9472Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask8_22566_104645)">
+<rect x="17.0898" y="37.3438" width="17.8932" height="11.6848" transform="rotate(0.453737 17.0898 37.3438)" fill="#97144D"/>
+<rect x="14.1484" y="37.3281" width="3.28531" height="9.42894" transform="rotate(0.453737 14.1484 37.3281)" fill="#FFD380"/>
+<rect x="17.6562" y="37.3555" width="3.28531" height="9.42894" transform="rotate(0.453737 17.6562 37.3555)" fill="#FFC555"/>
+<rect x="21.1719" y="37.3867" width="3.28531" height="9.42894" transform="rotate(0.453737 21.1719 37.3867)" fill="#F27CB5"/>
+<rect x="24.6875" y="37.4102" width="3.28531" height="9.42894" transform="rotate(0.453737 24.6875 37.4102)" fill="#E5639C"/>
+<rect x="28.2031" y="37.4414" width="3.28531" height="9.42894" transform="rotate(0.453737 28.2031 37.4414)" fill="#E5639C"/>
+<rect x="31.7188" y="37.4688" width="3.28531" height="9.42894" transform="rotate(0.453737 31.7188 37.4688)" fill="#F27CB5"/>
+</g>
+<ellipse cx="24.5307" cy="37.7276" rx="8.94662" ry="4.14905" transform="rotate(0.453737 24.5307 37.7276)" fill="white"/>
+<ellipse cx="24.5315" cy="37.7262" rx="8.72008" ry="4.04399" transform="rotate(0.453737 24.5315 37.7262)" fill="#FFE2AA"/>
+<ellipse cx="24.6472" cy="37.5841" rx="2.92327" ry="6.8064" transform="rotate(90.4537 24.6472 37.5841)" fill="#B82B6E"/>
+<ellipse cx="24.6443" cy="37.7126" rx="2.79397" ry="6.8064" transform="rotate(90.4537 24.6443 37.7126)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.8442 37.5485C17.8436 39.0702 20.8771 40.3263 24.6294 40.356C28.3209 40.3852 31.3356 39.2166 31.4548 37.7301C31.4553 36.2085 28.4218 34.9524 24.6695 34.9227C20.978 34.8934 17.9634 36.062 17.8442 37.5485Z" fill="#FFE2AA"/>
+<mask id="mask9_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="16" y="32" width="19" height="10">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M34.6372 37.0604C34.6372 37.0603 34.6372 37.0603 34.6372 37.0602L34.6701 32.9112L25.7237 32.8404L16.7774 32.7695L16.7445 36.9185C16.7445 36.9186 16.7445 36.9187 16.7445 36.9187C16.7267 39.21 20.7173 41.0991 25.658 41.1382C30.5988 41.1774 34.6187 39.3517 34.6372 37.0604Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask9_22566_104645)">
+<rect x="18.2852" y="32.457" width="17.8932" height="11.6848" transform="rotate(0.453737 18.2852 32.457)" fill="#97144D"/>
+<rect x="15.3438" y="32.4414" width="3.28531" height="9.42894" transform="rotate(0.453737 15.3438 32.4414)" fill="#FFD380"/>
+<rect x="18.8516" y="32.4688" width="3.28531" height="9.42894" transform="rotate(0.453737 18.8516 32.4688)" fill="#FFC555"/>
+<rect x="22.3672" y="32.5" width="3.28531" height="9.42894" transform="rotate(0.453737 22.3672 32.5)" fill="#F27CB5"/>
+<rect x="25.8829" y="32.5234" width="3.28531" height="9.42894" transform="rotate(0.453737 25.8829 32.5234)" fill="#E5639C"/>
+<rect x="29.3985" y="32.5547" width="3.28531" height="9.42894" transform="rotate(0.453737 29.3985 32.5547)" fill="#E5639C"/>
+<rect x="32.9141" y="32.582" width="3.28531" height="9.42894" transform="rotate(0.453737 32.9141 32.582)" fill="#F27CB5"/>
+</g>
+<ellipse cx="25.726" cy="32.8409" rx="8.94662" ry="4.14905" transform="rotate(0.453737 25.726 32.8409)" fill="white"/>
+<ellipse cx="25.7269" cy="32.8395" rx="8.72008" ry="4.04399" transform="rotate(0.453737 25.7269 32.8395)" fill="#FFE2AA"/>
+<ellipse cx="25.8465" cy="32.7013" rx="2.92327" ry="6.8064" transform="rotate(90.4537 25.8465 32.7013)" fill="#B82B6E"/>
+<ellipse cx="25.8397" cy="32.8298" rx="2.79397" ry="6.8064" transform="rotate(90.4537 25.8397 32.8298)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M19.0356 32.6618C19.0345 34.1836 22.0682 35.44 25.8209 35.4697C29.5124 35.4989 32.527 34.3304 32.6462 32.8438C32.6474 31.322 29.6137 30.0657 25.861 30.0359C22.1695 30.0067 19.1548 31.1753 19.0356 32.6618Z" fill="#FFE2AA"/>
+<mask id="mask10_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="16" y="28" width="19" height="9">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M34.2193 32.5097C34.2193 32.5096 34.2193 32.5095 34.2193 32.5094L34.2521 28.3604L25.3058 28.2896L16.3594 28.2188L16.3266 32.3677C16.3266 32.3678 16.3266 32.3679 16.3266 32.368C16.3088 34.6592 20.2993 36.5483 25.2401 36.5874C30.1808 36.6266 34.2008 34.8009 34.2193 32.5097Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask10_22566_104645)">
+<rect x="17.8594" y="27.9062" width="17.8932" height="11.6848" transform="rotate(0.453737 17.8594 27.9062)" fill="#97144D"/>
+<rect x="14.9219" y="27.8906" width="3.28531" height="9.42894" transform="rotate(0.453737 14.9219 27.8906)" fill="#FFD380"/>
+<rect x="18.426" y="27.918" width="3.28531" height="9.42894" transform="rotate(0.453737 18.426 27.918)" fill="#FFC555"/>
+<rect x="21.9454" y="27.9492" width="3.28531" height="9.42894" transform="rotate(0.453737 21.9454 27.9492)" fill="#F27CB5"/>
+<rect x="25.461" y="27.9727" width="3.28531" height="9.42894" transform="rotate(0.453737 25.461 27.9727)" fill="#E5639C"/>
+<rect x="28.9766" y="28.0039" width="3.28531" height="9.42894" transform="rotate(0.453737 28.9766 28.0039)" fill="#E5639C"/>
+<rect x="32.4883" y="28.0312" width="3.28531" height="9.42894" transform="rotate(0.453737 32.4883 28.0312)" fill="#F27CB5"/>
+</g>
+<ellipse cx="25.3081" cy="28.2901" rx="8.94662" ry="4.14905" transform="rotate(0.453737 25.3081 28.2901)" fill="white"/>
+<ellipse cx="25.3089" cy="28.2887" rx="8.72008" ry="4.04399" transform="rotate(0.453737 25.3089 28.2887)" fill="#FFE2AA"/>
+<ellipse cx="25.4207" cy="28.1505" rx="2.92327" ry="6.8064" transform="rotate(90.4537 25.4207 28.1505)" fill="#B82B6E"/>
+<ellipse cx="25.4178" cy="28.279" rx="2.79397" ry="6.8064" transform="rotate(90.4537 25.4178 28.279)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M18.6177 28.111C18.6171 29.6327 21.6506 30.8888 25.4029 30.9185C29.0944 30.9477 32.109 29.7791 32.2283 28.2926C32.2288 26.771 29.1953 25.5149 25.443 25.4852C21.7515 25.4559 18.7369 26.6245 18.6177 28.111Z" fill="#FFE2AA"/>
+<mask id="mask11_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="15" y="23" width="19" height="10">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M33.5473 28.2401C33.5473 28.24 33.5473 28.2399 33.5473 28.2398L33.5802 24.0909L24.6338 24.0201L15.6875 23.9492L15.6546 28.0981C15.6546 28.0982 15.6546 28.0983 15.6546 28.0984C15.6368 30.3897 19.6274 32.2788 24.5681 32.3179C29.5088 32.357 33.5288 30.5314 33.5473 28.2401Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask11_22566_104645)">
+<rect x="17.1875" y="23.6367" width="17.8932" height="11.6848" transform="rotate(0.453737 17.1875 23.6367)" fill="#97144D"/>
+<rect x="14.246" y="23.6211" width="3.28531" height="9.42894" transform="rotate(0.453737 14.246 23.6211)" fill="#FFD380"/>
+<rect x="17.7538" y="23.6484" width="3.28531" height="9.42894" transform="rotate(0.453737 17.7538 23.6484)" fill="#FFC555"/>
+<rect x="21.2695" y="23.6797" width="3.28531" height="9.42894" transform="rotate(0.453737 21.2695 23.6797)" fill="#FF9E80"/>
+<rect x="24.7852" y="23.7031" width="3.28531" height="9.42894" transform="rotate(0.453737 24.7852 23.7031)" fill="#FF7E55"/>
+<rect x="28.3008" y="23.7305" width="3.28531" height="9.42894" transform="rotate(0.453737 28.3008 23.7305)" fill="#FF7E55"/>
+<rect x="31.8164" y="23.7617" width="3.28531" height="9.42894" transform="rotate(0.453737 31.8164 23.7617)" fill="#FF9E80"/>
+</g>
+<ellipse cx="24.6283" cy="24.0166" rx="8.94662" ry="4.14905" transform="rotate(0.453737 24.6283 24.0166)" fill="white"/>
+<ellipse cx="24.6292" cy="24.0153" rx="8.72008" ry="4.04399" transform="rotate(0.453737 24.6292 24.0153)" fill="#FFE2AA"/>
+<ellipse cx="24.7449" cy="23.8771" rx="2.92327" ry="6.8064" transform="rotate(90.4537 24.7449 23.8771)" fill="#D65A5A"/>
+<ellipse cx="24.742" cy="24.0056" rx="2.79397" ry="6.8064" transform="rotate(90.4537 24.742 24.0056)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M31.5515 23.9731C31.4913 25.4814 28.4527 26.6744 24.7234 26.6448C21.009 26.6154 17.999 25.3843 17.9391 23.8834C17.9993 22.3752 21.0378 21.1822 24.7672 21.2117C28.4816 21.2411 31.4916 22.4723 31.5515 23.9731Z" fill="#FFE2AA"/>
+<path d="M39.4375 32.8424L34.5135 48.3672L36.98 49.1495L41.9039 33.6247L39.4375 32.8424Z" fill="#97144D"/>
+<mask id="mask12_22566_104645" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="32" y="32" width="15" height="18">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M36.9415 49.1375C36.9157 49.1298 36.8899 49.1218 36.8642 49.1136C36.8384 49.1054 36.8127 49.0971 36.7871 49.0886L34.8455 48.4728L34.9719 48.0744C32.7741 46.2441 31.877 42.7593 32.9637 39.3331C34.0503 35.907 36.7919 33.5763 39.6428 33.3472L39.7695 32.948L42.2359 33.7302L42.2298 33.7495C45.4459 35.078 46.9901 39.2656 45.6886 43.3691C44.3871 47.4726 40.7117 50.0046 37.3178 49.2367L37.312 49.255L36.9415 49.1375Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask12_22566_104645)">
+<rect width="19.3184" height="9.79853" transform="matrix(-0.302324 0.953205 0.953205 0.302324 39.9297 31.25)" fill="#97144D"/>
+<rect width="2.99038" height="13.5204" transform="matrix(-0.302324 0.953205 0.953205 0.302324 37.1406 30.7383)" fill="#FFE2AA"/>
+<rect width="2.99038" height="13.5204" transform="matrix(-0.302324 0.953205 0.953205 0.302324 36.1758 33.7812)" fill="#FFBEAA"/>
+<rect width="2.99038" height="13.5204" transform="matrix(-0.302324 0.953205 0.953205 0.302324 35.207 36.8281)" fill="#FFD380"/>
+<rect width="2.99038" height="13.5204" transform="matrix(-0.302324 0.953205 0.953205 0.302324 34.2422 39.8828)" fill="#D44583"/>
+<rect width="2.99038" height="13.5204" transform="matrix(-0.302324 0.953205 0.953205 0.302324 33.2695 42.9336)" fill="#B82B6E"/>
+<rect width="2.99038" height="13.5204" transform="matrix(-0.302324 0.953205 0.953205 0.302324 32.3047 45.9844)" fill="#97144D"/>
+</g>
+<ellipse cx="6.72893" cy="8.14429" rx="6.72893" ry="8.14429" transform="matrix(0.953205 0.302324 0.302324 -0.953205 28.2537 46.3867)" fill="white"/>
+<ellipse cx="6.55855" cy="7.93807" rx="6.55855" ry="7.93807" transform="matrix(0.953205 0.302324 0.302324 -0.953205 28.4803 46.2422)" fill="#FF9E80"/>
+<ellipse cx="5.1187" cy="6.19536" rx="5.1187" ry="6.19536" transform="matrix(0.953205 0.302324 0.302324 -0.953205 30.3787 45.0156)" fill="#B82B6E"/>
+<ellipse cx="4.95523" cy="6.19536" rx="4.95523" ry="6.19536" transform="matrix(0.953205 0.302324 0.302324 -0.953205 30.6951 45.1133)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M35.2658 46.564C37.8333 47.3382 40.7306 45.3623 41.7579 42.1232C42.7793 38.9029 41.5707 35.6379 39.0566 34.7675C36.4891 33.9933 33.5919 35.9691 32.5645 39.2083C31.5431 42.4286 32.7517 45.6936 35.2658 46.564Z" fill="#FFD380"/>
+</svg>

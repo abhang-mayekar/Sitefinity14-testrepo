@@ -1,0 +1,301 @@
+/* Banner Start */
+
+.banner-sec .banner-card {
+    width: 39.1131rem;
+}
+
+.banner-wrapper .banner-sec {
+    padding: 6.25rem 1.25rem 0;
+}
+
+.banner-wrapper .banner-sec .banner-cont .bs-title {
+    font-size: 3.125rem;
+    line-height: 5rem;
+}
+
+.banner-wrapper .banner-sec .banner-cont p {
+    font-size: 1.125rem;
+    line-height: 1.875rem;
+    margin: 1.5625rem 0 2.8125rem 0;
+}
+
+.banner-wrapper .banner-sec .banner-cont {
+    max-width: 30.625rem;
+    top: -2.8125rem;
+}
+
+.btn-block .btn-default {
+    width: 10.5rem;
+    height: 2.5rem;
+    font-size: 0.75rem;
+    line-height: 17px;
+    border-radius: 0.25rem;
+}
+
+.banner-wrapper .banner-sec .banner-card .img-block {
+    left: 5rem;
+}
+
+.banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+    top: -1.1875rem;
+    left: -4.6875rem;
+}
+
+.banner-wrapper .banner-sec .banner-card .img-block .card2 {
+    top: -5.625rem;
+    left: 9.0625rem;
+}
+
+.page-links-container {
+    padding-top: 3.125rem;
+}
+
+.banner-wrapper .banner-sec .banner-cont .bs-title {
+    padding: 0px
+}
+
+.rewardsInfoSec .rewardDiscListing .rewardDiscListItem::marker {
+    font-size: 0.875rem;
+}
+
+@media (max-width: 991px) {
+    .banner-wrapper .banner-sec .banner-card {
+        top: 0;
+        right: 0;
+    }
+    .banner-wrapper .banner-sec .banner-cont {
+        width: 50%;
+        left: 0;
+    }
+    .banner-wrapper .banner-sec .banner-cont .bs-title {
+        font-size: 1.5rem;
+    }
+    .banner-wrapper .banner-sec .banner-cont p {
+        font-size: 0.875rem;
+        line-height: 1.875rem;
+        margin: 0 0 1.5625rem 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner-wrapper .banner-sec .banner-card {
+        position: relative;
+        top: -2.125rem;
+        right: 0;
+        width: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        right: -1.25rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        left: 9rem;
+        top: -3rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        max-width: 22.5rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        top: 0.625rem;
+        left: -2.8125rem;
+    }
+    .banner-wrapper .banner-sec {
+        padding: 4.375rem 0 1.5rem;
+    }
+    .banner-wrapper .banner-sec .banner-cont {
+        width: 100%;
+        top: -3.125rem;
+        left: 5rem;
+        margin: 0;
+        max-width: 100%;
+        text-align: center;
+        top: 0;
+        left: 0;
+    }
+    .banner-wrapper .banner-sec .banner-cont .btn-block .btn-default {
+        margin: 0 auto;
+    }
+    .banner-wrapper .banner-sec .banner-cont {
+        margin-right: 0 !important;
+        top: -1.4125rem !important;
+    }
+    .rewardsCont .rewardsInfoSec .infoSec.infoSec2 .abNote {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        left: -2.6875rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        top: -3.125rem;
+        left: 7.7625rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        left: 3.625rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        left: -0.625rem !important;
+        top: 4rem !important;
+        width: 95%;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        left: 0.9375rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        left: 5.7625rem;
+    }
+}
+
+
+/* Banner End */
+
+.rewardsCont .cp-tab .nav-tabs {
+    justify-content: center;
+}
+
+.rewardsCont .cp-tab.typ-reward-tabs .tab-content {
+    padding-top: 3.75rem;
+}
+
+.rewardsCont .cp-tab.typ-reward-tabs .nav-item {
+    padding-bottom: 0.875rem;
+}
+
+.rewardsCont .cp-tab.typ-reward-tabs .nav-item .nav-link {
+    font-size: 1.25rem;
+    padding: 0.3125rem 0.625rem;
+}
+
+.rewardsCont .rewardsInfoSec .sec-title {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.rewardsCont .rewardsInfoSec .rewardsListing {
+    margin: 0 0 2.5rem 1.25rem;
+}
+
+.rewardsCont .rewardsInfoSec .rewardsListing .rewardsListItem::marker {
+    font-size: 1rem;
+}
+
+.rewardsCont .rewardsInfoSec .rewardsListing .rewardsListItem {
+    font-size: 1.125rem;
+}
+
+.rewardsCont .rewardsInfoSec .subListing {
+    margin: 0.625rem 0 0 1.875rem;
+}
+
+.rewardsCont .rewardsInfoSec .subListing .subListItem::marker {
+    font-size: 0.875rem;
+}
+
+.rewardsCont .rewardsInfoSec .subListing .subListItem {
+    font-size: 1rem;
+}
+
+.rewardsCont .rewardsInfoSec .infoSec.infoSec2 {
+    margin-top: 2.5rem;
+}
+
+.rewardsCont .rewardsInfoSec .sec-title2 {
+    font-size: 24px;
+}
+
+.rewardsCont .rewardsInfoSec .rewardDiscListing {
+    margin: 1.875rem 0 1.375rem 1.25rem;
+}
+
+.rewardsCont .rewardsInfoSec .rewardDiscListing .rewardDiscListItem {
+    font-size: 1rem;
+}
+
+.rewardsCont .abNote {
+    color: #ffffff;
+}
+
+.rewardsCont .rewardsInfoSec .tncLink {
+    font-size: 0.875rem;
+}
+
+@media only screen and (max-width: 991px) {
+    .rewardsCont .cp-tab.typ-reward-tabs .nav-item .nav-link {
+        font-size: 1rem;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .rewardsCont .cp-tab.typ-reward-tabs .tab-content {
+        padding-top: 45px;
+    }
+    .rewardsCont .rewardsBlock {
+        flex-direction: column-reverse;
+        flex-wrap: nowrap;
+    }
+    .rewardsCont .cp-tab.typ-reward-tabs .nav-item {
+        height: 65px;
+    }
+    .rewardsCont .rewardsInfoSec .sec-title {
+        font-size: 1.625rem;
+        margin-bottom: 0.8125rem;
+    }
+    .rewardsCont .rewardsInfoSec .rewardsListing {
+        margin: 0 0 2.5rem 1.25rem;
+    }
+    .rewardsCont .rewardsInfoSec .rewardsListing .rewardsListItem {
+        font-size: 0.875rem;
+    }
+    .rewardsCont .rewardsInfoSec .rewardsListing .rewardsListItem::marker {
+        font-size: 1rem;
+    }
+    .rewardsCont .rewardsInfoSec .subListing {
+        margin: 0.3125rem 0 0 1.875rem;
+    }
+    .rewardsCont .rewardsInfoSec .subListing .subListItem {
+        font-size: 0.875rem;
+    }
+    .rewardsCont .rewardsInfoSec .subListing .subListItem::marker {
+        font-size: 0.875rem;
+    }
+    .rewardsCont .rewardsInfoSec .sec-title2 {
+        font-size: 1.25rem;
+        margin-bottom: 0.9375rem;
+    }
+    .rewardsCont .rewardsInfoSec .rewardDiscListing {
+        margin: 0 0 10px 20px;
+    }
+    .rewardsCont .rewardsInfoSec .rewardDiscListing .rewardDiscListItem {
+        font-size: 0.875rem;
+        margin-top: 0.3125rem;
+    }
+    .rewardsCont .rewardsInfoSec .tncLink {
+        font-size: 0.625rem;
+    }
+}
+
+
+/* Dark Mode Start */
+
+.darkmode .cp-tab.typ-reward-tabs .nav-item.active,
+.darkmode .cp-tab.typ-reward-tabs .nav-item:hover {
+    border-bottom: 4px solid #68ebb2;
+}
+
+.darkmode .cp-tab.typ-reward-tabs .nav-item.active .nav-link,
+.darkmode .cp-tab.typ-reward-tabs .nav-item:hover .nav-link,
+.darkmode .cp-tab .nav-item.active .nav-link strong em {
+    color: #68ebb2;
+}
+
+
+/* Dark Mode End */

@@ -1,0 +1,1 @@
+function incomeSalary(){const o=$(".bento-grid").isotope({itemSelector:".bento-item",layoutMode:"masonry",percentPosition:!0,masonry:{columnWidth:".grid-sizer",gutter:24}});$("#filter-select").on("change",(function(){const n=$(this).val();o.isotope({filter:n})}))}$(document).ready((function(){incomeSalary(),quiz()})),$(window).on("load",(function(){}));

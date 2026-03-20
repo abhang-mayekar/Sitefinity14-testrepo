@@ -1,0 +1,238 @@
+/* Banner Start */
+
+.banner-sec .banner-card {
+    width: 39.1131rem;
+}
+
+.banner-wrapper .banner-sec {
+    padding: 6.25rem 1.25rem 0;
+}
+
+.banner-wrapper .banner-sec .banner-cont .bs-title {
+    font-size: 3.125rem;
+    line-height: 5rem;
+}
+
+.banner-wrapper .banner-sec .banner-cont p {
+    font-size: 1.125rem;
+    line-height: 1.875rem;
+    margin: 1.5625rem 0 2.8125rem 0;
+}
+
+.banner-wrapper .banner-sec .banner-cont {
+    max-width: 30.625rem;
+    top: -2.8125rem;
+}
+
+.btn-block .btn-default {
+    width: 10.5rem;
+    height: 2.5rem;
+    font-size: 0.75rem;
+    line-height: 17px;
+    border-radius: 0.25rem;
+}
+
+.banner-wrapper .banner-sec .banner-card .img-block {
+    left: 5rem;
+}
+
+.banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+    top: -1.1875rem;
+    left: -4.6875rem;
+}
+
+.banner-wrapper .banner-sec .banner-card .img-block .card2 {
+    top: -5.625rem;
+    left: 9.0625rem;
+}
+
+.page-links-container {
+    padding-top: 3.125rem;
+}
+
+.banner-wrapper .banner-sec .banner-cont .bs-title {
+    padding: 0px
+}
+
+@media (max-width: 991px) {
+    .banner-wrapper .banner-sec .banner-card {
+        top: 0;
+        right: 0;
+    }
+    .banner-wrapper .banner-sec .banner-cont {
+        width: 50%;
+        left: 0;
+    }
+    .banner-wrapper .banner-sec .banner-cont .bs-title {
+        font-size: 1.5rem;
+    }
+    .banner-wrapper .banner-sec .banner-cont p {
+        font-size: 0.875rem;
+        line-height: 1.875rem;
+        margin: 0 0 1.5625rem 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner-wrapper .banner-sec .banner-card {
+        position: relative;
+        top: -2.125rem;
+        right: 0;
+        width: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        right: -1.25rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        left: 9rem;
+        top: -3rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        max-width: 22.5rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        top: 0.625rem;
+        left: -2.8125rem;
+    }
+    .banner-wrapper .banner-sec {
+        padding: 4.375rem 0 1.5rem;
+    }
+    .banner-wrapper .banner-sec .banner-cont {
+        width: 100%;
+        top: -3.125rem;
+        left: 5rem;
+        margin: 0;
+        max-width: 100%;
+        text-align: center;
+        top: 0;
+        left: 0;
+    }
+    .banner-wrapper .banner-sec .banner-cont .btn-block .btn-default {
+        margin: 0 auto;
+    }
+    .banner-wrapper .banner-sec .banner-cont {
+        margin-right: 0 !important;
+        top: -1.4125rem !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        left: -2.6875rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        top: -3.125rem;
+        left: 7.7625rem;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        left: 3.625rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner-wrapper .banner-sec .banner-card .img-block .banner-bg {
+        left: -0.625rem !important;
+        top: 4rem !important;
+        width: 95%;
+    }
+    .banner-wrapper .banner-sec .banner-card .img-block {
+        left: 0.9375rem;
+    }
+}
+
+@media (max-width: 375px) {
+    .banner-wrapper .banner-sec .banner-card .img-block .card2 {
+        left: 5.7625rem;
+    }
+}
+
+
+/* Banner End */
+
+.tiered-bg {
+    padding: 5rem 0 8.75rem !important;
+}
+
+.tiered-bg .heading {
+    font-size: 2.25rem !important;
+    padding-bottom: 2.5rem !important;
+}
+
+.tieredContainer {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.tieredContainer>div {
+    width: 100%;
+}
+
+.tieredBenf {
+    width: 100%;
+    height: 100%;
+}
+
+.tieredBenf img {
+    width: 17.5rem;
+}
+
+.tieredTable .list-benefits li {
+    font-size: 0.875rem;
+}
+
+.tiered-tables .tieredTableTitles li {
+    font-size: 0.875rem;
+}
+
+.tiered-bg .abNote {
+    color: #d7d7d7;
+}
+
+@media (min-width: 768px) {
+    .tieredBenf {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        align-self: center;
+    }
+    .col-md-3 {
+        -ms-flex: 0 0 25%;
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+    .col-md-9 {
+        -ms-flex: 0 0 75%;
+        flex: 0 0 75%;
+        max-width: 75%;
+    }
+}
+
+@media (max-width: 991px) {
+    .tiered-bg div.container {
+        max-width: 100%;
+    }
+    .tiered-tables .h-100 {
+        bottom: auto !important;
+    }
+}
+
+
+/* Dark Mode Start */
+
+.darkmode .tieredTable:hover {
+    background: #68ebb2;
+}
+
+.darkmode .tieredTable:hover .list-benefits li,
+.darkmode .tieredTable:hover .list-benefits li em strong {
+    color: #282828;
+}
+
+
+/* Dark Mode End */

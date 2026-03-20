@@ -1,0 +1,53 @@
+﻿@{ Layout = null; }
+<button id="actionButton">Generate Now</button>
+<div id="messageContainer" class="hidden"></div>
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<style>
+    .hidden {
+        display: none;
+    }
+
+    /* Style the message container */
+    #messageContainer {
+        background-color: #dff0d8;
+        border: 1px solid #d6e9c6;
+        color: #3c763d;
+        padding: 10px;
+        margin-top: 10px;
+    }
+</style>
+
+<script>
+    $(document).ready(function () {
+        $("#actionButton").on("click", function () {
+
+            loader();
+            return false;
+
+            // Show the message container and display the start message
+
+
+
+
+        });
+
+        function loader() {
+            $("#messageContainer").removeClass("hidden").html("Functionality started...");
+
+            $.ajax({
+                url: '@Url.Action("AddPublishedPagesToSitemap", "SitemapPages")',
+                type: 'POST', // or 'GET' based on your action method
+                success: function(result) {
+                    // Handle the success response
+                    $("#messageContainer").html("Functionality completed.");
+
+                },
+                error: function(error) {
+                    $("#messageContainer").html("Functionality completed.");
+
+                }
+            });
+        }
+    });
+</script>

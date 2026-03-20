@@ -1,0 +1,75 @@
+
+.excluding {
+    color: #000;
+    font-size: 0.813rem !important;
+}
+
+.feesNDChargesWrap .rhsSideBox table {
+    margin-bottom:0.625rem;
+}
+
+.pageCard ul {
+    color: #000;
+}
+
+.paraWrapper h3 {
+    color: #000;
+    font-weight: 100;
+    font-size: 1.188rem;
+    line-height: initial;
+}
+
+.pageCard ul b,
+.pageCard ul strong,
+.paraWrapper strong,
+.paraWrapper b {
+    font-size: 1.125rem;
+    font-weight: 100;
+}
+
+.pageCard ul li ul {
+    margin-top: 10px;
+}
+
+.feesNDChargesWrap .rhsSideBox td,
+.feesNDChargesWrap .rhsSideBox th {
+    font-size: 1rem;
+}
+
+.feesNDChargesWrap h1 {
+    font-size: 3.875rem;
+    line-height: 1.1;
+    padding-bottom: 1.875rem;
+    color: #000;
+    font-weight: 500
+}
+
+h1.burgCommonTitle {
+    font-size: 2.5rem;
+}
+.paraWrapper p{
+    font-size: inherit;
+    line-height: inherit;
+}
+.feesNDChargesWrap .rhsSideBox td, .feesNDChargesWrap .rhsSideBox th{
+    font-size: 1rem !important;
+}
+@media only screen and (max-width: 991px) {
+    .feesNDChargesWrap h1 {
+        font-size: 1.9375rem;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .feesNDChargesWrap h1 {
+        padding-bottom: 0.9375rem;
+    }
+    .feesNDChargesWrap .rhsSideBox td, .feesNDChargesWrap .rhsSideBox th{
+        font-size: 0.875rem !important;
+    }
+    
+    .feesNDChargesWrap .rhsSideBox td,
+    .feesNDChargesWrap .rhsSideBox th {
+        font-size: 0.875rem;
+    }
+}

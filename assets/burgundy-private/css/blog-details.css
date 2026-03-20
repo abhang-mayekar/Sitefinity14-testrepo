@@ -1,0 +1,249 @@
+.blogbanner_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.blogbanner-heading .banner_contetn_box {
+    max-width: 100%;
+    position: unset;
+}
+
+.blogbanner-heading .banner_contetn_box .banner_heading {
+    color: #000;
+    font-size: 72px;
+    line-height: 92px;
+}
+
+.nametitle p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #111111;
+}
+
+.logdate span {
+    font-size: 14px;
+    color: #828282;
+    font-weight: 500;
+
+}
+
+.logdate {
+    margin-top: 25px;
+}
+
+.blogbanner-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.blogicons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.blogtime {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.blogtime p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #828282;
+}
+
+.blogpara {
+    font-size: 18px;
+    line-height: 28px;
+    color: #111111;
+    font-weight: 300;
+}
+
+.blogtextheading {
+    font-size: 40px;
+    color: #111111;
+    font-weight: 300;
+    margin-top: 70px;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+.blog-details .lg_container {
+    padding: 0 0;
+}
+.blogimgtext {
+    padding: 50px 56px 0 56px;
+
+}
+
+.blogimg-box {
+    margin-bottom: 70px;
+}
+
+.blogimg-textboxarea {
+    padding: 0 56px 80px 56px;
+
+}
+
+.readmorecta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.readmorecta a {
+    background: transparent;
+    box-shadow: none;
+    color: #000;
+    border: none;
+    bottom: 0;
+    padding: 0;
+    width: fit-content;
+    letter-spacing: 1.28px;
+    position: relative;
+    left: 0;
+    transform: none;
+    height: auto;
+    line-height: normal;
+    border-bottom: 1px solid;
+}
+
+.blog-details .slider-cardpara {
+    min-height: 80px;
+}
+
+@media (max-width:1536px) {
+    .blogbanner-heading .banner_contetn_box .banner_heading {
+        font-size: 60px;
+        line-height: 74px;
+    }
+
+    .blogtextheading {
+        font-size: 38px;
+    }
+
+    .blogpara {
+        font-size: 16px;
+    }
+
+    .blog-details .slider-cardheading {
+        font-size: 16px;
+        min-height: 65px;
+    }
+
+    .blog-details .slider-cardpara {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+}
+
+@media (max-width:1280px) {
+
+    .blog-details .slider-card-title {
+        padding: 18px;
+    }
+
+    .blog-details .slider-cardpara {
+        min-height: 70px;
+    }
+
+    .blog-details .slider-cardpara {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .blogbanner-heading .banner_contetn_box .banner_heading {
+        font-size: 52px;
+        line-height: 62px;
+    }
+
+    .blogtextheading {
+        font-size: 34px;
+    }
+
+    .blogpara {
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+@media (max-width:991px) {
+
+	.blog-details .lg_container {
+		padding: 0 20px;
+	}
+}
+@media (max-width:768px) {
+
+    .blogicons {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nametitle p {
+        font-size: 14px;
+    }
+
+    .logdate span {
+        font-size: 12px;
+    }
+
+    .blogicons img {
+        width: 30px;
+    }
+
+    .blogtime p {
+        font-size: 12px;
+    }
+
+    .blogtime img {
+        width: 16px;
+
+    }
+
+    .blogtime {
+        gap: 5px;
+    }
+
+    .blogpara {
+        font-size: 14px;
+    }
+
+    .logdate {
+        margin-top: 20px;
+    }
+
+    .blogbanner-heading .banner_contetn_box .banner_heading {
+        font-size: 25px;
+    }
+
+    .blogbanner-heading .banner_contetn_box {
+        padding: 0;
+    }
+
+    .blog_innerbanner.sec_padding_tb {
+        padding-top: 150px;
+    }
+
+    .blogimgtext {
+        padding: 50px 0px 0 0px;
+    }
+
+    .blogimg-textboxarea {
+        padding: 0 0px 80px 0px;
+    }
+
+    .blogbanner-heading .banner_contetn_box .banner_heading {
+        line-height: 40px;
+    }
+
+    .blogtextheading {
+        font-size: 22px;
+    }
+}

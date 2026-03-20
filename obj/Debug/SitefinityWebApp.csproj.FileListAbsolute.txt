@@ -1,0 +1,681 @@
+E:\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.dll
+E:\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.pdb
+E:\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.dll
+E:\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.pdb
+E:\AxisBank_Revamp\AxisBank\bin\WindowsAzureTelemetryEvents.dll
+E:\AxisBank_Revamp\AxisBank\bin\Nest.JsonNetSerializer.dll
+E:\AxisBank_Revamp\AxisBank\bin\EnvDTE.dll
+E:\AxisBank_Revamp\AxisBank\bin\WindowsAzureEventSource.dll
+E:\AxisBank_Revamp\AxisBank\bin\stdole.dll
+E:\AxisBank_Revamp\AxisBank\bin\Azure.Core.xml
+E:\AxisBank_Revamp\AxisBank\bin\Azure.Search.Documents.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Threading.Channels.xml
+E:\AxisBank_Revamp\AxisBank\bin\AWSSDK.Core.xml
+E:\AxisBank_Revamp\AxisBank\bin\AWSSDK.DynamoDBv2.xml
+E:\AxisBank_Revamp\AxisBank\bin\AWSSDK.S3.xml
+E:\AxisBank_Revamp\AxisBank\bin\AWSSDK.SQS.xml
+E:\AxisBank_Revamp\AxisBank\bin\AntiXssLibrary.xml
+E:\AxisBank_Revamp\AxisBank\bin\Autofac.xml
+E:\AxisBank_Revamp\AxisBank\bin\Autofac.Integration.WebApi.xml
+E:\AxisBank_Revamp\AxisBank\bin\ICSharpCode.SharpZipLib.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Analyzers.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Core.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.FastVectorHighlighter.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Highlighter.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Memory.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Queries.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Regex.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.SimpleFacetedSearch.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Snowball.xml
+E:\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.SpellChecker.xml
+E:\AxisBank_Revamp\AxisBank\bin\Elasticsearch.Net.xml
+E:\AxisBank_Revamp\AxisBank\bin\MaxMind.Db.xml
+E:\AxisBank_Revamp\AxisBank\bin\MaxMind.GeoIP2.xml
+E:\AxisBank_Revamp\AxisBank\bin\Nest.xml
+E:\AxisBank_Revamp\AxisBank\bin\Newtonsoft.Json.xml
+E:\AxisBank_Revamp\AxisBank\bin\Enyim.Caching.xml
+E:\AxisBank_Revamp\AxisBank\bin\Html2Amp.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\HtmlAgilityPack.xml
+E:\AxisBank_Revamp\AxisBank\bin\HtmlSanitizationLibrary.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Extensions.DependencyInjection.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocol.Extensions.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Practices.ServiceLocation.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Rest.ClientRuntime.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Rest.ClientRuntime.Azure.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.WindowsAzure.Storage.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Data.Edm.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Data.OData.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Data.Services.Client.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.OData.Core.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.OData.Edm.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Cors.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.FileSystems.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Cookies.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Facebook.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Google.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Jwt.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.OAuth.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.OpenIdConnect.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Twitter.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.WsFederation.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.StaticFiles.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Spatial.xml
+E:\AxisBank_Revamp\AxisBank\bin\Ninject.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Aws.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Caching.Memcached.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Client.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Common.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.OrmLite.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.OrmLite.SqlServer.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Redis.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Server.xml
+E:\AxisBank_Revamp\AxisBank\bin\ServiceStack.Text.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Linq.Async.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Threading.Tasks.Extensions.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.IdentityModel.Tokens.Jwt.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Spatial.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Diagnostics.DiagnosticSource.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Http.Cors.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Buffers.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Memory.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Memory.Data.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Collections.Immutable.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Numerics.Vectors.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Text.Encodings.Web.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Text.Json.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Text.Encoding.CodePages.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.ValueTuple.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.AspNet.OData.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Helpers.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Http.Owin.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Http.Tracing.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Mvc.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Razor.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.WebPages.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.WebPages.Deployment.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.WebPages.Razor.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.DigitalExperienceCloud.Client.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.ContentBlock.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.DynamicContent.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.Navigation.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.News.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.Search.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.NativeChatConnector.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Web.Spreadsheet.xml
+E:\AxisBank_Revamp\AxisBank\bin\Ninject.Web.Common.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.OpenAccess.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.OpenAccess.35.Extensions.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.OpenAccess.40.Extensions.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Amazon.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Amazon.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Audit.Elasticsearch.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Audit.Elasticsearch.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Azure.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Azure.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.DataIntelligenceConnector.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Diagnostics.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Comments.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Comments.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Dashboard.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.MarketoConnector.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Model.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Mvc.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Mvc.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.RecurrentRules.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Resources.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.SalesForceConnector.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Documents.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Events.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Statistics.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Connectivity.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Personalization.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Personalization.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.RecycleBin.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Documents.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.ContentModules.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.EloquaConnector.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.HubSpotConnector.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Forums.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Search.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Search.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Authentication.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.SharepointConnector.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Net.Http.Formatting.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Http.xml
+E:\AxisBank_Revamp\AxisBank\bin\System.Web.Http.WebHost.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Translations.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Utilities.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.SiteSync.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Notifications.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Notifications.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.RecycleBin.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.RecycleBin.Impl.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Web.UI.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Data.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.Fixed.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.Core.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.Flow.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.FormatProviders.Html.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.FormatProviders.OpenXml.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.FormatProviders.Rtf.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Zip.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Statistics.xml
+E:\AxisBank_Revamp\AxisBank\bin\Twitterizer2.xml
+E:\AxisBank_Revamp\AxisBank\bin\AngleSharp.xml
+E:\AxisBank_Revamp\AxisBank\bin\AngleSharp.Css.xml
+E:\AxisBank_Revamp\AxisBank\bin\HtmlSanitizer.xml
+E:\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.WebSecurity.dll.config
+E:\AxisBank_Revamp\AxisBank\bin\Progress.Sitefinity.Renderer.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Logging.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocols.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocols.WsFederation.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Tokens.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Tokens.Saml.xml
+E:\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Xml.xml
+E:\AxisBank_Revamp\AxisBank\bin\Nest.JsonNetSerializer.xml
+E:\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.csproj.AssemblyReference.cache
+E:\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.csproj.CoreCompileInputs.cache
+E:\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.csproj.CopyComplete
+E:\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.dll
+E:\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.pdb
+E:\AxisBank_Revamp\AxisBank\bin\EnvDTE.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.pdb
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\SitefinityWebApp.pdb
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\WindowsAzureTelemetryEvents.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Nest.JsonNetSerializer.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\EnvDTE.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\WindowsAzureEventSource.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\stdole.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Azure.Core.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Azure.Search.Documents.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Threading.Channels.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AWSSDK.Core.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AWSSDK.DynamoDBv2.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AWSSDK.S3.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AWSSDK.SQS.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AntiXssLibrary.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Autofac.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Autofac.Integration.WebApi.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ICSharpCode.SharpZipLib.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Analyzers.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Core.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.FastVectorHighlighter.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Highlighter.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Memory.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Queries.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Regex.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.SimpleFacetedSearch.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.Snowball.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Lucene.Net.Contrib.SpellChecker.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Elasticsearch.Net.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\MaxMind.Db.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\MaxMind.GeoIP2.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Nest.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Newtonsoft.Json.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Enyim.Caching.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Html2Amp.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\HtmlAgilityPack.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\HtmlSanitizationLibrary.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Extensions.DependencyInjection.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocol.Extensions.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Practices.ServiceLocation.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Rest.ClientRuntime.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Rest.ClientRuntime.Azure.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.WindowsAzure.Storage.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Data.Edm.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Data.OData.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Data.Services.Client.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.OData.Core.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.OData.Edm.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Cors.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.FileSystems.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Cookies.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Facebook.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Google.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Jwt.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.OAuth.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.OpenIdConnect.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.Twitter.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.Security.WsFederation.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Owin.StaticFiles.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Spatial.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Ninject.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Aws.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Caching.Memcached.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Client.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Common.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.OrmLite.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.OrmLite.SqlServer.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Redis.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Server.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\ServiceStack.Text.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.Bcl.AsyncInterfaces.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Linq.Async.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Threading.Tasks.Extensions.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Spatial.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Diagnostics.DiagnosticSource.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Http.Cors.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Buffers.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Memory.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Memory.Data.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Collections.Immutable.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Numerics.Vectors.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Text.Encodings.Web.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Text.Json.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Text.Encoding.CodePages.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.ValueTuple.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.AspNet.OData.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Helpers.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Http.Owin.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Http.Tracing.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Mvc.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Razor.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.WebPages.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.WebPages.Deployment.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.WebPages.Razor.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.DigitalExperienceCloud.Client.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.ContentBlock.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.DynamicContent.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.Navigation.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.News.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Frontend.Search.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.NativeChatConnector.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Web.Spreadsheet.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Ninject.Web.Common.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.OpenAccess.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.OpenAccess.35.Extensions.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.OpenAccess.40.Extensions.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Amazon.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Amazon.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Audit.Elasticsearch.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Audit.Elasticsearch.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Azure.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Azure.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.DataIntelligenceConnector.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Diagnostics.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Comments.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Comments.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Dashboard.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.MarketoConnector.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Model.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Mvc.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Mvc.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.RecurrentRules.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Resources.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.SalesForceConnector.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Documents.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Events.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Statistics.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Connectivity.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Personalization.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Personalization.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.RecycleBin.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Documents.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.ContentModules.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.EloquaConnector.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.HubSpotConnector.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Forums.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Search.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Search.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Authentication.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.SharepointConnector.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Net.Http.Formatting.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Http.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Http.WebHost.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Translations.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Utilities.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.SiteSync.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Notifications.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Notifications.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.RecycleBin.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.RecycleBin.Impl.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Web.UI.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Data.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.Fixed.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.Core.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.Flow.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.FormatProviders.Html.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.FormatProviders.OpenXml.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Documents.FormatProviders.Rtf.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Windows.Zip.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.Services.Statistics.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Twitterizer2.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AngleSharp.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\AngleSharp.Css.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\HtmlSanitizer.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Telerik.Sitefinity.WebSecurity.dll.config
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Progress.Sitefinity.Renderer.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Logging.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocols.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Protocols.WsFederation.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Tokens.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Tokens.Saml.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Microsoft.IdentityModel.Xml.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Nest.JsonNetSerializer.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\EnvDTE.xml
+D:\vaishali\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.csprojAssemblyReference.cache
+D:\vaishali\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.csproj.CoreCompileInputs.cache
+D:\vaishali\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.csproj.CopyComplete
+D:\vaishali\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\obj\Debug\SitefinityWebApp.pdb
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Antlr3.Runtime.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Optimization.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\WebGrease.dll
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\Antlr3.Runtime.pdb
+D:\vaishali\AxisBank_Revamp\AxisBank\bin\System.Web.Optimization.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.pdb
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\SitefinityWebApp.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\SitefinityWebApp.pdb
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Antlr3.Runtime.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\System.Web.Optimization.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\WebGrease.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\WindowsAzureTelemetryEvents.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\EnvDTE.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\WindowsAzureEventSource.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\stdole.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Antlr3.Runtime.pdb
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\System.Web.Optimization.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\EnvDTE.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.AssemblyReference.cache
+D:\Workspace\Axis Bank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.CoreCompileInputs.cache
+D:\Workspace\Axis Bank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.CopyComplete
+D:\Workspace\Axis Bank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.pdb
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.pdb
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\csc.exe
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\csc.exe.config
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\csc.rsp
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\csi.exe
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\csi.exe.config
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\csi.rsp
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Buffers.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Collections.Immutable.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Memory.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Numerics.Vectors.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Reflection.Metadata.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\vbc.exe
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\vbc.exe.config
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\vbc.rsp
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\VBCSCompiler.exe
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\roslyn\VBCSCompiler.exe.config
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQL.DataLoader.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQL.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQL.NewtonsoftJson.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQLParser.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.Office.Client.Policy.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.Office.Client.TranslationServices.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.Office.SharePoint.Tools.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.Online.SharePoint.Client.Tenant.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.ProjectServer.Client.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.DocumentManagement.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Publishing.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Runtime.Windows.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Search.Applications.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Search.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Taxonomy.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.UserProfiles.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.WorkflowServices.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.WindowsAzure.StorageClient.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Telerik.OpenAccess.DataAdapter.ADO.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Telerik.OpenAccess.Octopus.Scheduler.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Telerik.Sitefinity.GraphQL.dll
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQL.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQL.DataLoader.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQL.NewtonsoftJson.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\GraphQLParser.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Workspace\Axis Bank\AxisBank\AxisBank\bin\Telerik.OpenAccess.Octopus.Scheduler.pdb
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.pdb
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.pdb
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.pdb
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csc.exe
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csc.exe.config
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csc.rsp
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csi.exe
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csi.exe.config
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csi.rsp
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.Managed.Core.targets
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Buffers.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Collections.Immutable.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Memory.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Numerics.Vectors.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Reflection.Metadata.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\vbc.exe
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\vbc.exe.config
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\vbc.rsp
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\VBCSCompiler.exe
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\VBCSCompiler.exe.config
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Antlr3.Runtime.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.DataLoader.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.NewtonsoftJson.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQLParser.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Office.Client.Policy.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Office.Client.TranslationServices.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Office.SharePoint.Tools.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Online.SharePoint.Client.Tenant.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.ProjectServer.Client.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.DocumentManagement.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Publishing.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Runtime.Windows.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Search.Applications.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Search.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.Taxonomy.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.UserProfiles.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.SharePoint.Client.WorkflowServices.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.WindowsAzure.StorageClient.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Net.Http.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Security.Cryptography.Algorithms.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Security.Cryptography.Encoding.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Security.Cryptography.Primitives.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Security.Cryptography.X509Certificates.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Web.Optimization.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Telerik.OpenAccess.DataAdapter.ADO.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Telerik.OpenAccess.Octopus.Scheduler.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Telerik.Sitefinity.GraphQL.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\WebGrease.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\WindowsAzureTelemetryEvents.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\EnvDTE.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\WindowsAzureEventSource.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\stdole.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Antlr3.Runtime.pdb
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.DataLoader.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.NewtonsoftJson.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQLParser.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Web.Optimization.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Telerik.OpenAccess.Octopus.Scheduler.pdb
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\EnvDTE.xml
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.AssemblyReference.cache
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.CoreCompileInputs.cache
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.CopyComplete
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.dll
+D:\vaishali\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\SitefinityWebApp.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csc.exe
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csc.exe.config
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csc.rsp
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csi.exe
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csi.exe.config
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\csi.rsp
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.Managed.Core.targets
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Buffers.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Collections.Immutable.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Memory.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Numerics.Vectors.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Reflection.Metadata.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\vbc.exe
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\vbc.exe.config
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\vbc.rsp
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\VBCSCompiler.exe
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\roslyn\VBCSCompiler.exe.config
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\WindowsAzureTelemetryEvents.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\EnvDTE.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\WindowsAzureEventSource.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\stdole.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Antlr3.Runtime.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.DataLoader.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQL.NewtonsoftJson.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\GraphQLParser.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Web.Optimization.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Telerik.OpenAccess.Octopus.Scheduler.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\EnvDTE.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.CoreCompileInputs.cache
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csproj.CopyComplete
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.pdb
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Practices.EnterpriseLibrary.Logging.Database.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\Microsoft.Practices.ObjectBuilder2.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Data.SqlClient.dll
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\bin\System.Data.SqlClient.xml
+D:\vaishali\Axis Bank Projects\Upgraded solution _14.4.8121\AxisBank\AxisBank\AxisBank\obj\Debug\SitefinityWebApp.csprojAssemblyReference.cache
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\SitefinityWebApp.ResourcePackages.Bootstrap4.pdb
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\SitefinityWebApp.ResourcePackages.Bootstrap5.pdb
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\SitefinityWebApp.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\SitefinityWebApp.pdb
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\csc.exe
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\csc.exe.config
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\csc.rsp
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\csi.exe
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\csi.exe.config
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\csi.rsp
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.Managed.Core.targets
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Buffers.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Collections.Immutable.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Memory.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Numerics.Vectors.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Reflection.Metadata.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\vbc.exe
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\vbc.exe.config
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\vbc.rsp
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\VBCSCompiler.exe
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\roslyn\VBCSCompiler.exe.config
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Microsoft.Practices.EnterpriseLibrary.Logging.Database.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Microsoft.Practices.ObjectBuilder2.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\System.Data.SqlClient.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\WindowsAzureTelemetryEvents.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\EnvDTE.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\WindowsAzureEventSource.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\stdole.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Antlr3.Runtime.pdb
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\GraphQL.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\GraphQL.DataLoader.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\GraphQL.NewtonsoftJson.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\GraphQLParser.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\System.Data.SqlClient.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\System.Web.Optimization.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\Telerik.OpenAccess.Octopus.Scheduler.pdb
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\bin\EnvDTE.xml
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\obj\Debug\SitefinityWebApp.csproj.AssemblyReference.cache
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\obj\Debug\SitefinityWebApp.csproj.CoreCompileInputs.cache
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\obj\Debug\SitefinityWebApp.csproj.CopyComplete
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\obj\Debug\SitefinityWebApp.dll
+D:\vaishali\Axis Bank Projects\Azure Axis Revamp Project\obj\Debug\SitefinityWebApp.pdb

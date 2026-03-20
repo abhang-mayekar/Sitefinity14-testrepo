@@ -1,0 +1,1 @@
+$("#showfd_Cards").click((function(){$(".cards-wrapper .basic-card:nth-child(n+4)").slideDown()}));

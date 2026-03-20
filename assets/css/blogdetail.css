@@ -1,0 +1,839 @@
+@font-face {
+  font-family: Lato-Regular;
+  src: url(/assets/fonts/Lato-Regular.eot);
+  src: url(/assets/fonts/Lato-Regular.eot?#iefix) format("embedded-opentype"),
+    url(/assets/fonts/Lato-Regular.woff2) format("woff2"),
+    url(/assets/fonts/Lato-Regular.woff) format("woff"),
+    url(/assets/fonts/Lato-Regular.ttf) format("truetype"),
+    url(/assets/fonts/Lato-Regular.svg#Lato-Regular) format("svg");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Lato-Medium;
+  src: url(/assets/fonts/Lato-Medium.eot);
+  src: url(/assets/fonts/Lato-Medium.eot?#iefix) format("embedded-opentype"),
+    url(/assets/fonts/Lato-Medium.woff2) format("woff2"),
+    url(/assets/fonts/Lato-Medium.woff) format("woff"),
+    url(/assets/fonts/Lato-Medium.ttf) format("truetype"),
+    url(/assets/fonts/Lato-Medium.svg#Lato-Medium) format("svg");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Lato-Semibold;
+  src: url(/assets/fonts/Lato-Semibold.eot);
+  src: url(/assets/fonts/Lato-Semibold.eot?#iefix) format("embedded-opentype"),
+    url(/assets/fonts/Lato-Semibold.woff2) format("woff2"),
+    url(/assets/fonts/Lato-Semibold.woff) format("woff"),
+    url(/assets/fonts/Lato-Semibold.ttf) format("truetype"),
+    url(/assets/fonts/Lato-Semibold.svg#Lato-Semibold) format("svg");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Lato-Bold;
+  src: url(/assets/fonts/Lato-Bold.eot);
+  src: url(/assets/fonts/Lato-Bold.eot?#iefix) format("embedded-opentype"),
+    url(/assets/fonts/Lato-Bold.woff2) format("woff2"),
+    url(/assets/fonts/Lato-Bold.woff) format("woff"),
+    url(/assets/fonts/Lato-Bold.ttf) format("truetype"),
+    url(/assets/fonts/Lato-Bold.svg#Lato-Bold) format("svg");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Lato-BoldItalic;
+  src: url(/assets/fonts/Lato-BoldItalic.eot);
+  src: url(/assets/fonts/Lato-BoldItalic.eot?#iefix) format("embedded-opentype"),
+    url(/assets/fonts/Lato-BoldItalic.woff2) format("woff2"),
+    url(/assets/fonts/Lato-BoldItalic.woff) format("woff"),
+    url(/assets/fonts/Lato-BoldItalic.ttf) format("truetype"),
+    url(/assets/fonts/Lato-BoldItalic.svg#Lato-BoldItalic) format("svg");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+html {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  -ms-overflow-style: scrollbar;
+}
+*,
+::after,
+::before {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.container,
+.container-fluid,
+.container-lg,
+.container-md,
+.container-sm,
+.container-small,
+.container-xl {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.row {
+  display: -ms-flexbox;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+.progressUsBox {
+  padding: 24px 0 16px 0;
+}
+.progressUsBox .sf_colsIn.row {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  gap: 0;
+  margin: 0;
+}
+.progressUsBox .leftpanel .blogimgwrap {
+  position: relative;
+}
+.progressUsBox .leftpanel .blogimgwrap img {
+  -webkit-border-radius: 8px;
+  border-radius: 8px;
+  max-width: 100%;
+  height: 288px;
+  width: 778px;
+  object-fit: cover;
+}
+.progressUsBox .leftpanel .blogimgwrap .contwrap {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  -moz-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  width: 100%;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+.progressUsBox .leftpanel .blogimgwrap .badge {
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+  -moz-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+  background: #f1f4f7;
+  height: 20px;
+}
+.progressUsBox .leftpanel .blogimgwrap .badge span {
+  color: #282828;
+  font-family: Lato-Regular;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 15px;
+  letter-spacing: 0.32px;
+}
+.progressUsBox .leftpanel .infowrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  -moz-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-left: 4px;
+}
+.progressUsBox .leftpanel .infowrap .date_read_wrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+}
+.progressUsBox .leftpanel .infowrap .date_read_wrap::after {
+  content: "";
+  position: absolute;
+  left: 94px;
+  width: 1px;
+  height: 16px;
+  background: #f1f1f1;
+}
+.progressUsBox .leftpanel .infowrap .date_read_wrap img {
+  width: 14px;
+  height: 14px;
+}
+.progressUsBox .leftpanel .infowrap .date,
+.progressUsBox .leftpanel .infowrap .readtime {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+.progressUsBox .leftpanel .infowrap .readtime {
+  padding-right: 6px;
+}
+.progressUsBox .leftpanel .infowrap .date {
+  padding-left: 6px;
+}
+.progressUsBox .leftpanel .infowrap .social_media_wrap {
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+.progressUsBox .leftpanel .infowrap span {
+  color: #282828;
+  font-family: Lato-Regular;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.32px;
+  padding-left: 4px;
+}
+.progressUsBox .leftpanel .social_icon {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+  -moz-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  margin-right: 16px;
+  -webkit-border-radius: 8px;
+  border-radius: 8px;
+  background: #f9f9f9;
+  -webkit-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+.progressUsBox .leftpanel .social_icon:last-child {
+  margin-right: 0;
+}
+.progressUsBox .leftpanel .social_icon img {
+  width: 34px;
+  height: 34px;
+}
+.progressUsBox .leftpanel .blog_title {
+  color: #282828;
+  font-family: Lato-Bold;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.16px;
+  margin: 12px 0 16px 0;
+  padding: 0;
+}
+.progressUsBox .leftpanel .blog_cont {
+  color: #000104;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.24px;
+}
+.progressUsBox .leftpanel .blog_cont.italic_text {
+  color: rgb(0 0 0 / 0.6);
+  font-family: Lato-BoldItalic;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.16px;
+  margin: 24px 0;
+}
+.progressUsBox .leftpanel .blog_cont_title {
+  color: #282828;
+  font-family: Lato-Bold;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.24px;
+  margin-bottom: 12px;
+}
+.progressUsBox .leftpanel .bold_text {
+  color: #000104;
+  font-family: Lato-Bold;
+}
+.progressUsBox .leftpanel .unorder_list {
+  margin-bottom: 24px;
+}
+.progressUsBox .leftpanel .unorder_list li {
+  position: relative;
+  padding-left: 25px;
+}
+.progressUsBox .leftpanel .unorder_list li::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  background-color: #000104;
+  -webkit-border-radius: 50%;
+  border-radius: 50%;
+}
+.progressUsBox .leftpanel p {
+  color: #000104;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.24px;
+  padding-bottom: 24px;
+}
+.progressUsBox .leftpanel .blog-faq p {
+  padding-bottom: 20px;
+}
+.progressUsBox .leftpanel p.guide_cont {
+  margin-bottom: 25px;
+}
+.progressUsBox .leftpanel p.guide_cont:last-child {
+  margin-bottom: 0;
+}
+.progressUsBox .leftpanel .order_list {
+  padding-left: 20px;
+  margin-bottom: 30px;
+  list-style: none;
+  counter-reset: number-counter;
+}
+.progressUsBox .leftpanel .order_list li {
+  counter-increment: number-counter;
+  position: relative;
+  color: #000104;
+  margin-bottom: 10px;
+}
+.progressUsBox .leftpanel .order_list li::before {
+  content: counter(number-counter) ". ";
+  position: absolute;
+  left: -20px;
+}
+.progressUsBox .leftpanelcontainer h2 {
+  margin-bottom: 10px;
+  color: #282828;
+}
+.leftpanelcontainer .tableWrapper .tblData tr th {
+  font-size: 14px;
+}
+.leftpanelcontainer .tableWrapper .tblData tr td {
+  /* color: #000104; */
+  color: #282828;
+  font-size: 14px;
+}
+.leftpanelcontainer {
+  padding-left: 0 !important;
+}
+.leftpanelcontainer ol.bsubHead li,
+.progressUsBox .leftpanelcontainer ul.basicList li {
+  color: #282828;
+  font-size: 14px !important;
+  margin: 0 0 5px;
+}
+.rightpanelcontainer {
+  padding: 0;
+  padding-left: 3px !important;
+  margin-top: 0;
+}
+.progressUsBox .rightpanel h2 {
+  color: #282828;
+  font-family: Lato-Bold;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.16px;
+}
+.progressUsBox .rightpanel .divider {
+  background: #f1f1f1;
+  width: 100%;
+  height: 1px;
+  margin: 16px 0;
+}
+.progressUsBox .rightpanel .card_wrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+  -moz-box-orient: vertical;
+  -moz-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.progressUsBox .rightpanel .card_item {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding: 12px;
+  -webkit-box-align: start;
+  -webkit-align-items: flex-start;
+  -moz-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+  -webkit-border-radius: 12px;
+  border-radius: 12px;
+  border: 0.5px solid #b4b4b4;
+  background: #fff;
+  text-decoration: none;
+}
+.progressUsBox .rightpanel .contwrap {
+  padding-left: 16px;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+  -moz-box-orient: vertical;
+  -moz-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  -moz-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: start;
+  -webkit-align-items: flex-start;
+  -moz-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  -webkit-box-flex: 1;
+  -webkit-flex: 1 0 0%;
+  -moz-box-flex: 1;
+  -ms-flex: 1 0 0%;
+  flex: 1 0 0%;
+  height: 130px;
+}
+.progressUsBox .rightpanel .contwrap h3 {
+  color: #282828;
+  font-family: Lato-Bold;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0.16px;
+}
+.progressUsBox .rightpanel .contwrap .bottomwrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  -moz-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  gap: 8px;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+  height: 34px;
+}
+.progressUsBox .rightpanel .contwrap .bottomwrap span {
+  color: #282828;
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0.24px;
+}
+.progressUsBox .rightpanel .contwrap .bottomwrap .badgewrap {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding: 2px 4px;
+  -webkit-box-pack: end;
+  -webkit-justify-content: flex-end;
+  -moz-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+  background: #f1f4f7;
+}
+.progressUsBox .rightpanel .contwrap .bottomwrap .badgewrap img {
+  margin-top: 1px;
+  width: auto;
+}
+.progressUsBox .rightpanel .contwrap .bottomwrap .badgewrap .read {
+  color: #282828;
+  font-size: 11px;
+  line-height: 15px;
+  letter-spacing: 0.32px;
+  padding-left: 4px;
+}
+.progressUsBox .rightpanel .cardimgwrap {
+  position: relative;
+  width: 130px;
+}
+.progressUsBox .rightpanel .cardimgwrap img {
+  -webkit-border-radius: 8px;
+  border-radius: 8px;
+  width: 100%;
+}
+.progressUsBox .rightpanel .cardimgwrap span {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: 2px 8px;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+  -moz-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -moz-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: 4px;
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+  background: #f1f4f7;
+  color: #282828;
+  font-size: 11px;
+  line-height: 15px;
+  letter-spacing: 0.32px;
+}
+h2 {
+  font-family: Lato-Bold;
+  font-size: 16px;
+}
+.progressUsBox .rightpanel.fixed {
+  position: static !important;
+}
+.rightpanel.bottom {
+  position: absolute;
+  bottom: 0;
+}
+.progressUsBox .rightpanel .cardimgwrap img {
+  height: revert-layer;
+  object-fit: cover;
+}
+.progressUsBox .rightpanel .card_wrap .cardimgwrap span {
+  display: none;
+}
+.leftpanelcontainer .h2-style {
+  font-size: 18px;
+  margin: 0 !important;
+}
+.progressUsBox .blog-faq h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-family: "Lato-Bold";
+  color: #212121;
+}
+.leftpanelcontainer ol li ul.commonList {
+  display: block;
+  padding: 0 10px;
+}
+.bbpsList,
+.bsubHead {
+  margin-left: 25px;
+  margin-bottom: 20px;
+}
+.scrollToTopBtn .top-icon .icon{
+    background: transparent;
+    left: 10px;
+    top: initial;
+}
+@media (min-width: 576px) {
+  .container,
+  .container-sm,
+  .container-small {
+    max-width: 540px;
+  }
+}
+@media (min-width: 768px) {
+  .container,
+  .container-md,
+  .container-sm,
+  .container-small {
+    max-width: 720px;
+  }
+}
+@media (min-width: 992px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-small {
+    max-width: 960px;
+  }
+  .progressUsBox .rightpanel.fixed {
+    position: fixed !important;
+    top: 5px;
+  }
+  .progressUsBox .rightpanel {
+    width: 380px;
+  }
+}
+@media (min-width: 1200px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl {
+    max-width: 1170px;
+  }
+  .container-small {
+    max-width: 1062px;
+  }
+}
+@media (max-width: 1200px) {
+  .progressUsBox .sf_colsIn.row {
+    -webkit-box-pack: justify;
+    -webkit-justify-content: space-between;
+    -moz-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .progressUsBox .sf_colsIn.row {
+    gap: 20px;
+  }
+  .progressUsBox .leftpanel {
+    width: 100%;
+  }
+  .progressUsBox .rightpanel {
+    width: 100%;
+  }
+  .progressUsBox .rightpanel .cardimgwrap {
+    width: 140px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .rightpanelcontainer {
+    padding-left: 0;
+  }
+  .leftpanelcontainer {
+    padding-right: 0;
+  }
+  .progressUsBox {
+    padding: 24px 0 47px 0;
+  }
+  .progressUsBox .leftpanel .infowrap {
+    margin-top: 20px;
+  }
+  .progressUsBox .leftpanel .social_icon {
+    margin-right: 12px;
+  }
+  .progressUsBox .leftpanel .blog_title {
+    margin: 6px 0 12px 0;
+  }
+  .progressUsBox .leftpanel .blog_cont.italic_text {
+    font-size: 12px;
+    line-height: 18px;
+    margin: 16px 0;
+  }
+  .progressUsBox .leftpanel .blog_cont_title {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 8px;
+  }
+  .progressUsBox .leftpanel .unorder_list {
+    margin-bottom: 16px;
+  }
+  .progressUsBox .leftpanel .unorder_list li {
+    padding-left: 22px;
+  }
+  .progressUsBox .leftpanel .order_list {
+    margin-bottom: 25px;
+  }
+  .progressUsBox .rightpanel .card_item {
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+  .progressUsBox .rightpanel .contwrap {
+    height: 140px;
+  }
+  .progressUsBox .rightpanel .contwrap h3 {
+    max-width: 202px;
+  }
+  .progressUsBox .rightpanel .cardimgwrap img {
+    height: 140px;
+    object-fit: cover;
+  }
+ 
+}
+@media (max-width: 414px) {
+  .progressUsBox .leftpanel .blogimgwrap img {
+    width: 385px;
+    height: 240px;
+  }
+  .progressUsBox .leftpanel .infowrap .date_read_wrap{
+    display: block;
+  }
+  .progressUsBox .leftpanel .infowrap .date{
+    padding-left: 0;
+    padding-top: 5px;
+  }
+}
+@media (max-width: 390px) {
+  .progressUsBox .leftpanel .infowrap {
+    padding-left: 0;
+  }
+  .progressUsBox .leftpanel .infowrap .date_read_wrap::after {
+    left: 88px;
+  }
+  .progressUsBox .rightpanel .card_item {
+    padding: 8px;
+  }
+  .progressUsBox .rightpanel .contwrap h3 {
+    font-size: 16px;
+  }
+  .progressUsBox .rightpanel .contwrap .bottomwrap span {
+    font-size: 11px;
+  }
+  .progressUsBox .rightpanel .contwrap .bottomwrap .badgewrap .read {
+    font-size: 10px;
+  }
+}
+.blog-list {
+  padding-left: 20px;
+  padding-bottom: 15px;
+}
+.blog-list li {
+  margin: 0 0 5px;
+  padding: 2px 0px 0px 4px;
+  color: #000104;
+}
+.disclaimr .toggle {
+  color: #97144d;
+  cursor: pointer;
+}
+.basicList {
+    display: inline-block;
+    padding: 0 0 10px;
+    max-width: 100%;
+}
+.progressUsBox.pgssBoxInner p .disclaimr {
+    font-size: 12px;
+    padding-left: 0;
+}
+
+.progressUsBox .col-xl-8,.progressUsBox .col-xl-4,.progressUsBox .col-lg-7,.progressUsBox .col-lg-5{
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+@media (min-width: 992px) {
+    .progressUsBox .col-lg-7 {
+        -ms-flex: 0 0 58.333333%;
+        flex: 0 0 58.333333%;
+        max-width: 58.333333%;
+    }
+    .progressUsBox .col-lg-5 {
+        -ms-flex: 0 0 41.666667%;
+        flex: 0 0 41.666667%;
+        max-width: 41.666667%;
+    }
+}    
+@media (min-width: 1200px) {
+    .progressUsBox .col-xl-8 {
+        -ms-flex: 0 0 66.666667%;
+        flex: 0 0 66.666667%;
+        max-width: 66.666667%;
+    }
+    .progressUsBox .col-xl-4 {
+        -ms-flex: 0 0 33.333333%;
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+   .progressUsBox .col-xl-8,.progressUsBox .col-xl-4,.progressUsBox .col-lg-7,.progressUsBox .col-lg-5{
+    padding-right: 0;
+    padding-left: 0;
+    width: 100%;
+  }
+}

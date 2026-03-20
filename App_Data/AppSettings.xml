@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<key name="MinifyScripts" value="true"/>
+	<key name="MinifyStyles" value="true"/>
+	<key name="DBConnectionString" value="Password=axisnew@2019;User ID=axisbankstagingnew;Initial Catalog=Axis_staging_new;Data Source=192.168.0.175;Connection Timeout=200;Min Pool Size=1;Max Pool Size=2;"/>
+	<key name="keyVaultName" value="https://axisbankdevkeyvault.vault.azure.net/"/>
+	<key name="secretName" value="axisbankdevstracckey"/>
+	<key name="secretNameDB" value="axisbankdevdbconstr"/>
+	<key name="SanitizerConfigPath" value="App_Data/SanitizerConfig.xml" />
+	<key name="logpath" value="~/AxisBank_Logs" />
+    <key name="Domain" value="https://drnewuatsite.axisbank.com" />
+	<key name="CorporateSalaryPage" value="corporate-categories"/>
+	<key name="MemoryCacheTime" value="1440"/>
+	<key name="HttpClientTimeInterval" value="90"/>
+</root>

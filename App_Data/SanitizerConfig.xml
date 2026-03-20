@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<SanitizerConfig>
+	<AllowedTags>
+		<Tag>picture</Tag>
+		<Tag>source</Tag>
+		<Tag>canvas</Tag>
+		<Tag>lottie-player</Tag>
+	</AllowedTags>
+	<AllowedAttributes>
+		<Attribute>srcset</Attribute>
+		<Attribute>aria-controls</Attribute>
+		<Attribute>aria-selected</Attribute>
+		<Attribute>role</Attribute>
+		<Attribute>loading</Attribute>
+	</AllowedAttributes>
+	<AllowedSchemes>
+		<Scheme>tel</Scheme>
+	</AllowedSchemes>
+</SanitizerConfig>

@@ -1,0 +1,1 @@
+function agriBannerSlider(){$(".corporate-banner-slider").owlCarousel({loop:!0,margin:10,nav:!1,dots:!0,items:1,autoplay:!0,autoplaySpeed:4e3,smartSpeed:600,autoplayHoverPause:!0})}$(document).ready((function(){agriBannerSlider(),$(window).scrollTop(0)}));

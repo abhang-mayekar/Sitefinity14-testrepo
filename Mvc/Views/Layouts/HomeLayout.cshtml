@@ -1,0 +1,94 @@
+﻿@using Telerik.Sitefinity.Frontend.Mvc.Helpers
+@using AxisBank_Revamp.Common
+
+<!DOCTYPE html>
+
+<html lang="en" class="accessibility">
+<head>
+
+<title>Axis Bank</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="We are third largest private sector bank in India offering entire spectrum of financial services for personal &amp; corporate banking.">
+    <meta name="keywords" content="axis bank, online banking, internet banking, personal banking, corporate, nri, bank, banking services">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <link href="~/assets/images/favicon.ico" type="image/ico/gif" sizes="16x16" rel="shortcut icon">
+
+
+    @if (!Request.Url.AbsoluteUri.ToString().ToLower().Contains("action/edit") && !Request.Url.AbsoluteUri.ToString().ToLower().Contains("template"))
+    {
+        @Html.RenderAllStyles("~/assets/css/homepage.css", AppSettings.MinifyStyles, false)
+     
+    }
+<script type="text/javascript" defer>
+    var clevertap = { event: [], profile: [], account: [], onUserLogin: [], region: 'in1', notifications: [], privacy: [] };
+    // replace with the CLEVERTAP_ACCOUNT_ID with the actual ACCOUNT ID value from your Dashboard -> Settings page
+     clevertap.account.push({"id": "TEST-Z48-76W-WW6Z"});
+     clevertap.privacy.push({optOut: false});
+     clevertap.privacy.push({useIP: true});
+     //set the flag to true, if the user agrees to share their IP data
+     (function () {
+        var wzrk = document.createElement('script');
+        wzrk.type = 'text/javascript';
+        wzrk.async = true;
+        wzrk.src = ('https:' == document.location.protocol ? 'https://d2r1yp2w7bby2u.cloudfront.net' : 'http://static.clevertap.com') + '/js/clevertap.min.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(wzrk, s);
+        })();
+    </script>
+    <noscript>
+            <style>
+            [data-aos] {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .owl-carousel {
+                display: block !important;
+                overflow: visible !important;
+                }
+                .owl-carousel .item {
+                display: inline-block !important;
+                width: 100% !important; /* Or a fixed width */
+                }
+            </style>
+        </noscript>
+        <meta name="google-site-verification" content="N8aSIPz8W1jApC0xZJEDNz1mW1sKn-QwZOFOhS1eUrk" />
+</head>
+<body>
+    <!-- Start loader  -->
+    <!-- Start End  -->
+    <!-- Start Header-->
+    <header class="header">
+        @Html.SfPlaceHolder("Home_Header")
+    </header>
+
+    <!-- End Header-->
+    <!-- Start main content-->
+    <div class="pageWrapper home">
+        @Html.SfPlaceHolder("Body")
+        <section id="scrollToTopBtn" class="scrollToTopBtn">
+            <div class="icon-wrap"><a href="javascript:void(0);" class="top-icon"><span class="icon icon-top-scroll"></span><span class="title">Scroll To Top</span></a></div>
+        </section>
+    </div>
+    <!-- End main content-->
+    <!-- Start footer-->
+    <footer>
+        @Html.SfPlaceHolder("Home_Footer")
+    </footer>
+    <div class="copyright-wrap">
+        @Html.SfPlaceHolder("CopyrightWrap")
+    </div>
+    <!-- End footer-->
+    <!-- Start footer scripts-->
+    @if (!Request.Url.AbsoluteUri.ToString().ToLower().Contains("action/edit") && !Request.Url.AbsoluteUri.ToString().ToLower().Contains("template"))
+    {
+        @Html.RenderAllScripts("~/assets/js/Homepage.js", AppSettings.MinifyScripts, false)
+        <script type="text/javascript" src="https://smart-search.senseforth.com/AxisBankMLSmartSearch/Axis_Bank_UAT/dist/loader.js"></script>
+    }
+    @Html.SfPlaceHolder("Additional_Scripts")
+    <!-- End footer    -->
+
+
+</body>
+</html>

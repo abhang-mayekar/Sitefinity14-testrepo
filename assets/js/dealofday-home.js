@@ -1,0 +1,1 @@
+function widget(){$(".widgetClickBlock,.widgetData").mouseenter(function(event){$(".widget").addClass("slide")}),$(".widget").mouseout(function(event){$(".widget").removeClass("slide")})}$(window).on("load",function(event){widget(),setTimeout(function(){$(".widget").removeClass("slide")},5e3)});

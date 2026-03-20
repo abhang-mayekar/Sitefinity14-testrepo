@@ -1,0 +1,330 @@
+a,
+a:hover {
+	text-decoration: none
+}
+
+*,
+::after,
+::before,
+ol,
+ul {
+	padding: 0;
+	margin: 0
+}
+
+li,
+ol,
+p,
+ul {
+	margin: 0
+}
+
+button,
+button:focus {
+	outline: 0
+}
+
+.common_heading,
+.secondary_heading {
+	line-height: normal;
+	color: var(--ab-darkGray);
+	text-transform: none;
+}
+
+:root {
+	--ab-white: #fff;
+	--ab-whiteLight: #FDFDFD;
+	--ab-lightGray: #EDEDED;
+	--ab-darkGray: #111;
+	--ab-black: #000;
+	--ab-neutralDark: #1D1D1B;
+	--ab-purpleLight: #9974FF
+}
+
+@font-face {
+  font-family: 'baskvill_head';
+  src: url('/assets/burgundy-private/fonts/baskervville/baskvill_head.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+}
+
+/* AxisBurgundy - Graphik Variants */
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikThin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikExtralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikLight.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikRegular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikMedium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikSemibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikBold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy;
+  src: url('/assets/burgundy-private/fonts/graphik/GraphikBlack.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* AxisBurgundy-bv - Baskervville Variants */
+@font-face {
+  font-family: AxisBurgundy-bv;
+  src: url('/assets/burgundy-private/fonts/baskervville/Baskervville-Bold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy-bv;
+  src: url('/assets/burgundy-private/fonts/baskervville/Baskervville-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy-bv;
+  src: url('/assets/burgundy-private/fonts/baskervville/Baskervville-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy-bv;
+  src: url('/assets/burgundy-private/fonts/baskervville/Baskervville-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AxisBurgundy-bv;
+  src: url('/assets/burgundy-private/fonts/baskervville/Baskervville-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+*,
+::after,
+::before {
+	box-sizing: border-box
+}
+
+body {
+	font-family: AxisBurgundy;
+	font-size: 16px;
+	line-height: 1.2;
+	background-color: var(--ab-white);
+	color: #212529
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-weight: 600;
+	line-height: 1.2;
+	color: #1a1a1a;
+	margin-bottom: 0
+}
+
+a {
+	color: #0d6efd
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block
+}
+
+ol,
+ul {
+	list-style: none
+}
+
+button {
+	border: 0
+}
+
+input,
+select,
+textarea {
+	font-family: inherit;
+	font-size: 1rem;
+	padding: .5rem;
+	border: 1px solid #ccc;
+	border-radius: .25rem;
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 0;
+	border-color: #0d6efd
+}
+
+.right_aligned {
+	text-align: -webkit-right
+}
+
+.custom-container {
+	max-width: 1440px;
+	width: 100%;
+	padding-left: 20px;
+	padding-right: 20px;
+	margin: 0 auto
+}
+
+.sec_padding_tb {
+	padding-top: clamp(48px, 4.17vw, 80px);
+	padding-bottom: clamp(48px, 4.17vw, 80px)
+}
+
+.common_heading {
+    font-size: clamp(28px, 2.19vw, 42px);
+    text-align: center;
+    font-weight: 300;
+    margin-bottom: 50px;
+}
+
+.secondary_heading {
+	font-size: 17px;
+	font-weight: 500;
+	top: -5px;
+	position: relative;
+	line-height: 1.2;
+}
+
+.primary_button,
+.primary_button:hover {
+	color: var(--ab-white)
+}
+
+.moreless_button,
+.primary_button {
+	line-height: normal;
+	text-transform: uppercase
+}
+
+.primary_button {
+    border: 2px solid var(--ab-white);
+    background: var(--ab-neutralDark);
+    box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, .15);
+    width: 135px;
+    padding: 8px 14px 10px;
+    height: 36px;
+    box-sizing: border-box;
+    font-size: clamp(12px, .73vw, 14px);
+    letter-spacing: 1.28px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    line-height: 1.4;
+}
+
+.moreless_button,
+.moreless_button:hover {
+	color: var(--ab-darkGray);
+	text-decoration: underline;
+	transition: .5s ease-in-out
+}
+
+.section_heading {
+	position: relative
+}
+
+.section_heading p {
+	color: rgba(0, 0, 0, .7);
+	font-size: 18px;
+	line-height: 1.4;
+	font-weight: 100;
+	letter-spacing: 1px;
+}
+
+.mt_60 {
+	margin-top: clamp(30px, 3.2vw, 60px)
+}
+
+.lightGray_bg {
+	background: var(--ab-lightGray)
+}
+
+.moreless_button {
+	font-size: clamp(14px, .94vw, 18px);
+	font-weight: 600;
+	margin-top: clamp(20px, 2.19vw, 42px);
+	display: block
+}
+
+.lg_container {
+	max-width: clamp(1000px, 75vw, 1440px);
+	margin: 0 auto;
+	padding: 0 20px
+}
+
+.mb_img {
+	margin-bottom: clamp(20px, 3.12vw, 60px)
+}
+
+@media (max-width:991px) {
+	.primary_button {
+		letter-spacing: 0
+	}
+	.common_heading{margin-bottom: 12px;}
+}

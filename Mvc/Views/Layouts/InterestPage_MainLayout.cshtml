@@ -1,0 +1,170 @@
+﻿@using Telerik.Sitefinity.Frontend.Mvc.Helpers
+@using AxisBank_Revamp.Common
+
+<!DOCTYPE html>
+
+<html lang="en" class="accessibility">
+<head>
+    <title>Axis Bank</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <link href="~/assets/images/favicon.ico" type="image/ico/gif" sizes="16x16" rel="shortcut icon">
+    <link href="~/assets/css/firstfold.css" rel="preload" as="style">
+    <link href="~/assets/css/firstfold.css" rel="stylesheet">
+
+    @if (!Request.Url.AbsoluteUri.ToString().ToLower().Contains("action/edit") && !Request.Url.AbsoluteUri.ToString().ToLower().Contains("template"))
+    {
+        <link rel="preload" as="font" href="/assets/fonts/icomoon.woff2" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" as="font" href="/assets/fonts/Lato-Regular.woff2" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" as="font" href="/assets/fonts/Lato-Medium.woff2" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" as="font" href="/assets/fonts/Lato-Semibold.woff2" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" as="font" href="/assets/fonts/Lato-Bold.woff2" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" as="font" href="/assets/fonts/Lato-BoldItalic.woff2" type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" as="image" href="/assets/images/menucurve.svg" fetchpriority="high">
+        <link rel="preload" as="image" href="/assets/images/menucurve-xs.svg" fetchpriority="high">
+        <link href="~/assets/css/vendorgrid.css" rel="stylesheet" defer> 
+        @Html.RenderAllStyles("~/assets/css/interestpage.css", AppSettings.MinifyStyles, false)
+        <link rel="stylesheet" href="/assets/css/main_cug.css"> 
+
+        //Adobe Scripts
+        @*<script src="https://assets.adobedtm.com/99ed9185474c/10779c8a7e8e/launch-777fe2e6eff0.min.js" async></script>
+        <script src="https://assets.adobedtm.com/99ed9185474c/48d3ca71b704/launch-ba5be6edbf5b.min.js" async></script>*@
+         <script src="~/assets/js/vendor/jquery-3.7.1.min.js"></script>
+
+    }
+    <noscript>
+            <style>
+            [data-aos] {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .owl-carousel {
+                display: block !important;
+                overflow: visible !important;
+                }
+                .owl-carousel .item {
+                display: inline-block !important;
+                width: 100% !important; /* Or a fixed width */
+                }
+            </style>
+        </noscript>
+        <meta name="google-site-verification" content="N8aSIPz8W1jApC0xZJEDNz1mW1sKn-QwZOFOhS1eUrk" />
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFJQKFG"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Start loader  -->
+    <!-- Start End  -->
+    <!-- Start Header-->
+    <header class="header">
+        <div class="header-container-main">
+            @Html.SfPlaceHolder("Logo")
+        </div>
+
+        <div class="nav-level1">
+            <a href="#" class="offcanvas-logo lg-hide">
+                <img src="/assets/images/axis-bank-mob.svg" data-src="/assets/images/axis-bank-mob.svg" data-normal="/assets/images/axis-bank-mob.svg" data-dark="/assets/images/axis-bank-mob-dark.svg" alt="Axis Bank" title="Axis Bank" class="darkImg">
+            </a>
+            @Html.SfPlaceHolder("NavPrimaryMain")
+            @Html.SfPlaceHolder("SearchContainerMob")
+            <div class="navigationmenu">
+                @Html.SfPlaceHolder("NavigationMenu")
+            </div>
+    </header>
+
+    <!-- End Header-->
+    <!-- Start main content-->
+    <div class="pageWrapper interest-rate-charges">
+        <section class="breadcrumb-wrap">
+            <div class="container">
+                @Html.SfPlaceHolder("Breadcrumb")
+            </div>
+        </section>
+        @Html.SfPlaceHolder("Body")
+        <div id="scrollToTopBtn" class="scrollToTopBtn"><a href="javascript:void(0);" title="Scroll To Top" class="top-icon"><span class="icon icon-top-scroll-1"></span><span class="title">Scroll To Top</span></a></div>
+
+    </div>
+    <!-- End main content-->
+    <!-- Start footer-->
+    <footer>
+        @Html.SfPlaceHolder("interest_Footer")
+        <script defer>
+            function targetPageParams() {
+                return {
+                    "at_property": "ace7261c-7e01-482a-47b6-bb1a5ec30863"
+                };
+            }
+        </script>
+    </footer>
+    <div class="copyright-wrap">
+        @Html.SfPlaceHolder("CopyrightWrap")
+    </div>
+    <!-- End footer-->
+    <!-- Start footer scripts-->
+
+    <script defer>
+        function setupTouchEvents() {
+            jQuery.event.special.touchstart = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("touchstart", handle, {
+                        passive: !ns.includes("noPreventDefault")
+                    });
+                }
+            };
+            jQuery.event.special.touchmove = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("touchmove", handle, {
+                        passive: !ns.includes("noPreventDefault")
+                    });
+                }
+            };
+            jQuery.event.special.wheel = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("wheel", handle, {
+                        passive: true
+                    });
+                }
+            };
+            jQuery.event.special.mousewheel = {
+                setup: function (_, ns, handle) {
+                    this.addEventListener("mousewheel", handle, {
+                        passive: true
+                    });
+                }
+            };
+        }
+
+        // Ensure setupTouchEvents is called after vendor.js is loaded
+        document.addEventListener("DOMContentLoaded", function () {
+            setupTouchEvents();
+        });
+    </script>
+    <!-- <script src="//www.google-analytics.com/analytics.js" async></script> -->
+    <script data-type="lazy" data-src="https://www.googletagmanager.com/gtm.js?id=GTM-TFJQKFG" defer></script>
+    <noscript>
+        <img loading="lazy" height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2739201&fmt=gif" />
+    </noscript>
+
+    <!-- <script src="https://platform.twitter.com/widgets.js" async></script>
+     <script src="https://connect.facebook.net/en_US/sdk.js" async></script> -->
+
+    @if (!Request.Url.AbsoluteUri.ToString().ToLower().Contains("action/edit") && !Request.Url.AbsoluteUri.ToString().ToLower().Contains("template"))
+    {
+        <script src="~/assets/js/header.js"></script>
+        @Html.RenderAllScripts("~/assets/js/interestpage.js", AppSettings.MinifyScripts, false)
+        @*<script src="~/assets/js/main_cug.js"></script>*@
+    }
+    <script defer>
+        function loadScript(t){return $.Deferred((function(e){var n=$("<script>",{src:t,async:!0,type:"text/javascript"}).on("load",(function(){e.resolve()})).on("error",(function(t){$(this).remove(),e.reject(t)}));$("body").append(n)})).promise()}function loadNormalScript(t){$("<script>",{defer:!0,src:t}).appendTo("body")}function createCSSLink(t){$("<link>",{rel:"stylesheet",href:t}).appendTo("head")}function thirdpartyLink(t){$("<link>",{rel:"preconnect",href:t}).appendTo("head")}function initalizeCleverTap(){var t={event:[],profile:[],account:[],onUserLogin:[],region:"in1",notifications:[],privacy:[]};t.account.push({id:"TEST-Z48-76W-WW6Z"}),t.privacy.push({optOut:!1}),t.privacy.push({useIP:!0}),function(){var t=document.createElement("script");t.type="text/javascript",t.async=!0,t.src=("https:"==document.location.protocol?"https://d2r1yp2w7bby2u.cloudfront.net":"http://static.clevertap.com")+"/js/clevertap.min.js";var e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(t,e)}()}function notifyVisitorFunc(){var t=t||function(){(window.nv.q=window.nv.q||[]).push(arguments)};t.l=new Date;var e,n=n||((e={initialize:!1,ab_overlay:!1,auth:{bid_e:"C0136064D7F90BB3829433170504D1B4",bid:"2137",t:"420"}}).data={bid_e:e.auth.bid_e,bid:e.auth.bid,t:e.auth.t,iFrame:window!==window.parent,trafficSource:document.referrer,link_referrer:document.referrer,pageUrl:document.location,path:location.pathname,domain:location.origin,gmOffset:60*(new Date).getTimezoneOffset()*-1,screenWidth:screen.width,screenHeight:screen.height,cookieData:document.cookie},e.options=function(t){t&&"object"==typeof t?e.ab_overlay=t.ab_overlay:console.log("Not a valid option")},e.tokens=function(t){e.data.tokens=t&&"object"==typeof t?JSON.stringify(t):""},e.ruleData=function(t){e.data.ruleData=t&&"object"==typeof t?JSON.stringify(t):""},e.getParams=function(t){url=window.location.href.toLowerCase(),t=t.replace(/[\[\]]/g,"\\$&").toLowerCase();var e=new RegExp("[?&]"+t+"(=([^&#]*)|&|#|$)").exec(url);return e&&e[2]?decodeURIComponent(e[2].replace(/\+/g," ")):""},e.init=function(){if(e.auth&&!e.initialize&&(e.data.storage=e.browserStorage(),e.js_callback="nv_json1",!e.data.iFrame&&"noapi"!==e.getParams("nvcheck"))){var t="?";if(e.ab_overlay){var n=document.createElement("style"),o="body{opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;}",i=document.getElementsByTagName("head")[0];n.setAttribute("id","_nv_hm_hidden_element"),n.setAttribute("type","text/css"),n.styleSheet?n.styleSheet.cssText=o:n.appendChild(document.createTextNode(o)),i.appendChild(n),setTimeout((function(){var t=this.document.getElementById("_nv_hm_hidden_element");if(t)try{t.parentNode.removeChild(t)}catch(e){t.remove()}}),2e3)}for(var a in e.data)e.data.hasOwnProperty(a)&&(t+=encodeURIComponent(a)+"="+encodeURIComponent(e.data[a])+"&");e.load("https://www.notifyvisitors.com/ext/v1/settings"+t),e.initialize=!0}},e.browserStorage=function(){var t={session:e.storage("sessionStorage"),local:e.storage("localStorage")};return JSON.stringify(t)},e.storage=function(t){var e={};return window[t].length>0&&Object.keys(window[t]).forEach((function(n){-1!==n.indexOf("_nv_")&&(e[n]=window[t][n])})),e},e.load=function(t){var e=document,n=e.createElement("script");n.src=t,n.type="text/javascript",e.body?e.body.appendChild(n):e.head.appendChild(n)},e);n.init()}function linkedinFunc(){_linkedin_partner_id="2739201",window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[],window._linkedin_data_partner_ids.push(_linkedin_partner_id),function(t){window.lintrk||(window.lintrk=function(t,e){window.lintrk.q.push([t,e])},window.lintrk.q=[]);var e=document.getElementsByTagName("script")[0],n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://snap.licdn.com/li.lms-analytics/insight.min.js",e.parentNode.insertBefore(n,e)}()}window.addEventListener("load",(function(){setTimeout((function(){const t=()=>{document.querySelectorAll("script[data-type='lazy']").forEach((t=>t.src=t.getAttribute("data-src"))),document.querySelectorAll("iframe[data-type='lazy']").forEach((t=>t.src=t.getAttribute("data-src")))},e=setTimeout(t,5e3),n=()=>{t(),clearTimeout(e)};["mouseover","keydown","touchmove","touchstart"].forEach((t=>window.addEventListener(t,n,{passive:!0,once:!0}))),window.dataLayer=window.dataLayer||[],window.dataLayer.push({"gtm.start":(new Date).getTime(),event:"gtm.js"}),loadScript("https://smart-search.senseforth.com/AxisBankMLSmartSearch/Axis_Bank_UAT/dist/loader.js"),linkedinFunc(),notifyVisitorFunc(),createCSSLink("/assets/css/main_cug.css"),loadNormalScript("/assets/js/main_cug.js"),thirdpartyLink("https://connect.facebook.net"),thirdpartyLink("https://snap.licdn.com"),thirdpartyLink("https://platform.twitter.com"),thirdpartyLink("https://cdn.notifyvisitors.com")}),5e3)})),$(document).ready((function(){let t=!1,e=$(".pageWrapper section:eq(3)");function n(){loadScript("https://assets.adobedtm.com/99ed9185474c/10779c8a7e8e/launch-777fe2e6eff0.min.js"),loadScript("https://assets.adobedtm.com/99ed9185474c/48d3ca71b704/launch-ba5be6edbf5b.min.js"),loadScript("//www.google-analytics.com/analytics.js"),loadScript("https://platform.twitter.com/widgets.js"),loadScript("https://connect.facebook.net/en_US/sdk.js")}0===e.length?(t=!0,n()):$(window).on("scroll",(function(){let o=$(window).scrollTop(),i=e.offset().top-$(window).height()-5;!t&&o>i&&(t=!0,n())}))}));
+    </script>
+    @Html.SfPlaceHolder("Additional_Scripts")
+    <!-- End footer    -->
+    <!-- <script type="text/javascript" src="https://smart-search.senseforth.com/AxisBankMLSmartSearch/Axis_Bank_UAT/dist/loader.js"></script> -->
+</body>
+</html>
